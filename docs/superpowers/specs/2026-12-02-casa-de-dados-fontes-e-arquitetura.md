@@ -160,8 +160,8 @@
 |---|---|---|
 | **0 — Descoberta** | 4–6 sem | Validar 🔎 deste catálogo (endpoints, licenças, convênios); RIPD v1; taxonomia de temas; ETP |
 | **1 — MVP "Radar 162"** | 3–4 meses | Ingestão OUV-DF + dados abertos + painel executivo web; alertas por anomalia; sem OSINT social |
-| **2 — OSINT leve** | +2–3 meses | Imprensa, Trends, canais oficiais do GDF, YouTube; sentimento PT-BR; mapa por RA |
-| **3 — Expansão e app** | +3–4 meses | Saúde/mobilidade/segurança, PWA, API de dados abertos de retorno, social listening licenciado |
+| **2 — OSINT e social listening** | +2–3 meses | Imprensa, Trends, canais oficiais, YouTube **e social listening licenciado (opção B)**; sentimento PT-BR; mapa por RA |
+| **3 — Expansão e app** | +3–4 meses | Saúde/mobilidade/segurança, PWA, API de dados abertos de retorno |
 | **4 — Maturidade** | contínuo | Previsão, LLM/RAG interno, desinformação, auditorias de viés |
 
 ## 6. Riscos principais
@@ -175,8 +175,18 @@
 | Barreira de convênios (SSP, SES) | Patrocínio da Casa Civil; começar por dados já públicos |
 | Falta de equipe | Plano de capacitação + cooperação com universidades |
 
-## 7. Decisões em aberto (precisam do Subsecretário)
+## 7. Decisões
 
-1. Hospedagem: data center do GDF vs nuvem governamental federal vs nuvem comercial para camadas não sensíveis.
-2. Escopo do OSINT na Fase 2: apenas canais oficiais + imprensa, ou também redes de terceiros via fornecedor?
-3. Quem é o patrocinador da governança de dados (CGDF, SECOM, Casa Civil) e quem é o DPO responsável?
+### Decidido pelo Subsecretário
+- **OSINT (opção B):** social listening amplo, via **fornecedor licenciado**, a partir da Fase 2. Sem coleta própria por scraping de plataformas.
+  - Salvaguardas mantidas (mitigam o risco político e de LGPD da opção B): agregação e pseudonimização na ingestão; sem perfilamento de pessoas físicas; RIPD aprovado **antes** da primeira coleta; lista de fontes e metodologia publicáveis; fornecedor substituível e teto orçamentário.
+  - Consequência: o item "social listening licenciado" passa de Fase 3 para **Fase 2**, e o ETP/TR dessa contratação entra na Fase 0.
+
+### Chamadas minhas (propostas; corrija se discordar)
+1. **Hospedagem:** núcleo (dados do cidadão, lakehouse, IA) em infraestrutura do GDF ou nuvem governamental; nuvem comercial em região Brasil só para camadas sem dado pessoal. Motivo: soberania e LGPD.
+2. **Patrocínio:** Casa Civil/SUTEC patrocina; CGDF como parceira dona dos dados de ouvidoria; SECOM consome alertas de reputação. DPO a ser indicado formalmente na Fase 0.
+3. **Contratação:** serviços de TI + licença de social listening em itens separados; parecer jurídico sobre modalidade na Fase 0.
+
+### Ainda em aberto
+- Nome do DPO/encarregado e do comitê de governança de IA.
+- Orçamento-teto anual para licença de social listening.
