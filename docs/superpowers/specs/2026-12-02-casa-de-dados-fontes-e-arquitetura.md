@@ -110,6 +110,8 @@
  ───────────── GOVERNANÇA TRANSVERSAL: catálogo, linhagem, qualidade, LGPD, segurança, auditoria ─────────────
 ```
 
+> **Atualização:** esta tabela foi **substituída pela arquitetura v0.2** em `2026-12-02-casa-de-dados-arquitetura-mongodb.md` (MongoDB, foco em baixo custo e desempenho). Em caso de divergência, vale a v0.2.
+
 ### 4.2 Stack proposto (preferência: software livre, sem licenciamento por assento)
 
 | Camada | Componentes recomendados | Alternativas | Justificativa |
