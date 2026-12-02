@@ -3,7 +3,7 @@
 **Status:** Rascunho v0.1 para validação (SUTEC/Casa Civil-DF) · 2026-12-02
 **Legenda de confiança:** ✅ confirmado em recon · 🔎 a validar (nome/endpoint/periodicidade/licença) · ⚖️ exige parecer jurídico/DPO
 
-> Nota metodológica: a recon desta versão confirmou a existência de Participa DF/OUV-DF, Painel de Ouvidoria, portal de dados abertos do GDF, Base dos Dados (datalake público no BigQuery) e o novo modelo de preço pay-per-use da API do X. Demais itens vêm de conhecimento do ecossistema e **precisam de verificação de endpoint, licença e periodicidade** na fase de descoberta (Fase 0).
+> Nota metodológica: a recon desta versão confirmou a existência de Participa DF/OUV-DF, Painel de Ouvidoria, portal de dados abertos do GDF, Base dos Dados (datalake público no BigQuery, usado só como origem; ver F1) e o novo modelo de preço pay-per-use da API do X. Demais itens vêm de conhecimento do ecossistema e **precisam de verificação de endpoint, licença e periodicidade** na fase de descoberta (Fase 0).
 
 ---
 
@@ -54,7 +54,7 @@
 
 | # | Fonte | Uso | Conf. |
 |---|---|---|---|
-| F1 | **Base dos Dados** (datalake público BigQuery; `basedosdados`/BigQuery; diretórios `br_bd_diretorios_*`) | Acesso padronizado a IBGE, INEP, TSE, CGU, Anatel, INMET, DataSUS etc. filtrados por DF; ótimo para contexto e backfill | ✅ |
+| F1 | **Base dos Dados** (origem pública; diretórios `br_bd_diretorios_*`). **Decisão:** não consultar o BigQuery em produção; extrair os recortes do DF (download/exportação) e **espelhar no MongoDB do GDF** | Dados padronizados de IBGE, INEP, TSE, CGU, Anatel, INMET, DataSUS etc. para contexto e backfill, sem dependência de nuvem de terceiros | ✅ origem / 🔎 forma de exportação e licença por tabela |
 | F2 | **IBGE** (SIDRA, Censo 2022, PNAD Contínua, malhas/geobr) | Demografia, renda, malhas territoriais | ✅ (API pública) |
 | F3 | **DataSUS** (SIH, SIM, SINAN, CNES, SI-PNI), **InfoDengue/Fiocruz** | Saúde, arboviroses, capacidade instalada | 🔎 |
 | F4 | **INEP** (Censo Escolar, IDEB, ENEM) | Educação | 🔎 |
@@ -115,10 +115,11 @@
 | Camada | Componentes recomendados | Alternativas | Justificativa |
 |---|---|---|---|
 | **Orquestração** | Apache Airflow ou Dagster | Prefect | Padrão de mercado, comunidade grande |
-| **Ingestão batch/API** | Airbyte OSS, scripts Python (httpx), Apache NiFi para fluxos legados | Meltano | Conectores prontos (CKAN, REST, CSV, BigQuery) |
+| **Ingestão batch/API** | Airbyte OSS, scripts Python (httpx), Apache NiFi para fluxos legados | Meltano | Conectores prontos (CKAN, REST, CSV; MongoDB como destino) |
 | **Ingestão streaming** | Redpanda/Kafka + Debezium (CDC) | RabbitMQ, NATS | Eventos de OSINT e do OUV-DF quase em tempo real |
 | **Coleta web/OSINT** | Coletores próprios + Scrapy/Playwright (somente fontes permitidas), conectores de API oficiais; fornecedor licenciado de *social listening* como contingência | Apify/Firecrawl (prototipagem apenas, dados públicos não pessoais) | Controle de ToS e custo |
-| **Armazenamento** | MinIO (S3) + Apache Iceberg/Delta (lakehouse); PostgreSQL + **PostGIS** (camada operacional e geo); ClickHouse (séries/OLAP) | Trino/Starburst, DuckDB | Soberania on-prem/nuvem governamental, custo previsível |
+| **Armazenamento** | **MongoDB** (camada bronze de documentos JSON — OSINT/social listening, respostas de APIs — e espelho dos dados de referência da Base dos Dados); PostgreSQL + **PostGIS** (silver/gold, camada operacional e geo); MinIO (S3) para arquivos brutos; ClickHouse (séries/OLAP, quando o volume exigir) | FerretDB (compatível com a API do MongoDB, licença Apache 2.0, sobre PostgreSQL); Iceberg/Trino | Soberania on-prem/nuvem governamental; documentos de formato variável encaixam bem no MongoDB |
+| *Nota sobre MongoDB* | Licença **SSPL** (não é open source pela OSI): ⚖️ validar com o jurídico e a Lei 14.133 (software livre vs. licença/suporte). Opção de contingência: FerretDB ou Percona. Não usar para cálculos analíticos pesados — silver/gold ficam no PostgreSQL | | |
 | **Busca e texto** | OpenSearch (full-text, agregações) + pgvector/Qdrant (embeddings) | Elasticsearch | Busca semântica nas manifestações |
 | **Transformação/qualidade** | dbt, Great Expectations/Soda | — | Testes e linhagem versionados |
 | **IA/NLP** | Python; Hugging Face (BERTimbau, multilíngues), BERTopic, spaCy-pt; MLflow para ciclo de vida; **LLM open-weight hospedado localmente** (GPU on-prem) para resumo/classificação assistida; RAG sobre base interna | API de LLM comercial apenas para dados públicos não sensíveis | Soberania; dado do cidadão não sai do GDF |

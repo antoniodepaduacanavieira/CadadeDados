@@ -15,6 +15,7 @@
 - Python 3.12; PostgreSQL 16 com PostGIS; todo SQL versionado em `sql/`.
 - **Nenhum texto livre chega à camada `silver` sem passar por `redact_pii`.** Nenhum dado pessoal em logs.
 - Escopo agregado: sem perfilamento de pessoas físicas; chaves pseudonimizadas (HMAC-SHA256 com segredo em variável de ambiente `CDD_PSEUDO_KEY`).
+- MongoDB (spec §4.2) entra para o bronze de documentos JSON e o espelho da Base dos Dados; **na Fase 1 a fonte é tabular (CSV), então o bronze permanece no schema `bronze` do PostgreSQL**. Sem consultas ao BigQuery em nenhuma tarefa.
 - Idioma de domínio e mensagens: pt-BR. Datas no fuso `America/Sao_Paulo`.
 - Painéis conforme eMAG/WCAG 2.1 AA (contraste, rótulos, tabela alternativa aos gráficos).
 - Todo endpoint/formato de fonte marcado 🔎 no spec é tratado como **hipótese**: configurável em `config/sources.yaml`, nunca fixo no código.
