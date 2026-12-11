@@ -89,6 +89,7 @@ th,td{text-align:left;vertical-align:top;padding:.62rem .9rem;border-bottom:1px 
 thead th{background:var(--ceu);color:var(--planalto);font-weight:700;font-stretch:105%;white-space:nowrap}
 tbody tr:last-child td{border-bottom:0}
 td.num{white-space:nowrap;font-variant-numeric:tabular-nums}
+@media print{td.num{white-space:normal;width:24%}}
 .chip{display:inline-block;font-family:var(--sans);font-size:.76rem;font-weight:650;padding:.12rem .5rem;border-radius:999px;white-space:nowrap}
 .chip.ok{background:var(--cerrado-soft);color:var(--cerrado)}
 .chip.new{background:var(--ipe-soft);color:#6B4D00}
@@ -364,6 +365,20 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
 .fio .table-wrap{margin:.6rem 0 0}
 @media print{.trail-block{break-inside:avoid}}
 .fio:has(.det){max-width:var(--wide)}
+
+/* ---------- Paginação (impressão) ---------- */
+@media print{
+  h2,h3,h4,h5,.part-head,.caso-tag,.fio-selo,.vi-sub{break-after:avoid;page-break-after:avoid}
+  h3+p,h3+p.note,h4+p,.part-head+.lede,.vi-sub+p{break-after:avoid;page-break-after:avoid}
+  p,li{orphans:3;widows:3}
+  figure,.index-card,.formula,.scale,.terms,table caption,.xa,.ba,.tbar,.trail li,.vi-week,.gain,.caso,.bn,.cols>div,.rito>div,.deliv,.vi-intro{break-inside:avoid}
+  thead{display:table-header-group}
+  .keep{break-inside:avoid}
+  section.part.tight{font-size:9.6pt;line-height:1.45}
+  section.part.tight h3{margin-top:1rem}
+  section.part.tight td,section.part.tight th{padding-top:.3rem;padding-bottom:.3rem}
+  section.part.tight .callout,section.part.tight .fio{margin:.8rem 0}
+}
 
 /* ---------- Responsivo ---------- */
 @media (max-width:1000px){
@@ -826,7 +841,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
 </section>
 
 <!-- ================= 3 CONTEXTO ================= -->
-<section class="part" id="contexto" aria-labelledby="h-contexto">
+<section class="part tight" id="contexto" aria-labelledby="h-contexto">
   <div class="part-head"><span class="part-num" aria-hidden="true">3</span><h2 id="h-contexto">Por que este projeto</h2></div>
   <p>O governo já produz dados suficientes para perceber quase todo problema antes que ele cresça. Cada reclamação na Ouvidoria, cada fila numa UPA, cada falta de água registrada, cada matéria de jornal e cada comentário público sobre um serviço é um sinal. O problema não é a falta de informação: é que ela chega aos pedaços, tarde e sem ninguém no centro do governo olhando para o conjunto.</p>
 
@@ -958,7 +973,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   <figure>
     <svg viewBox="0 0 1040 430" role="img" aria-labelledby="gov-t gov-d" style="width:100%;height:auto">
       <title id="gov-t">Estrutura de governança da Casa de Dados</title>
-      <desc id="gov-d">A Governadora patrocina e usa. Abaixo, o CGTIC e a Comissão de Curadores definem padrões; o titular da Casa Civil responde pelo produto; o controle reúne encarregado, CGDF, PGDF e o comitê de ética e IA. O Núcleo de Inteligência de Dados opera os produtos, a SGDI cuida dos padrões técnicos e das integrações e a SECOM recebe os alertas de pauta. Os órgãos setoriais fornecem os dados.</desc>
+      <desc id="gov-d">A Governadora patrocina e usa. Abaixo, o CGTIC e a Comissão de Curadores definem padrões; o titular da Casa Civil responde pelo produto; o controle reúne encarregado de dados, CGDF e PGDF. O Núcleo de Inteligência de Dados opera os produtos, a SGDI cuida dos padrões técnicos e das integrações e a SECOM recebe os alertas de pauta. Os órgãos setoriais fornecem os dados.</desc>
       <rect x="390" y="10" width="260" height="62" rx="6" fill="#123B63"/>
       <text x="520" y="37" fill="#fff" font-size="16" font-weight="700" text-anchor="middle">Governadora</text>
       <text x="520" y="58" fill="#BFD3E8" font-size="12.5" text-anchor="middle">patrocina e decide com o painel</text>
@@ -970,7 +985,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
       <text x="520" y="166" fill="#BFD3E8" font-size="12" text-anchor="middle">curador corporativo e dono do produto</text>
       <rect x="710" y="118" width="290" height="70" rx="6" fill="#FFF4D1" stroke="#E9A800"/>
       <text x="855" y="145" fill="#3D2C00" font-size="14.5" font-weight="700" text-anchor="middle">Controle e ética</text>
-      <text x="855" y="166" fill="#4A5568" font-size="12" text-anchor="middle">encarregado · CGDF · PGDF · comitê de IA</text>
+      <text x="855" y="166" fill="#4A5568" font-size="12" text-anchor="middle">encarregado de dados · CGDF · PGDF</text>
       <rect x="375" y="232" width="290" height="78" rx="6" fill="#1E5A8C"/>
       <text x="520" y="259" fill="#fff" font-size="14.5" font-weight="700" text-anchor="middle">Núcleo de Inteligência de Dados</text>
       <text x="520" y="279" fill="#E6EEF6" font-size="12" text-anchor="middle">SUTEC · curador de negócio da Casa Civil</text>
@@ -995,18 +1010,19 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
     <figcaption>Os papéis de curadoria seguem o art. 5º do Decreto nº 48.902/2026: o titular de cada órgão é o curador corporativo e indica o curador de negócio; a SGDI exerce a curadoria técnica.</figcaption>
   </figure>
 
-  <h3>Comitê Executivo e pontos focais</h3>
-  <p>Para decidir prioridades sem negociar órgão a órgão, sugerimos um <strong>Comitê Executivo da Casa de Dados</strong>, presidido pela Casa Civil, com a SGDI, a Secretaria de Saúde, a Secretaria de Economia, a CGDF e o encarregado de dados. Ele aprova o catálogo de indicadores, decide a entrada de novas áreas e resolve divergências entre órgãos.</p>
+  <h3>Sem novos colegiados: as instâncias que já existem</h3>
+  <p>A Casa de Dados não cria comitês. As decisões passam pelas instâncias que já funcionam. O <strong>Comitê Interno de Governança (CIG) da Casa Civil</strong> aprova o catálogo de indicadores, decide a entrada de novas áreas e resolve divergências, sempre a partir do painel. A <strong>Comissão de Curadores</strong>, já prevista no Decreto nº 48.902/2026, cuida dos padrões de descrição e qualidade dos dados.</p>
   <p>Em cada Gabinete, um <strong>ponto focal</strong> traduz a pergunta política em pedido de indicador e leva o painel às reuniões. Na saúde, a Rede de Inteligência em Saúde continua dona dos dados e valida o que vai ao Gabinete: a Casa de Dados não substitui o CIEGES-DF, leva ao centro de governo o que ele já produz e cruza com o que a saúde sozinha não enxerga.</p>
 
-  <h3>Comitê de Ética e Governança de IA</h3>
-  <p>Propomos um comitê pequeno, com o encarregado de dados, um representante da CGDF, um da PGDF, um especialista em IA da SGDI e um convidado externo da academia ou da sociedade civil. Ele revisa os modelos de inteligência artificial, verifica vieses (por exemplo, se o sistema entende mal gírias de uma região), aprova a lista de fontes de redes sociais e publica um relatório anual de transparência. O comitê dá segurança à Governadora de que o projeto está dentro dos limites que prometeu.</p>
+  <h3>Ética e inteligência artificial, com quem já responde por isso</h3>
+  <p>A revisão ética fica com papéis que já existem. O <strong>encarregado de dados</strong> aprova a lista de fontes de redes sociais e assina o relatório de impacto. A <strong>SGDI</strong> classifica os modelos de inteligência artificial pelo risco, como manda a Política de Governança de IA (Decreto nº 48.901/2026), e o Núcleo de Dados verifica vieses, por exemplo se o sistema entende mal gírias de uma região. A <strong>CGDF</strong> e a <strong>PGDF</strong> são consultadas quando necessário, e a Casa Civil publica um relatório anual de transparência. Assim, o Gabinete tem a segurança de que o projeto está dentro dos limites prometidos, sem uma nova estrutura.</p>
 
+  <div class="keep">
   <h3>Matriz de responsabilidades</h3>
   <div class="table-wrap">
   <table>
     <caption>R = executa · A = responde · C = é consultado · I = é informado</caption>
-    <thead><tr><th scope="col">Atividade</th><th scope="col">Casa Civil (titular)</th><th scope="col">Núcleo de Dados</th><th scope="col">SGDI</th><th scope="col">Órgãos</th><th scope="col">Encarregado e comitê</th></tr></thead>
+    <thead><tr><th scope="col">Atividade</th><th scope="col">Casa Civil (titular)</th><th scope="col">Núcleo de Dados</th><th scope="col">SGDI</th><th scope="col">Órgãos</th><th scope="col">Encarregado de dados</th></tr></thead>
     <tbody>
       <tr><td>Escolher temas e painéis do Gabinete</td><td>A</td><td>R</td><td>I</td><td>C</td><td>I</td></tr>
       <tr><td>Assinar termos de compartilhamento</td><td>A</td><td>R</td><td>C</td><td>R</td><td>C</td></tr>
@@ -1019,12 +1035,15 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
     </tbody>
   </table>
   </div>
+  </div>
 </section>
 
 <!-- ================= 5 SENSORES ================= -->
-<section class="part" id="sensores" aria-labelledby="h-sens">
+<section class="part tight" id="sensores" aria-labelledby="h-sens">
   <div class="part-head"><span class="part-num" aria-hidden="true">7</span><h2 id="h-sens">Como vamos escutar o cidadão</h2></div>
   <p class="lede">Chamamos de sensor toda fonte que, de forma contínua, revela uma necessidade da população: alguém que reclama, um serviço que trava, um sinal do clima, uma conversa pública. Organizamos esses sensores em seis camadas.</p>
+
+  <div class="callout green"><p>Todo sensor entra com a mesma ficha: para que serve, qual a base legal, quem é o responsável, com que frequência chega, em que nível de detalhe e por quanto tempo fica guardado. Se houver dado pessoal, ele é protegido antes de chegar a qualquer análise.</p></div>
 
   <div class="sensors">
     <article class="sensor">
@@ -1058,7 +1077,6 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
       <ul><li>Atos publicados no Diário Oficial</li><li>Proposições e requerimentos da Câmara Legislativa</li><li>Auditorias do Tribunal de Contas</li><li>Recomendações do Ministério Público</li><li>Pedidos de acesso à informação por tema</li></ul>
     </article>
   </div>
-  <div class="callout green"><p>Todo sensor entra com a mesma ficha: para que serve, qual a base legal, quem é o responsável, com que frequência chega, em que nível de detalhe e por quanto tempo fica guardado. Se houver dado pessoal, ele é protegido antes de chegar a qualquer análise.</p></div>
 </section>
 
 <!-- ================= 6 FONTES ================= -->
@@ -1153,7 +1171,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
       <tr><td>Avaliações no Google Maps</td><td>Notas e comentários sobre hospitais, escolas, postos do Na Hora</td><td><span class="chip new">termo</span> agregado por equipamento público</td></tr>
       <tr><td>Lojas de aplicativos</td><td>Avaliações dos aplicativos do GDF</td><td><span class="chip ok">conectar</span></td></tr>
       <tr><td>YouTube</td><td>Comentários nos canais oficiais e vídeos públicos sobre serviços</td><td><span class="chip ok">conectar</span> pela API oficial</td></tr>
-      <tr><td>Canais públicos de Telegram</td><td>Boatos de grande alcance sobre serviços do DF</td><td><span class="chip risk">sensível</span> só canais públicos, em lista aprovada pelo comitê; nunca grupos fechados</td></tr>
+      <tr><td>Canais públicos de Telegram</td><td>Boatos de grande alcance sobre serviços do DF</td><td><span class="chip risk">sensível</span> só canais públicos, em lista aprovada pelo encarregado de dados; nunca grupos fechados</td></tr>
       <tr><td>Escuta de redes sociais (serviço contratado)</td><td>Volume, temas e tom da conversa sobre serviços do DF</td><td><span class="chip risk">sensível</span> relatório de impacto aprovado antes da primeira coleta</td></tr>
       <tr><td>OpenStreetMap, Copernicus e NASA FIRMS</td><td>Mapas, imagens de satélite e focos de calor</td><td><span class="chip ok">conectar</span></td></tr>
       <tr><td>Agências de checagem</td><td>Boatos já verificados sobre o DF</td><td><span class="chip ok">conectar</span></td></tr>
@@ -1215,7 +1233,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   <div class="fio"><p class="fio-selo"><span class="vi-selo">Caso Vale do Ipê</span></p><p><strong>Os índices na prática.</strong> Na quarta, saúde em Vale do Ipê: volume fora do normal 0,9, atraso nas respostas 0,7 e reincidência 0,6.</p><div class="formula">IPS = 0,5 × 0,9 + 0,3 × 0,7 + 0,2 × 0,6 = <b>0,78</b></div><p>Alerta médio, perto do alto. O IRR do tema ainda era 0,52: problema real, pouco debatido, a melhor hora de agir. Na quinta, com o boato, as menções foram a 0,9, o tom negativo a 0,8 e o alcance a 0,7; saúde tem gravidade 1.</p><div class="formula">IRR = 0,35 × 0,9 + 0,25 × 0,8 + 0,25 × 0,7 + 0,15 × 1 = <b>0,84</b></div><p>Alerta alto, comunicado ao Gabinete.</p></div>
 
   <h3>9.3 Temas e tom da conversa</h3>
-  <p>Modelos de linguagem treinados em português do Brasil leem os textos e os classificam por tema (por exemplo, "falta de água" ou "fila em UPA") e por tom (positivo, neutro ou negativo). Servidores revisam amostras com frequência para corrigir erros com ironia, gírias e expressões regionais. A meta de acerto é publicada, e nenhum modelo é usado sem passar pelo comitê de ética e IA.</p>
+  <p>Modelos de linguagem treinados em português do Brasil leem os textos e os classificam por tema (por exemplo, "falta de água" ou "fila em UPA") e por tom (positivo, neutro ou negativo). Servidores revisam amostras com frequência para corrigir erros com ironia, gírias e expressões regionais. A meta de acerto é publicada, e nenhum modelo é usado sem a classificação de risco feita com a SGDI e a revisão do encarregado de dados.</p>
 
   <h3>9.4 Triagem de desinformação para a SECOM</h3>
   <p>Quando um boato sobre um serviço do GDF começa a circular muito, por exemplo, "a vacina acabou nos postos" ou "a água está contaminada", o sistema sinaliza a narrativa para a SECOM, compara com o que as agências de checagem já verificaram e mostra o dado oficial sobre o assunto.</p>
@@ -1239,7 +1257,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   <div class="cols">
     <div><h4>Proteger logo na entrada</h4><p>CPF, CNPJ, telefone, e-mail e endereço são apagados ou substituídos por códigos antes de o dado ser guardado. A análise nunca vê o dado original.</p></div>
     <div><h4>Guardar por pouco tempo</h4><p>O texto bruto vindo das redes fica guardado só pelo tempo necessário para gerar os números agregados e depois é descartado. O tempo exato é definido com o encarregado no relatório de impacto.</p></div>
-    <div><h4>Não guardar perfis pessoais</h4><p>Só são registrados os nomes de contas institucionais, veículos de imprensa e páginas públicas de interesse jornalístico, numa lista aprovada pelo comitê.</p></div>
+    <div><h4>Não guardar perfis pessoais</h4><p>Só são registrados os nomes de contas institucionais, veículos de imprensa e páginas públicas de interesse jornalístico, numa lista aprovada pelo encarregado de dados e publicada.</p></div>
     <div><h4>Mostrar só o agregado</h4><p>Os painéis apresentam totais e percentuais por tema e região. Não há tela que mostre a manifestação de uma pessoa ligada ao seu nome.</p></div>
     <div><h4>Dar transparência</h4><p>O relatório de impacto, o aviso de privacidade, a lista de fontes e a metodologia dos índices ficam disponíveis ao público.</p></div>
     <div><h4>Relatório de impacto antes, não depois</h4><p>Nenhum fluxo com dado pessoal entra em funcionamento sem relatório de impacto aprovado pelo encarregado.</p></div>
@@ -1294,7 +1312,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
         <text x="781" y="160">sinais fora</text><text x="781" y="176">do normal</text>
         <text x="781" y="228">triagem de</text><text x="781" y="244">desinformação</text>
         <text x="781" y="296">previsão e resumos</text><text x="781" y="312">por IA</text>
-        <text x="781" y="358" fill="#4A5568">revisada pelo</text><text x="781" y="374" fill="#4A5568">comitê de ética</text>
+        <text x="781" y="358" fill="#4A5568">com supervisão</text><text x="781" y="374" fill="#4A5568">humana</text>
       </g>
       <rect x="888" y="20" width="152" height="370" rx="6" fill="#EAF1F7"/>
       <text x="964" y="48" text-anchor="middle" font-size="14" font-weight="700" fill="#123B63">Produtos</text>
@@ -1419,7 +1437,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
 </section>
 
 <!-- ================= 11 RITO ================= -->
-<section class="part" id="rito" aria-labelledby="h-rito">
+<section class="part tight" id="rito" aria-labelledby="h-rito">
   <div class="part-head"><span class="part-num" aria-hidden="true">13</span><h2 id="h-rito">A rotina de dados no Gabinete</h2></div>
   <p class="lede">Um painel que ninguém abre não muda nada. Os dados passam a fazer parte da cultura do Gabinete quando consultá-los vira compromisso de agenda, com hora marcada, responsável e registro do que foi decidido.</p>
 
@@ -1428,7 +1446,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
     <div><div class="when">Todas as manhãs, 8h30</div><div class="who">Titular da Casa Civil e assessores</div><p>Conversa rápida sobre os alertas: quem foi acionado, quem respondeu e o que precisa subir ao Gabinete.</p></div>
     <div><div class="when">Toda semana</div><div class="who">Gabinete e secretários convocados</div><p>Sala de Situação sobre os temas mais sensíveis da semana, sempre a partir do painel.</p></div>
     <div><div class="when">Todo mês</div><div class="who">Governadora e secretariado</div><p>Reunião de resultados: tendências, entregas, comparação entre regiões e decisões registradas.</p></div>
-    <div><div class="when">Periodicamente</div><div class="who">Casa Civil, CGTIC e comitê de ética</div><p>Revisão dos índices, das fontes e da qualidade dos dados, e publicação de dados abertos.</p></div>
+    <div><div class="when">Periodicamente</div><div class="who">Casa Civil, SGDI e encarregado de dados</div><p>Revisão dos índices, das fontes e da qualidade dos dados, e publicação de dados abertos.</p></div>
   </div>
 
   <div class="callout"><p><strong>Uma regra simples.</strong> Nenhum número é apresentado na reunião semanal se não estiver no painel. As secretarias passam a manter seus dados em dia, porque é ali que serão cobradas e também reconhecidas.</p></div>
@@ -1468,7 +1486,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
       <h3>Base normativa</h3>
       <p>Dar segurança jurídica para os dados começarem a chegar.</p>
       <div class="deliv">
-        <div><b>O que fazer</b><ul><li>Incluir a Casa de Dados no PDTIC da Casa Civil.</li><li>Aprovar a resolução no CGTIC e a portaria conjunta com a SGDI.</li><li>Instalar o Comitê de Ética e Governança de IA.</li><li>Elaborar o relatório de impacto e classificar os modelos de IA.</li><li>Enviar a minuta de decreto à AJL e à PGDF.</li></ul></div>
+        <div><b>O que fazer</b><ul><li>Incluir a Casa de Dados no PDTIC da Casa Civil.</li><li>Aprovar a resolução no CGTIC e a portaria conjunta com a SGDI.</li><li>Classificar os modelos de IA com a SGDI e definir a revisão pelo encarregado de dados.</li><li>Elaborar o relatório de impacto.</li><li>Enviar a minuta de decreto à AJL e à PGDF.</li></ul></div>
         <div><b>O que fica pronto</b><ul><li>PDTIC atualizado, resolução e portaria conjunta publicadas.</li><li>Relatório de impacto assinado com o encarregado.</li></ul></div>
       </div>
       <p class="exit"><b>Critério para seguir:</b> Atos publicados no DODF e relatório de impacto assinado.</p></div></li>
@@ -1501,7 +1519,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
       <p>Tornar o uso permanente, para que não dependa de pessoas específicas.</p>
       <div class="deliv">
         <div><b>O que fazer</b><ul><li>Publicar o decreto do Sistema Casa de Dados.</li><li>Formar servidores com a Escola de Governo (EGOV).</li><li>Publicar o Plano de Dados Abertos e a metodologia dos índices.</li></ul></div>
-        <div><b>O que fica pronto</b><ul><li>Decreto publicado e rotina consolidada.</li><li>Primeiro relatório de transparência do comitê.</li></ul></div>
+        <div><b>O que fica pronto</b><ul><li>Decreto publicado e rotina consolidada.</li><li>Primeiro relatório de transparência da Casa de Dados.</li></ul></div>
       </div>
       <p class="exit"><b>Critério para seguir:</b> Rotina cumprida por três ciclos mensais seguidos.</p></div></li>
     <li class="step"><div class="n">6</div><div>
@@ -1511,7 +1529,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
         <div><b>O que fazer</b><ul><li>Previsão de demanda por região.</li><li>Consulta aos dados em linguagem natural para o Gabinete.</li><li>Experiências com o Centro de Inteligência Artificial mantido pela FAPDF.</li></ul></div>
         <div><b>O que fica pronto</b><ul><li>Previsões em uso nas reuniões de resultados.</li><li>Avaliação de impacto dos modelos de IA.</li></ul></div>
       </div>
-      <p class="exit"><b>Critério para seguir:</b> Decisão do Comitê Executivo sobre a próxima área a integrar.</p></div></li>
+      <p class="exit"><b>Critério para seguir:</b> Decisão do Comitê Interno de Governança (CIG) da Casa Civil sobre a próxima área a integrar.</p></div></li>
   </ol>
 </section>
 
@@ -1561,7 +1579,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   <table>
     <thead><tr><th scope="col">Risco</th><th scope="col">Chance</th><th scope="col">Impacto</th><th scope="col">Como evitar</th></tr></thead>
     <tbody>
-      <tr><td>A sociedade enxergar o projeto como vigilância</td><td><span class="chip new">média</span></td><td><span class="chip risk">alto</span></td><td>Linhas vermelhas no decreto, dados agregados, relatório de impacto público, comitê com membro externo e relatório de transparência</td></tr>
+      <tr><td>A sociedade enxergar o projeto como vigilância</td><td><span class="chip new">média</span></td><td><span class="chip risk">alto</span></td><td>Linhas vermelhas no decreto, dados agregados, relatório de impacto público, revisão pelo encarregado de dados e relatório anual de transparência</td></tr>
       <tr><td>Uso eleitoral ou partidário dos dados</td><td><span class="chip ok">baixa</span></td><td><span class="chip risk">alto</span></td><td>Vedação expressa no decreto, perfis de acesso restritos, registro de todos os acessos e auditoria da CGDF</td></tr>
       <tr><td>Órgãos não enviarem dados</td><td><span class="chip risk">alta</span></td><td><span class="chip risk">alto</span></td><td>Patrocínio da Governadora, dever previsto no decreto, termos de compartilhamento e início pelos dados já públicos</td></tr>
       <tr><td>Confusão de papéis com a SGDI</td><td><span class="chip new">média</span></td><td><span class="chip new">médio</span></td><td>Portaria conjunta: padrões técnicos e integrações com a SGDI; uso e produtos com a Casa Civil</td></tr>
@@ -1613,12 +1631,11 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   <ul class="check">
     <li>Aprovar o início do projeto e adotar o resumo da manhã como rotina do Gabinete.</li><li>Levar a proposta ao Comitê Interno de Governança (CIG) da Casa Civil.</li>
     <li>Indicar formalmente o encarregado de dados responsável pela Casa de Dados.</li>
-    <li>Aprovar a composição do Comitê de Ética e Governança de IA, incluindo o membro externo.</li>
     <li>Definir o teto anual de gasto com a escuta de redes sociais.</li>
     <li>Escolher os órgãos prioritários que serão convidados primeiro.</li>
     <li>Autorizar o envio da minuta de decreto à AJL e à PGDF.</li>
     <li>Começar pela saúde e firmar com a Secretaria de Saúde a portaria conjunta do fluxo de dados (Anexo E).</li>
-    <li>Indicar quem preside o Comitê Executivo da Casa de Dados.</li>
+    <li>Atribuir ao Comitê Interno de Governança (CIG) da Casa Civil o acompanhamento da Casa de Dados, sem criar novos colegiados.</li>
   </ul>
 
   <h3>Pontos a confirmar</h3>
@@ -1679,7 +1696,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
     <p class="inc">I – à Casa Civil, coordenar a Casa de Dados, definir seus produtos e regras de uso e exercer a curadoria de dados de negócio do sistema;</p>
     <p class="inc">II – à Secretaria de Estado de Governança Digital e Integração, exercer a curadoria técnica e operacional, definir os padrões técnicos e viabilizar as integrações; e</p>
     <p class="inc">III – aos órgãos e entidades, assegurar a qualidade, a tempestividade e a descrição dos dados disponibilizados, por meio de seus curadores.</p>
-    <p><strong>Art. 7º</strong> Fica instituído o Comitê de Ética e Governança de Inteligência Artificial da Casa de Dados, com a atribuição de revisar os modelos utilizados, aprovar a lista de fontes abertas da internet e publicar relatório periódico de transparência, na forma de portaria da Casa Civil.</p>
+    <p><strong>Art. 7º</strong> Caberá ao encarregado pelo tratamento de dados pessoais da Casa Civil aprovar a lista de fontes abertas da internet e acompanhar a revisão dos modelos de inteligência artificial utilizados, classificados quanto ao risco com apoio da Secretaria de Estado de Governança Digital e Integração, e à Casa Civil publicar relatório periódico de transparência.</p>
     <p><strong>Art. 8º</strong> Os alertas emitidos pela Casa de Dados serão encaminhados ao órgão responsável, que os atenderá com a urgência correspondente ao nível do alerta, conforme portaria da Casa Civil.</p>
     <p><strong>Art. 9º</strong> A Casa Civil manterá rotina de informação ao Gabinete da Governadora, com resumo diário, sala de situação e reunião de resultados, na forma de portaria.</p>
 
