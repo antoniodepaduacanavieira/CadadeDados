@@ -582,10 +582,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
     <li><a href="#rito"><span>13</span><span>A rotina de dados no Gabinete</span></a></li>
     <li><a href="#passos"><span>14</span><span>O caminho de implantação</span></a></li>
     <li><a href="#pessoas"><span>15</span><span>Pessoas e cultura</span></a></li>
-    <li><a href="#contratacao"><span>16</span><span>Contratação e custos</span></a></li>
-    <li><a href="#riscos"><span>17</span><span>Riscos e como evitá-los</span></a></li>
-    <li><a href="#indicadores"><span>18</span><span>Como saberemos que deu certo</span></a></li>
-    <li><a href="#decisoes"><span>19</span><span>Decisões sugeridas</span></a></li>
+    <li><a href="#decisoes"><span>16</span><span>Decisões sugeridas</span></a></li>
     <li><a href="#anexo-a"><span>A</span><span>Minuta de decreto</span></a></li>
     <li><a href="#anexo-b"><span>B</span><span>Minuta de portaria</span></a></li>
     <li><a href="#anexo-c"><span>C</span><span>Ficha técnica</span></a></li>
@@ -1599,87 +1596,9 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   </div>
 </section>
 
-<!-- ================= 14 CONTRATAÇÃO ================= -->
-<section class="part" id="contratacao" aria-labelledby="h-contr">
-  <div class="part-head"><span class="part-num" aria-hidden="true">16</span><h2 id="h-contr">Contratação e custos</h2></div>
-  <p class="lede">O projeto usa software livre e conta com equipe própria. Os gastos externos ficam concentrados em serviços especializados e na escuta de redes sociais.</p>
-  <div class="table-wrap">
-  <table>
-    <thead><tr><th scope="col">Item</th><th scope="col">Como contratar</th><th scope="col">Observação</th></tr></thead>
-    <tbody>
-      <tr><td>Desenvolvimento e manutenção dos painéis</td><td>Equipe própria e, se necessário, serviços de TI por pregão (Lei 14.133)</td><td>Previsto no PDTIC; processo submetido à SGDI</td></tr>
-      <tr><td>Escuta de redes sociais</td><td>Contratação separada, com fornecedor substituível e teto anual</td><td>Relatório de impacto antes da contratação; só dados agregados</td></tr>
-      <tr><td>Licença do MongoDB, se adotado</td><td>Parecer jurídico sobre a licença SSPL; alternativas compatíveis em software livre</td><td>Evita dependência de fornecedor</td></tr>
-      <tr><td>Formação</td><td>EGOV e parcerias com universidades</td><td>Custo baixo e grande efeito na adoção</td></tr>
-      <tr><td>Experiências com IA</td><td>Cooperação com o Centro de IA da FAPDF</td><td>Segue o Guia de Contratações de IA da SGDI</td></tr>
-    </tbody>
-  </table>
-  </div>
-  <p>Antes de contratar, o Estudo Técnico Preliminar responde, junto com a SGDI:</p>
-  <ul>
-    <li>se há atas de registro de preços ou contratos vigentes no GDF para armazenamento, processamento e visualização que possam ser aproveitados;</li>
-    <li>quais serviços precisam ser contratados, como engenharia de dados, sustentação e capacitação;</li>
-    <li>qual a pesquisa de preços e a fonte orçamentária, com a previsão no PDTIC da Casa Civil.</li>
-  </ul>
-  <p>Os contratos exigem formatos abertos e a devolução integral dos dados ao fim da vigência.</p>
-  <p>Os valores serão estimados no Estudo Técnico Preliminar, a partir dos preços de serviço da SGDI e de pesquisa no PNCP. Preferimos não apresentar números antes de ter essa base.</p>
-</section>
-
-<!-- ================= 15 RISCOS ================= -->
-<section class="part" id="riscos" aria-labelledby="h-riscos">
-  <div class="part-head"><span class="part-num" aria-hidden="true">17</span><h2 id="h-riscos">Riscos e como evitá-los</h2></div>
-  <div class="table-wrap">
-  <table>
-    <thead><tr><th scope="col">Risco</th><th scope="col">Chance</th><th scope="col">Impacto</th><th scope="col">Como evitar</th></tr></thead>
-    <tbody>
-      <tr><td>A sociedade enxergar o projeto como vigilância</td><td><span class="chip new">média</span></td><td><span class="chip risk">alto</span></td><td>Linhas vermelhas no decreto, dados agregados, relatório de impacto público, revisão pelo encarregado de dados e relatório anual de transparência</td></tr>
-      <tr><td>Uso eleitoral ou partidário dos dados</td><td><span class="chip ok">baixa</span></td><td><span class="chip risk">alto</span></td><td>Vedação expressa no decreto, perfis de acesso restritos, registro de todos os acessos e auditoria da CGDF</td></tr>
-      <tr><td>Órgãos não enviarem dados</td><td><span class="chip risk">alta</span></td><td><span class="chip risk">alto</span></td><td>Patrocínio da Governadora, dever previsto no decreto, termos de compartilhamento e início pelos dados já públicos</td></tr>
-      <tr><td>Confusão de papéis com a SGDI</td><td><span class="chip new">média</span></td><td><span class="chip new">médio</span></td><td>Portaria conjunta: padrões técnicos e integrações com a SGDI; uso e produtos com a Casa Civil</td></tr>
-      <tr><td>Números diferentes para a mesma coisa</td><td><span class="chip risk">alta</span></td><td><span class="chip new">médio</span></td><td>Catálogo com regra única de cálculo e validação do curador antes de publicar</td></tr>
-      <tr><td>Sobreposição com a Rede de Inteligência em Saúde</td><td><span class="chip new">média</span></td><td><span class="chip new">médio</span></td><td>Portaria conjunta: a Secretaria de Saúde continua dona dos dados e valida o que vai ao Gabinete</td></tr>
-      <tr><td>Painel bonito, mas pouco usado</td><td><span class="chip new">média</span></td><td><span class="chip risk">alto</span></td><td>Rotina com hora marcada, medição de uso e desenho validado com o Gabinete</td></tr>
-      <tr><td>A IA interpretar mal ironias, gírias e regionalismos</td><td><span class="chip new">média</span></td><td><span class="chip new">médio</span></td><td>Revisão humana dos alertas, treinamento com exemplos locais e taxa de acerto publicada</td></tr>
-      <tr><td>Tratar crítica legítima como boato</td><td><span class="chip new">média</span></td><td><span class="chip risk">alto</span></td><td>Triagem só com checagem independente, revisão de servidor e regra de nunca pedir remoção</td></tr>
-      <tr><td>Custo das ferramentas de redes sociais crescer</td><td><span class="chip new">média</span></td><td><span class="chip new">médio</span></td><td>Prioridade para canais próprios e fontes gratuitas, teto de gasto e fornecedor substituível</td></tr>
-      <tr><td>Vazamento ou incidente de segurança</td><td><span class="chip ok">baixa</span></td><td><span class="chip risk">alto</span></td><td>Criptografia, acesso mínimo necessário, auditoria e plano de resposta a incidentes</td></tr>
-      <tr><td>Descontinuidade numa troca de gestão</td><td><span class="chip new">média</span></td><td><span class="chip risk">alto</span></td><td>Decreto, equipe de carreira no núcleo, documentação e dados abertos de retorno</td></tr>
-    </tbody>
-  </table>
-  </div>
-</section>
-
-<!-- ================= 16 INDICADORES ================= -->
-<section class="part" id="indicadores" aria-labelledby="h-ind">
-  <div class="part-head"><span class="part-num" aria-hidden="true">18</span><h2 id="h-ind">Como saberemos que deu certo</h2></div>
-  <p class="lede">O sucesso não se mede pela quantidade de painéis, mas pelo uso que o Gabinete faz deles e pelo efeito nos serviços.</p>
-  <div class="table-wrap">
-  <table>
-    <thead><tr><th scope="col">O que medimos</th><th scope="col">Como</th><th scope="col">Meta</th></tr></thead>
-    <tbody>
-      <tr><td>Uso pelo Gabinete</td><td>Dias úteis em que a Governadora abriu o resumo da manhã</td><td>Pelo menos 80%</td></tr>
-      <tr><td>Reuniões guiadas por dados</td><td>Reuniões do Gabinete que começam pelo painel</td><td>Pelo menos 70%</td></tr>
-      <tr><td>Resposta ao Gabinete</td><td>Perguntas do Gabinete respondidas direto pelo painel</td><td>Todas as que usam indicadores do catálogo</td></tr>
-      <tr><td>Catálogo</td><td>Indicadores com responsável, definição e origem registrados</td><td>100%</td></tr>
-      <tr><td>Proteção</td><td>Fluxos com dado pessoal e relatório de impacto aprovado</td><td>100%</td></tr>
-      <tr><td>Agilidade</td><td>Tempo entre um alerta alto e a primeira resposta do órgão</td><td>Redução contínua</td></tr>
-      <tr><td>Antecipação</td><td>Crises percebidas pela plataforma antes da imprensa</td><td>A maioria delas</td></tr>
-      <tr><td>Cobertura</td><td>Fontes atualizadas com regularidade</td><td>Todos os órgãos prioritários</td></tr>
-      <tr><td>Qualidade</td><td>Fontes com ficha completa e testes de qualidade aprovados</td><td>Pelo menos 90%</td></tr>
-      <tr><td>Efeito no serviço</td><td>Manifestações respondidas a tempo nos temas que geraram alerta</td><td>Aumento consistente</td></tr>
-      <tr><td>Confiança</td><td>Acertos dos modelos de tema e tom, verificados por servidores</td><td>Pelo menos 80% por categoria</td></tr>
-      <tr><td>Transparência</td><td>Conjuntos agregados publicados como dados abertos</td><td>Pelo menos 10</td></tr>
-    </tbody>
-  </table>
-  </div>
-  <p class="note">Metas iniciais, a ajustar depois da primeira medição.</p>
-  <div class="fio"><p class="fio-selo"><span class="vi-selo">Caso Vale do Ipê</span></p><p>No caso, três indicadores contam a história: a crise foi percebida antes da imprensa (antecipação), a primeira resposta da Saúde veio no mesmo dia do alerta alto (agilidade) e as manifestações sobre a UPA voltaram a ser respondidas a tempo (efeito no serviço).</p></div>
-
-</section>
-
-<!-- ================= 17 DECISÕES ================= -->
+<!-- ================= 16 DECISÕES ================= -->
 <section class="part tight" id="decisoes" aria-labelledby="h-dec">
-  <div class="part-head"><span class="part-num" aria-hidden="true">19</span><h2 id="h-dec">Decisões sugeridas</h2></div>
+  <div class="part-head"><span class="part-num" aria-hidden="true">16</span><h2 id="h-dec">Decisões sugeridas</h2></div>
   <p class="lede">Algumas escolhas não são técnicas. A decisão de iniciar o projeto é do Secretário-Chefe da Casa Civil; as decisões de condução são da Casa Civil; e o projeto conta com o patrocínio e a aprovação da Governadora. Sugerimos as decisões abaixo.</p>
 
   <h3>Ao Secretário-Chefe da Casa Civil</h3>
