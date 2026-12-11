@@ -519,6 +519,15 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   #pessoas h3{break-after:avoid}
 }
 @media print{#arquitetura .cols{grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem 1.1rem;margin:.6rem 0}}
+/* Revisão visual: figuras */
+.tr-mark{font-style:normal;font-family:var(--sans);font-size:.72rem;font-weight:700;padding:.12rem .55rem;border-radius:999px;background:var(--planalto);color:#fff}
+.tr-mark.gente{background:#7A5600}
+.ladder li:nth-child(1)::before{background:#123B63}.ladder li:nth-child(2)::before{background:#1E5A8C}.ladder li:nth-child(3)::before{background:#5E86AD;color:#fff}.ladder li:nth-child(4)::before{background:#A9C2DB;color:#123B63}
+.ladder h4 .chip{margin-left:.4rem;vertical-align:middle}
+@media (min-width:821px){.ladder li:nth-child(2){margin-left:5%}.ladder li:nth-child(3){margin-left:10%}.ladder li:nth-child(4){margin-left:15%}}
+.dot.in{background:#7FB4E6}.dot.out{background:#9CCB84}
+.drill .step-t{color:#C3D5E8}.drill .muted{opacity:1;color:#C3D5E8}.mock .bar span,.kpi span{color:#C3D5E8}
+@media print{.tr-mark{-webkit-print-color-adjust:exact;print-color-adjust:exact}.ladder li:nth-child(2){margin-left:5%}.ladder li:nth-child(3){margin-left:10%}.ladder li:nth-child(4){margin-left:15%}}
 </style>
 </head>
 <body>
@@ -575,32 +584,31 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
     <figure class="cover-flow">
       <svg class="d" viewBox="0 0 1000 250" role="img" aria-labelledby="cf-t cf-d" font-family="Archivo, Helvetica Neue, Arial, sans-serif">
         <title id="cf-t">Como o dado chega a quem decide</title>
-        <desc id="cf-d">Dados do governo, dados abertos e sensores passam por uma entrada protegida, são guardados nas camadas bruta, tratada e pronta, viram painéis e alertas e chegam ao Gabinete da Governadora e ao Gabinete da Casa Civil.</desc>
+        <desc id="cf-d">Dados de dentro, dos sistemas do governo, e dados de fora, das fontes abertas, passam por uma entrada protegida, seguem pelas camadas bruta, tratada e pronta, viram painéis e alertas e chegam ao Gabinete da Governadora e ao Gabinete da Casa Civil.</desc>
         <defs><marker id="cfa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#E6EEF6"/></marker></defs>
         <g fill="none" stroke-width="3" stroke-linecap="round">
-          <path class="flow" d="M200 41 C228 41 226 125 252 125" stroke="#8FB3D9"/>
-          <path class="flow" d="M200 125 H252" stroke="#A9C77F"/>
-          <path class="flow" d="M200 209 C228 209 226 125 252 125" stroke="#E9A800"/>
-          <path class="flow" d="M308 125 H354" stroke="#E6EEF6" marker-end="url(#cfa)"/>
-          <path class="flow" d="M560 125 H594" stroke="#E6EEF6" marker-end="url(#cfa)"/>
+          <path class="flow" d="M200 65 C228 65 226 125 252 125" stroke="#8FB3D9"/>
+          <path class="flow" d="M200 185 C228 185 226 125 252 125" stroke="#A9C77F"/>
+          <path class="flow" d="M308 125 C334 125 330 37 354 37" stroke="#E6EEF6" marker-end="url(#cfa)"/>
+          <path d="M460 69 V88" stroke="#E6EEF6" marker-end="url(#cfa)"/>
+          <path d="M460 157 V176" stroke="#E6EEF6" marker-end="url(#cfa)"/>
+          <path class="flow" d="M560 213 C582 213 574 150 594 150" stroke="#E6EEF6" marker-end="url(#cfa)"/>
           <path class="flow" d="M740 116 C764 116 762 69 784 69" stroke="#E9A800" marker-end="url(#cfa)"/>
           <path class="flow" d="M740 134 C764 134 762 181 784 181" stroke="#E9A800" marker-end="url(#cfa)"/>
         </g>
-        <rect x="0" y="5" width="200" height="72" rx="10" fill="#1E5A8C" stroke="#5E86AD"/>
-        <text x="18" y="36" font-size="16" font-weight="700" fill="#fff">Dados do governo</text><text x="18" y="58" font-size="12.5" fill="#E6EEF6">Ouvidoria, saúde, obras</text>
-        <rect x="0" y="89" width="200" height="72" rx="10" fill="#4F6F2F"/>
-        <text x="18" y="120" font-size="16" font-weight="700" fill="#fff">Dados abertos</text><text x="18" y="142" font-size="12.5" fill="#EEF4E4">IBGE, DataSUS, INMET</text>
-        <rect x="0" y="173" width="200" height="72" rx="10" fill="#E9A800"/>
-        <text x="18" y="204" font-size="16" font-weight="700" fill="#1D1600">Sensores e escuta</text><text x="18" y="226" font-size="12.5" fill="#3D2C00">Clima, água, filas, imprensa</text>
+        <rect x="0" y="20" width="200" height="90" rx="10" fill="#1E5A8C" stroke="#5E86AD"/>
+        <text x="18" y="54" font-size="17" font-weight="700" fill="#fff">Dados de dentro</text><text x="18" y="76" font-size="13" fill="#E6EEF6">sistemas do governo:</text><text x="18" y="93" font-size="13" fill="#E6EEF6">Ouvidoria, saúde, obras</text>
+        <rect x="0" y="140" width="200" height="90" rx="10" fill="#4F6F2F"/>
+        <text x="18" y="174" font-size="17" font-weight="700" fill="#fff">Dados de fora</text><text x="18" y="196" font-size="13" fill="#EEF4E4">fontes abertas:</text><text x="18" y="213" font-size="13" fill="#EEF4E4">imprensa, buscas, redes</text>
         <path d="M280 89 L308 100 L308 127 C308 145 294 157 280 163 C266 157 252 145 252 127 L252 100 Z" fill="#fff"/>
         <path d="M268 126 L277 135 L293 116" fill="none" stroke="#123B63" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
         <text x="280" y="186" text-anchor="middle" font-size="12.5" font-weight="600" fill="#fff">Entrada</text><text x="280" y="202" text-anchor="middle" font-size="12.5" font-weight="600" fill="#fff">protegida</text>
-        <rect x="360" y="5" width="200" height="72" rx="10" fill="#2B5482"/>
-        <text x="378" y="36" font-size="16" font-weight="700" fill="#fff">Bruta</text><text x="378" y="58" font-size="12.5" fill="#D5E2EF">original, já protegida</text>
-        <rect x="360" y="89" width="200" height="72" rx="10" fill="#1E5A8C" stroke="#5E86AD"/>
-        <text x="378" y="120" font-size="16" font-weight="700" fill="#fff">Tratada</text><text x="378" y="142" font-size="12.5" fill="#D5E2EF">limpa e sem identificação</text>
-        <rect x="360" y="173" width="200" height="72" rx="10" fill="#fff"/>
-        <text x="378" y="204" font-size="16" font-weight="700" fill="#123B63">Pronta</text><text x="378" y="226" font-size="12.5" fill="#4A5568">indicadores para o painel</text>
+        <rect x="360" y="5" width="200" height="64" rx="10" fill="#2B5482"/>
+        <text x="378" y="32" font-size="16" font-weight="700" fill="#fff">Bruta</text><text x="378" y="53" font-size="13" fill="#D5E2EF">original, já protegida</text>
+        <rect x="360" y="93" width="200" height="64" rx="10" fill="#1E5A8C" stroke="#5E86AD"/>
+        <text x="378" y="120" font-size="16" font-weight="700" fill="#fff">Tratada</text><text x="378" y="141" font-size="13" fill="#D5E2EF">limpa e sem identificação</text>
+        <rect x="360" y="181" width="200" height="64" rx="10" fill="#fff"/>
+        <text x="378" y="208" font-size="16" font-weight="700" fill="#123B63">Pronta</text><text x="378" y="229" font-size="13" fill="#4A5568">indicadores para o painel</text>
         <rect x="600" y="73" width="140" height="96" rx="8" fill="#0C2A48" stroke="#BFD3E8" stroke-width="2"/>
         <g fill="#5E86AD">
           <rect class="grow" x="616" y="127" width="14" height="28" rx="2"/>
@@ -618,26 +626,26 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
         <text x="810" y="176" font-size="17" font-weight="700" fill="#1D1600">Gabinete da</text><text x="810" y="199" font-size="17" font-weight="700" fill="#1D1600">Casa Civil</text>
       </svg>
       <svg class="m" viewBox="0 0 360 700" role="img" aria-labelledby="cfm-t" font-family="Archivo, Helvetica Neue, Arial, sans-serif">
-        <title id="cfm-t">Como o dado chega a quem decide: fontes, entrada protegida, camadas bruta, tratada e pronta, painéis e alertas, Gabinetes</title>
+        <title id="cfm-t">Como o dado chega a quem decide: dados de dentro e de fora, entrada protegida, camadas bruta, tratada e pronta, painéis e alertas, Gabinetes</title>
         <defs><marker id="cfam" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#E6EEF6"/></marker></defs>
-        <rect x="0" y="20" width="110" height="72" rx="9" fill="#1E5A8C" stroke="#5E86AD"/><text x="55" y="51" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Dados do</text><text x="55" y="69" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">governo</text>
-        <rect x="125" y="20" width="110" height="72" rx="9" fill="#4F6F2F"/><text x="180" y="51" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Dados</text><text x="180" y="69" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">abertos</text>
-        <rect x="250" y="20" width="110" height="72" rx="9" fill="#E9A800"/><text x="305" y="51" text-anchor="middle" font-size="14" font-weight="700" fill="#1D1600">Sensores</text><text x="305" y="69" text-anchor="middle" font-size="14" font-weight="700" fill="#1D1600">e escuta</text>
+        <rect x="0" y="20" width="172" height="72" rx="9" fill="#1E5A8C" stroke="#5E86AD"/><text x="86" y="50" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Dados de dentro</text><text x="86" y="71" text-anchor="middle" font-size="12.5" fill="#E6EEF6">sistemas do governo</text>
+        <rect x="188" y="20" width="172" height="72" rx="9" fill="#4F6F2F"/><text x="274" y="50" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Dados de fora</text><text x="274" y="71" text-anchor="middle" font-size="12.5" fill="#EEF4E4">fontes abertas</text>
         <g fill="none" stroke-width="3" stroke-linecap="round">
-          <path class="flow" d="M55 92 C55 120 180 112 180 136" stroke="#8FB3D9"/>
-          <path class="flow" d="M180 92 V136" stroke="#A9C77F"/>
-          <path class="flow" d="M305 92 C305 120 180 112 180 136" stroke="#E9A800"/>
+          <path class="flow" d="M86 92 C86 120 180 112 180 136" stroke="#8FB3D9"/>
+          <path class="flow" d="M274 92 C274 120 180 112 180 136" stroke="#A9C77F"/>
           <path class="flow" d="M180 206 V228" stroke="#E6EEF6" marker-end="url(#cfam)"/>
-          <path class="flow" d="M180 412 V432" stroke="#E6EEF6" marker-end="url(#cfam)"/>
+          <path d="M180 282 V297" stroke="#E6EEF6" marker-end="url(#cfam)"/>
+          <path d="M180 348 V363" stroke="#E6EEF6" marker-end="url(#cfam)"/>
+          <path class="flow" d="M180 414 V432" stroke="#E6EEF6" marker-end="url(#cfam)"/>
           <path class="flow" d="M180 572 C180 594 88 590 88 610" stroke="#E9A800" marker-end="url(#cfam)"/>
           <path class="flow" d="M180 572 C180 594 272 590 272 610" stroke="#E9A800" marker-end="url(#cfam)"/>
         </g>
         <path d="M180 138 L206 148 L206 172 C206 189 193 199 180 205 C167 199 154 189 154 172 L154 148 Z" fill="#fff"/>
         <path d="M169 171 L177 179 L192 162" fill="none" stroke="#123B63" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
         <text x="218" y="168" font-size="13" font-weight="600" fill="#fff">Entrada</text><text x="218" y="184" font-size="13" font-weight="600" fill="#fff">protegida</text>
-        <rect x="40" y="234" width="280" height="52" rx="8" fill="#2B5482"/><text x="58" y="265" font-size="14" fill="#fff"><tspan font-weight="700">Bruta</tspan>: original, já protegida</text>
-        <rect x="40" y="296" width="280" height="52" rx="8" fill="#1E5A8C" stroke="#5E86AD"/><text x="58" y="327" font-size="14" fill="#fff"><tspan font-weight="700">Tratada</tspan>: sem identificação</text>
-        <rect x="40" y="358" width="280" height="52" rx="8" fill="#fff"/><text x="58" y="389" font-size="14" fill="#123B63"><tspan font-weight="700">Pronta</tspan>: indicadores</text>
+        <rect x="40" y="234" width="280" height="48" rx="8" fill="#2B5482"/><text x="58" y="263" font-size="14" fill="#fff"><tspan font-weight="700">Bruta</tspan>: original, já protegida</text>
+        <rect x="40" y="300" width="280" height="48" rx="8" fill="#1E5A8C" stroke="#5E86AD"/><text x="58" y="329" font-size="14" fill="#fff"><tspan font-weight="700">Tratada</tspan>: sem identificação</text>
+        <rect x="40" y="366" width="280" height="48" rx="8" fill="#fff"/><text x="58" y="395" font-size="14" fill="#123B63"><tspan font-weight="700">Pronta</tspan>: indicadores</text>
         <rect x="110" y="438" width="140" height="90" rx="8" fill="#0C2A48" stroke="#BFD3E8" stroke-width="2"/>
         <g fill="#5E86AD">
           <rect class="grow" x="126" y="488" width="14" height="28" rx="2"/>
@@ -665,18 +673,18 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
     <li><a href="#sumario"><span>—</span><span>Sumário executivo</span></a></li>
     <li><a href="#antecipar"><span>1</span><span>Saber antes para decidir melhor</span></a></li>
     <li><a href="#contexto"><span>2</span><span>Por que este projeto</span></a></li>
-    <li><a href="#visao"><span>3</span><span>Aonde queremos chegar e o que não faremos</span></a></li>
-    <li><a href="#marco"><span>4</span><span>Base legal e atos necessários</span></a></li>
-    <li><a href="#governanca"><span>5</span><span>Quem faz o quê</span></a></li>
-    <li><a href="#sensores"><span>6</span><span>Como vamos escutar o cidadão</span></a></li>
-    <li><a href="#fontes"><span>7</span><span>De onde vêm os dados</span></a></li>
-    <li><a href="#inteligencia"><span>8</span><span>Como o dado vira inteligência</span></a></li>
+    <li><a href="#paineis"><span>3</span><span>O que o Gabinete vai ver</span></a></li>
+    <li><a href="#rito"><span>4</span><span>A rotina de dados no Gabinete</span></a></li>
+    <li><a href="#sensores"><span>5</span><span>Como vamos escutar o cidadão</span></a></li>
+    <li><a href="#fontes"><span>6</span><span>De onde vêm os dados</span></a></li>
+    <li><a href="#inteligencia"><span>7</span><span>Como o dado vira inteligência</span></a></li>
+    <li><a href="#visao"><span>8</span><span>Aonde queremos chegar e o que não faremos</span></a></li>
     <li><a href="#cuidados"><span>9</span><span>Cuidados com dados pessoais</span></a></li>
     <li><a href="#arquitetura"><span>10</span><span>A estrutura técnica</span></a></li>
-    <li><a href="#paineis"><span>11</span><span>O que o Gabinete vai ver</span></a></li>
-    <li><a href="#rito"><span>12</span><span>A rotina de dados no Gabinete</span></a></li>
-    <li><a href="#passos"><span>13</span><span>O caminho de implantação</span></a></li>
-    <li><a href="#pessoas"><span>14</span><span>Pessoas e cultura</span></a></li>
+    <li><a href="#governanca"><span>11</span><span>Quem faz o quê</span></a></li>
+    <li><a href="#pessoas"><span>12</span><span>Pessoas e cultura</span></a></li>
+    <li><a href="#marco"><span>13</span><span>Base legal e atos necessários</span></a></li>
+    <li><a href="#passos"><span>14</span><span>O caminho de implantação</span></a></li>
     <li><a href="#decisoes"><span>15</span><span>Decisões sugeridas</span></a></li>
     <li><a href="#anexo-a"><span>A</span><span>Minuta de decreto</span></a></li>
     <li><a href="#anexo-b"><span>B</span><span>Minuta de portaria</span></a></li>
@@ -767,27 +775,28 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
       <title id="vi-ch-t">IPS e IRR de saúde em Vale do Ipê ao longo da semana</title>
       <desc id="vi-ch-d">IPS: segunda 0,31; terça 0,55; quarta 0,78; quinta 0,83; sexta 0,86; semana seguinte 0,42. IRR: segunda 0,18; terça 0,24; quarta 0,38; quinta 0,84; sexta 0,80; semana seguinte 0,25.</desc>
       <g font-family="Archivo, sans-serif" font-size="11" fill="#4A5568">
+        <rect x="60" y="54" width="480" height="51" fill="#FFF4D1"/>
+        <rect x="60" y="20" width="480" height="34" fill="#FBE3DD"/>
         <line x1="60" y1="190" x2="540" y2="190" stroke="#CBD6E2"/>
-        <line x1="60" y1="105.0" x2="540" y2="105.0" stroke="#9AA8B8" stroke-dasharray="4 4"/>
-        <line x1="60" y1="54.0" x2="540" y2="54.0" stroke="#A63A26" stroke-dasharray="4 4" opacity=".6"/>
+        <line x1="60" y1="105.0" x2="540" y2="105.0" stroke="#B88A00" stroke-dasharray="4 4"/>
+        <line x1="60" y1="54.0" x2="540" y2="54.0" stroke="#A63A26" stroke-dasharray="4 4"/>
         <text x="4" y="109.0">0,5 médio</text><text x="4" y="58.0">0,8 alto</text><text x="4" y="194">0</text>
-        <rect x="430" y="14" width="28" height="176" fill="#FFF4D1"/>
-        <text x="444" y="12" text-anchor="middle" fill="#172133" font-weight="700">decisão</text>
-        <text x="252" y="45.4" text-anchor="middle" fill="#172133">melhor hora de agir</text>
+        <g stroke="#172133" stroke-width="1"><line x1="252" y1="16" x2="252" y2="50"/><line x1="348" y1="16" x2="348" y2="39"/><line x1="444" y1="16" x2="444" y2="36"/></g>
+        <g fill="#172133" font-weight="700"><text x="252" y="12" text-anchor="middle">melhor hora de agir</text><text x="348" y="12" text-anchor="middle">alerta alto</text><text x="444" y="12" text-anchor="middle">decisão</text></g>
         <text x="60" y="212" text-anchor="middle">Seg</text><text x="156" y="212" text-anchor="middle">Ter</text><text x="252" y="212" text-anchor="middle">Qua</text><text x="348" y="212" text-anchor="middle">Qui</text><text x="444" y="212" text-anchor="middle">Sex</text><text x="540" y="212" text-anchor="middle">Semana seguinte</text>
       </g>
-      <polyline points="60,137.3 156,96.5 252,57.4 348,48.9 444,43.8 540,118.6" fill="none" stroke="#1E5A8C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="60" cy="137.3" r="5" fill="#1E5A8C" stroke="#fff" stroke-width="2"><title>IPS, Seg: 0,31</title></circle><circle cx="156" cy="96.5" r="5" fill="#1E5A8C" stroke="#fff" stroke-width="2"><title>IPS, Ter: 0,55</title></circle><circle cx="252" cy="57.4" r="5" fill="#1E5A8C" stroke="#fff" stroke-width="2"><title>IPS, Qua: 0,78</title></circle><circle cx="348" cy="48.9" r="5" fill="#1E5A8C" stroke="#fff" stroke-width="2"><title>IPS, Qui: 0,83</title></circle><circle cx="444" cy="43.8" r="5" fill="#1E5A8C" stroke="#fff" stroke-width="2"><title>IPS, Sex: 0,86</title></circle><circle cx="540" cy="118.6" r="5" fill="#1E5A8C" stroke="#fff" stroke-width="2"><title>IPS, Semana seguinte: 0,42</title></circle>
-      <polyline points="60,159.4 156,149.2 252,125.4 348,47.2 444,54.0 540,147.5" fill="none" stroke="#C2611F" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="60" cy="159.4" r="5" fill="#C2611F" stroke="#fff" stroke-width="2"><title>IRR, Seg: 0,18</title></circle><circle cx="156" cy="149.2" r="5" fill="#C2611F" stroke="#fff" stroke-width="2"><title>IRR, Ter: 0,24</title></circle><circle cx="252" cy="125.4" r="5" fill="#C2611F" stroke="#fff" stroke-width="2"><title>IRR, Qua: 0,38</title></circle><circle cx="348" cy="47.2" r="5" fill="#C2611F" stroke="#fff" stroke-width="2"><title>IRR, Qui: 0,84</title></circle><circle cx="444" cy="54.0" r="5" fill="#C2611F" stroke="#fff" stroke-width="2"><title>IRR, Sex: 0,80</title></circle><circle cx="540" cy="147.5" r="5" fill="#C2611F" stroke="#fff" stroke-width="2"><title>IRR, Semana seguinte: 0,25</title></circle>
+      <polyline points="60,137.3 156,96.5 252,57.4 348,48.9 444,43.8 540,118.6" fill="none" stroke="#1E5A8C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="60" cy="137.3" r="5" fill="#1E5A8C" stroke="#fff" stroke-width="2"><title>IPS, Seg: 0,31</title></circle><circle cx="156" cy="96.5" r="5" fill="#1E5A8C" stroke="#fff" stroke-width="2"><title>IPS, Ter: 0,55</title></circle><circle cx="252" cy="57.4" r="5" fill="#1E5A8C" stroke="#fff" stroke-width="2"><title>IPS, Qua: 0,78</title></circle><circle cx="348" cy="48.9" r="7" fill="#1E5A8C" stroke="#fff" stroke-width="2"><title>IPS, Qui: 0,83</title></circle><circle cx="444" cy="43.8" r="5" fill="#1E5A8C" stroke="#fff" stroke-width="2"><title>IPS, Sex: 0,86</title></circle><circle cx="540" cy="118.6" r="5" fill="#1E5A8C" stroke="#fff" stroke-width="2"><title>IPS, Semana seguinte: 0,42</title></circle>
+      <polyline points="60,159.4 156,149.2 252,125.4 348,47.2 444,54.0 540,147.5" fill="none" stroke="#C2611F" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="60" cy="159.4" r="5" fill="#C2611F" stroke="#fff" stroke-width="2"><title>IRR, Seg: 0,18</title></circle><circle cx="156" cy="149.2" r="5" fill="#C2611F" stroke="#fff" stroke-width="2"><title>IRR, Ter: 0,24</title></circle><circle cx="252" cy="125.4" r="5" fill="#C2611F" stroke="#fff" stroke-width="2"><title>IRR, Qua: 0,38</title></circle><circle cx="348" cy="47.2" r="7" fill="#C2611F" stroke="#fff" stroke-width="2"><title>IRR, Qui: 0,84</title></circle><circle cx="444" cy="54.0" r="5" fill="#C2611F" stroke="#fff" stroke-width="2"><title>IRR, Sex: 0,80</title></circle><circle cx="540" cy="147.5" r="5" fill="#C2611F" stroke="#fff" stroke-width="2"><title>IRR, Semana seguinte: 0,25</title></circle>
       <g font-family="Archivo, sans-serif" font-size="12" font-weight="700" fill="#172133">
         <text x="552" y="122.6">IPS 0,42</text><text x="552" y="151.5">IRR 0,25</text>
       </g>
     </svg>
-    <figcaption>O IPS (azul) mostra a pressão sobre o serviço; o IRR (laranja), a repercussão pública. Na quarta, o problema já era real e ainda pouco debatido. Na quinta, os dois passam de 0,8 e o alerta alto é emitido. Depois das providências, os dois caem.</figcaption>
+    <figcaption>O IPS (azul) mostra a pressão sobre o serviço; o IRR (laranja), a repercussão pública. A faixa amarela é a zona de alerta médio e a vermelha, a de alerta alto. Na quarta, o problema já era real e pouco debatido. Na quinta, os dois entram na faixa vermelha. Depois das providências, os dois caem.</figcaption>
   </figure>
     <div class="trail-block">
     <h4 class="vi-sub">A jornada de um dado: a reclamação de Dona Lúcia</h4>
     <p class="vi-intro">Uma única ligação ao 162 mostra como o dado é consumido e muda de natureza a cada etapa, até virar inteligência na mesa de quem decide.</p>
-    <ol class="trail"><li><div class="tr-h"><b>Chegada</b><span>Entrada protegida</span></div><p>Dona Lúcia liga para o 162 na quarta, às 9h14.</p><p class="tr-rec">“Esperei mais de cinco horas na UPA de Vale do Ipê e fui embora sem atendimento.” Junto vêm nome, CPF, telefone e endereço.</p></li><li><div class="tr-h"><b>Dado original</b><span>Camada bruta</span></div><p>Antes de ser guardado, o registro perde o que identifica a pessoa.</p><p class="tr-rec">Manifestação A7F3 · canal 162 · quarta, 9h14 · Vale do Ipê · texto sem nome, CPF ou telefone</p></li><li><div class="tr-h"><b>Dado tratado</b><span>Camada tratada</span></div><p>O texto é lido, classificado e localizado. Registros repetidos são unidos.</p><p class="tr-rec">tema: fila em UPA · serviço: UPA Vale do Ipê · tom: negativo · Região de Saúde: Oeste</p></li><li><div class="tr-h"><b>Indicador</b><span>Camada pronta</span></div><p>A manifestação deixa de ser uma: vira parte de um número com dono e regra.</p><p class="tr-rec">312 manifestações de saúde em Vale do Ipê nos últimos sete dias · o normal seria 104 · 70% sem resposta no prazo</p></li><li><div class="tr-h"><b>Detecção</b><span>Sinal fora do normal</span></div><p>O sistema compara a semana com o ritmo esperado e dispara o índice.</p><p class="tr-rec">volume no triplo do esperado · IPS 0,78 · alerta médio para a Saúde</p></li><li><div class="tr-h"><b>Inteligência</b><span>Leitura cruzada</span></div><p>O indicador encontra os outros sinais e ganha explicação e tendência.</p><p class="tr-rec">dengue +45% · chuva prevista · UBS fechada com obra parada · boato do soro → “a pressão vem da UBS fechada e do início de um surto, e tende a piorar com a chuva”</p></li><li><div class="tr-h"><b>Decisão</b><span>Ação com responsável</span></div><p>A inteligência chega a quem decide, no formato de uma providência.</p><p class="tr-rec">alerta alto na quinta · sexta, 8h30 · Saúde, SLU, Obras e SECOM com providências definidas · cada providência registrada no painel · IPS volta a 0,42</p></li></ol>
+    <ol class="trail"><li><div class="tr-h"><b>Chegada</b><span>Entrada protegida</span></div><p>Dona Lúcia liga para o 162 na quarta, às 9h14.</p><p class="tr-rec">“Esperei mais de cinco horas na UPA de Vale do Ipê e fui embora sem atendimento.” Junto vêm nome, CPF, telefone e endereço.</p></li><li><div class="tr-h"><b>Dado original</b><span>Camada bruta</span><em class="tr-mark">daqui em diante, sem nome, CPF ou telefone</em></div><p>Antes de ser guardado, o registro perde o que identifica a pessoa.</p><p class="tr-rec">Manifestação A7F3 · canal 162 · quarta, 9h14 · Vale do Ipê · texto sem nome, CPF ou telefone</p></li><li><div class="tr-h"><b>Dado tratado</b><span>Camada tratada</span></div><p>O texto é lido, classificado e localizado. Registros repetidos são unidos.</p><p class="tr-rec">tema: fila em UPA · serviço: UPA Vale do Ipê · tom: negativo · Região de Saúde: Oeste</p></li><li><div class="tr-h"><b>Indicador</b><span>Camada pronta</span></div><p>A manifestação deixa de ser uma: vira parte de um número com dono e regra.</p><p class="tr-rec">312 manifestações de saúde em Vale do Ipê nos últimos sete dias · o normal seria 104 · 70% sem resposta no prazo</p></li><li><div class="tr-h"><b>Detecção</b><span>Sinal fora do normal</span></div><p>O sistema compara a semana com o ritmo esperado e dispara o índice.</p><p class="tr-rec">volume no triplo do esperado · IPS 0,78 · alerta médio para a Saúde</p></li><li><div class="tr-h"><b>Inteligência</b><span>Leitura cruzada</span></div><p>O indicador encontra os outros sinais e ganha explicação e tendência.</p><p class="tr-rec">dengue +45% · chuva prevista · UBS fechada com obra parada · boato do soro → “a pressão vem da UBS fechada e do início de um surto, e tende a piorar com a chuva”</p></li><li><div class="tr-h"><b>Decisão</b><span>Ação com responsável</span><em class="tr-mark gente">daqui em diante, decisão de pessoas</em></div><p>A inteligência chega a quem decide, no formato de uma providência.</p><p class="tr-rec">alerta alto na quinta · sexta, 8h30 · Saúde, SLU, Obras e SECOM com providências definidas · cada providência registrada no painel · IPS volta a 0,42</p></li></ol>
     </div>
     <div class="vi-cmp">
       <div><h4>Sem a Casa de Dados</h4><p>Cada órgão vê só a sua parte. O problema aparece no domingo, numa reportagem sobre a UPA lotada, com o boato já espalhado e um requerimento a caminho na Câmara Legislativa. O governo passa a semana seguinte explicando.</p></div>
@@ -800,29 +809,33 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   <p>Quase todo problema dá sinais antes de virar notícia: uma reclamação a mais, uma fila que cresce, uma busca que dispara. Entre o primeiro sinal e a manchete há um intervalo, e a Casa de Dados trabalha nele.</p>
   <figure>
     <div class="fig-scroll">
-    <svg viewBox="0 0 960 360" role="img" aria-labelledby="jan-t jan-d" font-family="Archivo, Helvetica Neue, Arial, sans-serif">
-      <title id="jan-t">A janela de antecipação</title>
-      <desc id="jan-d">Gráfico ilustrativo. Um problema cresce com o tempo. Os primeiros sinais aparecem cedo; a Casa de Dados emite o alerta e o governo age, e o problema diminui. Sem esse alerta, o problema continua crescendo até virar manchete e crise. O intervalo entre o alerta e a manchete é o tempo ganho para agir.</desc>
-      <rect x="380" y="34" width="300" height="270" fill="#FFF4D1"/>
-      <text x="530" y="62" text-anchor="middle" font-size="17" font-weight="700" fill="#7A5600">Tempo ganho para agir</text>
+    <svg viewBox="0 0 960 372" role="img" aria-labelledby="jan-t jan-d" font-family="Archivo, Helvetica Neue, Arial, sans-serif">
+      <title id="jan-t">A janela de antecipação no caso Vale do Ipê</title>
+      <desc id="jan-d">Gráfico ilustrativo com a semana do caso Vale do Ipê. Os primeiros sinais aparecem na segunda. Na terça, a Casa de Dados emite o alerta médio; na quinta, o alerta alto; na sexta, a Casa Civil decide, e o problema diminui. Sem a Casa de Dados, o problema continuaria crescendo até a reportagem de domingo. Entre o alerta de terça e a reportagem de domingo há cinco dias ganhos para agir.</desc>
+      <rect x="250" y="34" width="650" height="266" fill="#EAF1F7"/>
+      <text x="266" y="62" font-size="18" font-weight="700" fill="#123B63">5 dias ganhos para agir</text>
       <path d="M60 300 H940" stroke="#CBD6E2" stroke-width="1.5"/>
       <path d="M60 300 V30" stroke="#CBD6E2" stroke-width="1.5"/>
-      <text x="940" y="326" text-anchor="end" font-size="14" fill="#4A5568">tempo</text>
-      <text x="44" y="40" text-anchor="end" font-size="14" fill="#4A5568" transform="rotate(-90 44 40)">tamanho do problema</text>
-      <path d="M60 292 C120 292 160 290 200 286 C260 280 320 260 380 232 C460 198 560 150 680 100 C770 64 860 48 940 42" fill="none" stroke="#8A96A8" stroke-width="3.5" stroke-dasharray="9 7"/>
-      <path d="M60 292 C120 292 160 290 200 286 C260 280 320 260 380 232 C430 212 470 214 520 236 C600 268 760 284 940 288" fill="none" stroke="#4F6F2F" stroke-width="4.5"/>
-      <circle cx="200" cy="286" r="8" fill="#1E5A8C"/>
-      <text x="200" y="262" text-anchor="middle" font-size="14.5" font-weight="700" fill="#123B63">Primeiros sinais</text>
-      <circle cx="380" cy="232" r="10" fill="#A63A26"/>
-      <text x="372" y="196" text-anchor="end" font-size="14.5" font-weight="700" fill="#A63A26">Alerta da Casa de Dados</text>
-      <text x="372" y="214" text-anchor="end" font-size="13.5" fill="#4A5568">e o governo age</text>
-      <circle cx="680" cy="100" r="9" fill="#8A96A8"/>
-      <text x="664" y="90" text-anchor="end" font-size="14.5" font-weight="700" fill="#4A5568">Vira manchete</text>
-      <text x="930" y="34" text-anchor="end" font-size="14.5" font-weight="700" fill="#4A5568">Crise</text>
-      <text x="930" y="264" text-anchor="end" font-size="14.5" font-weight="700" fill="#4F6F2F">Problema resolvido cedo</text>
+      <text x="44" y="40" text-anchor="end" font-size="15" fill="#4A5568" transform="rotate(-90 44 40)">tamanho do problema</text>
+      <g font-size="15" fill="#4A5568" text-anchor="middle"><text x="120" y="324">Seg</text><text x="250" y="324">Ter</text><text x="380" y="324">Qua</text><text x="510" y="324">Qui</text><text x="640" y="324">Sex</text><text x="770" y="324">Sáb</text><text x="900" y="324">Dom</text></g>
+      <path d="M380 222 C430 204 470 184 510 166 S590 132 640 114 S720 84 770 72 S860 58 900 54" fill="none" stroke="#8A96A8" stroke-width="3.5" stroke-dasharray="9 7"/>
+      <path d="M60 292 C90 292 100 290 120 288 S200 274 250 262 S330 240 380 222 S460 202 510 198 S590 190 640 194 S720 216 770 230 S860 246 900 250" fill="none" stroke="#1E5A8C" stroke-width="4.5"/>
+      <circle cx="120" cy="288" r="7" fill="#8A96A8"/>
+      <text x="120" y="270" text-anchor="middle" font-size="14" fill="#4A5568">Primeiros sinais</text>
+      <circle cx="250" cy="262" r="10" fill="#1E5A8C" stroke="#fff" stroke-width="2"/>
+      <text x="240" y="246" text-anchor="end" font-size="15" font-weight="700" fill="#123B63">Alerta médio</text>
+      <circle cx="510" cy="198" r="8" fill="#1E5A8C" stroke="#fff" stroke-width="2"/>
+      <text x="510" y="226" text-anchor="middle" font-size="15" font-weight="700" fill="#123B63">Alerta alto</text>
+      <circle cx="640" cy="194" r="8" fill="#1E5A8C" stroke="#fff" stroke-width="2"/>
+      <text x="640" y="222" text-anchor="middle" font-size="15" font-weight="700" fill="#123B63">Decisão às 8h30</text>
+      <circle cx="900" cy="54" r="9" fill="#8A96A8"/>
+      <text x="890" y="96" text-anchor="end" font-size="15" font-weight="700" fill="#4A5568">Reportagem sobre a UPA lotada</text>
+      <text x="890" y="115" text-anchor="end" font-size="14" fill="#4A5568">sem a Casa de Dados</text>
+      <text x="890" y="278" text-anchor="end" font-size="15" font-weight="700" fill="#123B63">Com a Casa de Dados: fila volta ao normal</text>
+      <g font-size="14" fill="#4A5568"><path d="M60 352 H100" stroke="#1E5A8C" stroke-width="4.5"/><text x="108" y="357">com o alerta</text><path d="M230 352 H270" stroke="#8A96A8" stroke-width="3.5" stroke-dasharray="9 7"/><text x="278" y="357">sabendo só pela imprensa</text></g>
     </svg>
     </div>
-    <figcaption>Ilustração. A linha tracejada mostra o que acontece quando o governo só fica sabendo pela imprensa; a linha verde, quando o alerta chega antes.</figcaption>
+    <figcaption>Ilustração com a semana do caso Vale do Ipê.</figcaption>
   </figure>
 
   </div>
@@ -857,7 +870,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   </div>
 </section>
 
-<!-- ================= 3 CONTEXTO ================= -->
+<!-- ================= 2 CONTEXTO ================= -->
 <section class="part tight" id="contexto" aria-labelledby="h-contexto">
   <div class="part-head"><span class="part-num" aria-hidden="true">2</span><h2 id="h-contexto">Por que este projeto</h2></div>
   <p>O governo já tem informação suficiente para perceber quase todo problema antes que ele cresça. Ela vem de dois lados. De dentro, vem da Ouvidoria, das filas da saúde, do SEI e das obras. De fora, vem da imprensa, das buscas na internet e dos comentários públicos sobre os serviços. Essa informação chega à Casa Civil aos pedaços e tarde, e ninguém a lê em conjunto.</p>
@@ -881,25 +894,26 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
     <div class="fig-scroll">
     <svg viewBox="0 0 940 270" role="img" aria-labelledby="num-t num-d" font-family="Archivo, Helvetica Neue, Arial, sans-serif">
       <title id="num-t">Um número, com dono e regra</title>
-      <desc id="num-d">Ilustração com números fictícios. Hoje, três levantamentos diferentes trazem três números para a mesma pergunta. Na Casa de Dados, uma regra única de cálculo, validada pelo curador, produz um só número, com responsável, regra publicada e atualização diária.</desc>
+      <desc id="num-d">Ilustração com números fictícios. Hoje, três levantamentos trazem três números para a mesma pergunta: 12.430, que conta pedidos duplicados; 11.980, com data de corte anterior; e 13.105, que inclui quem já operou. Na Casa de Dados, uma regra única (pedido ativo na regulação, uma vez por pessoa), validada pelo curador, produz um só número, 12.212, com responsável, regra publicada e atualização diária.</desc>
       <text x="20" y="22" font-size="14" font-weight="700" fill="#4A5568">Hoje: três números para a mesma pergunta</text>
       <g font-size="14.5">
-        <rect x="20" y="38" width="250" height="56" rx="6" fill="#F5F6F8" stroke="#CBD6E2"/><text x="38" y="62" fill="#4A5568">Relatório da secretaria</text><text x="38" y="84" font-weight="700" fill="#172133">12.430</text>
-        <rect x="20" y="108" width="250" height="56" rx="6" fill="#F5F6F8" stroke="#CBD6E2"/><text x="38" y="132" fill="#4A5568">Planilha de outro setor</text><text x="38" y="154" font-weight="700" fill="#172133">11.980</text>
-        <rect x="20" y="178" width="250" height="56" rx="6" fill="#F5F6F8" stroke="#CBD6E2"/><text x="38" y="202" fill="#4A5568">Levantamento avulso</text><text x="38" y="224" font-weight="700" fill="#172133">13.105</text>
+        <rect x="20" y="38" width="250" height="56" rx="6" fill="#F5F6F8" stroke="#CBD6E2"/><text x="38" y="62" fill="#4A5568">Relatório da secretaria</text><text x="38" y="84" font-weight="700" fill="#172133">12.430</text><text x="100" y="84" font-size="13.5" fill="#4A5568">conta pedidos duplicados</text>
+        <rect x="20" y="108" width="250" height="56" rx="6" fill="#F5F6F8" stroke="#CBD6E2"/><text x="38" y="132" fill="#4A5568">Planilha de outro setor</text><text x="38" y="154" font-weight="700" fill="#172133">11.980</text><text x="100" y="154" font-size="13.5" fill="#4A5568">data de corte anterior</text>
+        <rect x="20" y="178" width="250" height="56" rx="6" fill="#F5F6F8" stroke="#CBD6E2"/><text x="38" y="202" fill="#4A5568">Levantamento avulso</text><text x="38" y="224" font-weight="700" fill="#172133">13.105</text><text x="100" y="224" font-size="13.5" fill="#4A5568">inclui quem já operou</text>
       </g>
       <g fill="none" stroke="#8A96A8" stroke-width="2.5">
-        <path d="M270 66 C320 66 320 136 360 136"/><path d="M270 136 H360"/><path d="M270 206 C320 206 320 136 360 136"/>
+        <path d="M270 66 C316 66 316 136 354 136"/><path d="M270 136 H354"/><path d="M270 206 C316 206 316 136 354 136"/>
       </g>
-      <rect x="362" y="86" width="176" height="100" rx="8" fill="#123B63"/>
-      <text x="450" y="120" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Regra única</text>
-      <text x="450" y="140" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">de cálculo</text>
-      <text x="450" y="166" text-anchor="middle" font-size="12.5" fill="#BFD3E8">validada pelo curador</text>
-      <path d="M538 136 H586" stroke="#E9A800" stroke-width="3"/><path d="M584 128 L598 136 L584 144 Z" fill="#E9A800"/>
+      <rect x="356" y="76" width="188" height="120" rx="8" fill="#123B63"/>
+      <text x="450" y="104" text-anchor="middle" font-size="15.5" font-weight="700" fill="#fff">Regra única</text>
+      <text x="450" y="128" text-anchor="middle" font-size="13.5" fill="#fff">pedido ativo na regulação,</text>
+      <text x="450" y="146" text-anchor="middle" font-size="13.5" fill="#fff">uma vez por pessoa</text>
+      <text x="450" y="176" text-anchor="middle" font-size="13.5" fill="#BFD3E8">validada pelo curador</text>
+      <path d="M544 136 H586" stroke="#E9A800" stroke-width="3"/><path d="M584 128 L598 136 L584 144 Z" fill="#E9A800"/>
       <text x="606" y="22" font-size="14" font-weight="700" fill="#4F6F2F">Com a Casa de Dados: um só número</text>
       <rect x="606" y="38" width="318" height="196" rx="8" fill="#fff" stroke="#E9A800" stroke-width="2.5"/>
       <text x="626" y="70" font-size="15" font-weight="700" fill="#123B63">Pessoas aguardando cirurgia</text>
-      <text x="626" y="122" font-size="44" font-weight="800" fill="#123B63">12.430</text>
+      <text x="626" y="122" font-size="44" font-weight="800" fill="#123B63">12.212</text>
       <g font-size="13.5" fill="#4A5568"><text x="626" y="160">Responsável: Secretaria de Saúde</text><text x="626" y="182">Regra de cálculo publicada no catálogo</text><text x="626" y="204">Atualizado todos os dias</text></g>
     </svg>
     </div>
@@ -926,167 +940,175 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   </div>
 </section>
 
-<!-- ================= 2 VISÃO ================= -->
-<section class="part" id="visao" aria-labelledby="h-visao">
-  <div class="part-head"><span class="part-num" aria-hidden="true">3</span><h2 id="h-visao">Aonde queremos chegar e o que não faremos</h2></div>
-  <p class="lede">O objetivo é que a Casa Civil chegue às decisões de governo com informação conferida, de dentro e de fora, a tempo de agir.</p>
+<!-- ================= 3 PAINEIS ================= -->
+<section class="part" id="paineis" aria-labelledby="h-pain">
+  <div class="part-head"><span class="part-num" aria-hidden="true">3</span><h2 id="h-pain">O que o Gabinete vai ver</h2></div>
+  <p class="lede">Cada tela responde a uma pergunta que hoje exige pedir relatório e esperar.</p>
+  <p>Dois índices aparecem nas telas: o IPS mede a pressão sobre um serviço e o IRR mede a repercussão pública de um tema. Ambos vão de 0 a 1, com alerta médio a partir de 0,5 e alto a partir de 0,8. O cálculo está na seção 7.</p>
+  <p>Pela manhã, a Governadora abre o celular e vê, em uma tela, o que pede a sua atenção. No computador, a Casa Civil acompanha quais órgãos estão travando e por quê. Em uma crise, a Sala de Situação reúne tudo em um telão para quem foi convocado.</p>
 
-  <h3>Os princípios que orientam o projeto</h3>
-  <div class="cols">
-    <div><h4>Foco no serviço público</h4><p>A Casa de Dados existe para encontrar falhas de serviço cedo e acionar quem pode resolver. Não é instrumento de comunicação nem de resposta a críticas.</p></div>
-    <div><h4>Olhar para temas e lugares, nunca para pessoas</h4><p>Os painéis mostram assuntos, volumes e tendências por Região Administrativa. Ninguém é identificado ou acompanhado individualmente.</p></div>
-    <div><h4>Todo dado tem um responsável</h4><p>Cada conjunto de dados tem um curador designado, como manda a política distrital de dados. Sem responsável, o dado não entra no painel.</p></div>
-    <div><h4>Acessível e transparente</h4><p>Painéis que funcionam no celular e com leitores de tela, metodologia dos índices publicada e relatório de impacto à proteção de dados disponível ao público.</p></div>
+  <div class="mock">
+    <div class="screen" role="img" aria-label="Exemplo ilustrativo do Painel da Governadora no computador, com indicadores, alertas e regiões com maior pressão de serviço">
+      <div class="bar"><b>Painel da Governadora</b><span>atualizado às 07h12 · dados fictícios</span></div>
+      <p style="margin:0 0 .35rem;font-size:.72rem;color:#9FB6CE"><span class="mk" aria-hidden="true">1</span>Números do dia</p>
+      <div class="kpis">
+        <div class="kpi hot"><span>Alertas ativos</span><b>3</b></div>
+        <div class="kpi"><span>Manifestações nas últimas 24h</span><b>1.284</b></div>
+        <div class="kpi"><span>Respondidas a tempo</span><b>87%</b></div>
+        <div class="kpi"><span>Maior IRR do dia · boato do soro</span><b>0,80</b></div>
+      </div>
+      <div class="panes">
+        <div class="pane">
+          <h5><span class="mk" aria-hidden="true">2</span>Alertas do dia (IPS)</h5>
+          <div class="alert-row"><span class="dot h"></span><span>Saúde e dengue · Vale do Ipê</span><span>0,86</span></div>
+          <div class="alert-row"><span class="dot m"></span><span>Fila de UPA · Ceilândia</span><span>0,71</span></div>
+          <div class="alert-row"><span class="dot m"></span><span>Linha de ônibus atrasada · Gama</span><span>0,58</span></div>
+          <div class="alert-row"><span class="dot l"></span><span>Iluminação · Samambaia</span><span>0,41</span></div>
+        </div>
+        <div class="pane">
+          <h5><span class="mk" aria-hidden="true">3</span>Pressão de serviço por região</h5>
+          <svg viewBox="0 0 200 118" width="100%" aria-hidden="true">
+            <g stroke="#9FB6CE" stroke-width=".6" stroke-dasharray="2 2"><line x1="119" y1="2" x2="119" y2="100"/><line x1="146" y1="2" x2="146" y2="100"/></g>
+            <g font-size="8" fill="#9FB6CE" text-anchor="middle"><text x="119" y="112">0,5</text><text x="146" y="112">0,8</text></g>
+            <g font-size="10" fill="#E6EEF6">
+              <text x="0" y="13">Vale do Ipê</text><rect x="74" y="4" width="77.4" height="11" rx="2" fill="#F26B4F"/><text x="155" y="13">0,86</text>
+              <text x="0" y="33">Ceilândia</text><rect x="74" y="24" width="63.9" height="11" rx="2" fill="#E9A800"/><text x="141.5" y="33">0,71</text>
+              <text x="0" y="53">Gama</text><rect x="74" y="44" width="52.2" height="11" rx="2" fill="#E9A800"/><text x="130" y="53">0,58</text>
+              <text x="0" y="73">Samambaia</text><rect x="74" y="64" width="36.9" height="11" rx="2" fill="#7FB069"/><text x="114.5" y="73">0,41</text>
+              <text x="0" y="93">Planaltina</text><rect x="74" y="84" width="29.7" height="11" rx="2" fill="#7FB069"/><text x="107.5" y="93">0,33</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+    <div class="phone" role="img" aria-label="Exemplo ilustrativo do resumo diário no celular">
+      <h5><span class="mk" aria-hidden="true">4</span>Bom dia, Governadora</h5>
+      <div class="card"><b>1 alerta alto</b><br>Vale do Ipê: dengue em alta e espera de cinco horas na UPA. Saúde e SLU já foram acionadas.</div>
+      <div class="card"><b>Boato em circulação</b><br>Mensagem falsa diz que a UPA de Vale do Ipê fechou por falta de soro. SECOM já tem o dado oficial.</div>
+      <div class="card"><b>Na imprensa</b><br>Três matérias sobre filas em UPAs, com tom negativo em alta.</div>
+      <div class="card"><b>Obras</b><br>Duas obras em dia, uma com risco de atraso.</div>
+    </div>
+  </div>
+  <ol class="mk-legend" aria-label="Como ler o painel">
+    <li><span class="mk" aria-hidden="true">1</span><span><b>Os números do dia</b>Quantos alertas estão abertos, quanto o cidadão se manifestou e se o governo está respondendo a tempo.</span></li>
+    <li><span class="mk" aria-hidden="true">2</span><span><b>Os alertas, por prioridade</b>Cada um com seu Índice de Pressão de Serviço. Vermelho pede ação; amarelo pede atenção.</span></li>
+    <li><span class="mk" aria-hidden="true">3</span><span><b>Onde a pressão está</b>As regiões lado a lado, para ver de relance onde o serviço está mais cobrado.</span></li>
+    <li><span class="mk" aria-hidden="true">4</span><span><b>O resumo no celular</b>Em poucas linhas: o que aconteceu, o que circula e quem já foi acionado.</span></li>
+  </ol>
+  <p class="note">Telas ilustrativas, com números fictícios. O desenho final será validado com o Gabinete.</p>
+
+  <div class="drill-block">
+  <h3>Do alerta à evidência, em dois toques</h3>
+  <p>Ao tocar em um alerta, a Governadora vê por que ele subiu. Com mais um toque, vê a fonte e quem já está cuidando.</p>
+  <div class="drill" role="img" aria-label="Três telas de celular em sequência: o alerta alto de saúde em Vale do Ipê com IPS 0,86; o motivo da alta, com o índice subindo de 0,31 na segunda para 0,86 na sexta, 348 manifestações em sete dias contra 104 numa semana normal e dengue 45% acima; e as fontes da informação, com a Secretaria de Saúde e o SLU já acionados">
+    <div class="phone">
+      <p class="step-t">Tela 1 · o alerta</p>
+      <h5>Alertas de hoje</h5>
+      <div class="card hot"><b>Alerta alto</b><br>Saúde e dengue<br>Vale do Ipê<div class="big">IPS 0,86</div></div>
+      <div class="card muted">Fila de UPA · Ceilândia · 0,71</div>
+      <div class="card muted">Ônibus · Gama · 0,58</div>
+      <div class="tap">Por que subiu?</div>
+    </div>
+    <div class="phone">
+      <p class="step-t">Tela 2 · o motivo</p>
+      <h5>Por que subiu</h5>
+      <div class="card">IPS na semana
+          <svg viewBox="0 0 180 84" width="100%" aria-hidden="true">
+            <line x1="14" y1="22" x2="178" y2="22" stroke="#F26B4F" stroke-dasharray="3 3" stroke-width="1"/>
+            <line x1="14" y1="40" x2="178" y2="40" stroke="#E9A800" stroke-dasharray="3 3" stroke-width="1"/>
+            <g font-size="7.5" fill="#9FB6CE"><text x="0" y="25">0,8</text><text x="0" y="43">0,5</text>
+            <text x="20" y="82">Seg</text><text x="56" y="82">Ter</text><text x="92" y="82">Qua</text><text x="128" y="82">Qui</text><text x="160" y="82">Sex</text></g>
+            <polyline points="26,51.4 62,37.0 98,23.2 134,20.2 168,18.4" fill="none" stroke="#7FB4E6" stroke-width="2.4" stroke-linejoin="round"/>
+            <g fill="#7FB4E6"><circle cx="26" cy="51.4" r="2.6"/><circle cx="62" cy="37.0" r="2.6"/><circle cx="98" cy="23.2" r="2.6"/><circle cx="134" cy="20.2" r="2.6"/></g>
+            <circle cx="168" cy="18.4" r="4" fill="#7FB4E6" stroke="#fff" stroke-width="1.2"/>
+          </svg>
+      </div>
+      <div class="card">Manifestações em sete dias
+        <div class="bars"><span>Semana normal</span><i style="width:30%;background:#7FA3C6"></i><span>Esta semana</span><i style="width:100%;background:#F26B4F"></i></div>
+        <b>348</b> contra 104 · dengue <b>+45%</b>
+      </div>
+      <div class="tap">De onde vem?</div>
+    </div>
+    <div class="phone">
+      <p class="step-t">Tela 3 · a fonte</p>
+      <h5>De onde vem</h5>
+      <div class="card">
+        <div class="src"><span class="dot in"></span><span>Ouvidoria (Participa DF) · dentro</span></div>
+        <div class="src"><span class="dot in"></span><span>Central 162 · dentro</span></div>
+        <div class="src"><span class="dot in"></span><span>Saúde: casos de dengue · dentro</span></div>
+        <div class="src"><span class="dot out"></span><span>Imprensa e redes abertas · fora</span></div>
+      </div>
+      <div class="card"><b>Quem está cuidando</b><br>Secretaria de Saúde e SLU, acionadas desde terça-feira. Resposta da SECOM ao boato no ar desde quinta.</div>
+      <div class="tap" style="background:#7FB069">Acompanhar</div>
+    </div>
+  </div>
+  </div>
+  <div class="fio"><p class="fio-selo"><span class="vi-selo">Caso Vale do Ipê</span></p><p>As telas mostram a manhã de sexta-feira do caso. No topo do painel está o alerta alto de saúde em Vale do Ipê, emitido na quinta. No celular aparece o boato do soro, e o IRR do dia está em 0,80, já caindo depois da resposta da SECOM. Com dois toques, a Governadora chega às 348 manifestações dos últimos sete dias e vê que a Secretaria de Saúde já está agindo.</p></div>
+
+  <h3>Os oito produtos</h3>
+  <p>Cada produto existe para responder a uma pergunta de quem decide. O Painel da Governadora, em destaque, é a porta de entrada. Os demais aprofundam o assunto para a Casa Civil, a SECOM, os órgãos e as regiões.</p>
+  <div class="prods">
+    <div class="prod lead"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M10.5 18.5h3"/><path d="M9.5 7h5M9.5 10h5M9.5 13h3"/></svg><h4>Painel da Governadora</h4><p class="q">O que exige minha atenção hoje?</p><p class="who">Governadora · no celular, em uma tela</p></div>
+    <div class="prod"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10M19 21V10M9 21v-7M15 21v-7M3 10l9-6 9 6z"/></svg><h4>Painel da Casa Civil</h4><p class="q">Quais órgãos estão travando e por quê?</p><p class="who">Secretário-Chefe e assessores · no computador</p></div>
+    <div class="prod"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4" width="19" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/><path d="M6 12l3-3 3 2 4-4 2 2"/></svg><h4>Sala de Situação</h4><p class="q">Como está a crise agora e quem está agindo?</p><p class="who">Gabinete e secretários convocados · telão e computador</p></div>
+    <div class="prod"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v10H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg><h4>Radar do Cidadão</h4><p class="q">O que a população está pedindo, onde e com que urgência?</p><p class="who">Casa Civil, órgãos e CGDF · no computador</p></div>
+    <div class="prod"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h3l2-6 3 12 3-9 2 3h5"/></svg><h4>Radar de Pauta e Boatos</h4><p class="q">Que tema pode virar crise, e há boato a esclarecer?</p><p class="who">Gabinete e SECOM · computador e alertas</p></div>
+    <div class="prod"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M8 9l2 2 4-4M8 15h8"/></svg><h4>Monitor de Entregas e Obras</h4><p class="q">As prioridades do governo estão andando como previsto?</p><p class="who">Governadora e Casa Civil · no computador</p></div>
+    <div class="prod"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6-5.5-6-10a6 6 0 0 1 12 0c0 4.5-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg><h4>Mapa das Regiões Administrativas</h4><p class="q">Como está cada região em serviços e demandas?</p><p class="who">Gabinete e administradores regionais · mapa interativo</p></div>
+    <div class="prod"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M7 20h10M5 7h14M5 7l-2.5 6a2.5 2.5 0 0 0 5 0zM19 7l-2.5 6a2.5 2.5 0 0 0 5 0z"/></svg><h4>Monitor Legislativo e de Controle</h4><p class="q">O que Câmara Legislativa, Tribunal de Contas e Ministério Público estão cobrando?</p><p class="who">Casa Civil e assessoria parlamentar · computador e alertas</p></div>
   </div>
 
-  <h3>Linhas que não serão cruzadas</h3>
-  <p>Estes compromissos estão escritos na minuta de decreto (Anexo A, art. 3º) e valem para qualquer etapa do projeto.</p>
-  <ul class="redlines">
-    <li><b>Nada de perfilar cidadãos</b>Nenhuma base liga opinião, crítica ou sentimento a uma pessoa identificável.</li>
-    <li><b>Nada de vigiar críticos</b>Jornalistas, opositores e ativistas não são acompanhados individualmente.</li>
-    <li><b>Nada de uso eleitoral</b>Nenhum dado, inclusive os do TSE, é usado para fins eleitorais ou partidários.</li>
-    <li><b>Nada de reconhecimento facial</b>Câmeras e biometria não fazem parte da rede de sensores.</li>
-    <li><b>Nada de conteúdo privado</b>Mensagens privadas, grupos fechados e perfis falsos ficam fora de qualquer coleta.</li>
-    <li><b>Nada de decisão automática sobre pessoas</b>A inteligência artificial sugere e avisa; quem decide é sempre um servidor.</li>
-  </ul>
+  <h3>Painéis da primeira leva, começando pela saúde</h3>
+  <p>Começamos pela saúde porque é onde a espera mais pesa na vida do cidadão e onde a Secretaria já tem dados organizados. Os seis painéis abaixo formam a primeira leva. Os demais entram à medida que novas fontes forem conectadas.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">Painel</th><th scope="col">Pergunta que responde</th><th scope="col">Fontes principais</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Saúde: acesso e espera</strong></td><td>Quantas pessoas esperam, por quanto tempo, em qual especialidade e Região de Saúde?</td><td>Secretaria de Saúde (Rede de Inteligência em Saúde), CNES</td></tr>
+      <tr><td><strong>Saúde: urgência e leitos</strong></td><td>Onde a emergência está sobrecarregada agora e o que esperar para os próximos dias?</td><td>Secretaria de Saúde, INMET</td></tr>
+      <tr><td><strong>Vigilância e clima</strong></td><td>Onde dengue e doenças respiratórias estão subindo e o que o clima indica?</td><td>Secretaria de Saúde, DataSUS, INMET</td></tr>
+      <tr><td><strong>Voz do cidadão</strong></td><td>O que mais gerou reclamação esta semana, em qual região e sobre qual serviço?</td><td>Ouvidoria (Participa DF) e Central 162</td></tr>
+      <tr><td><strong>Território</strong></td><td>Como cada região está em saúde, renda, educação e serviços, comparada com as demais?</td><td>IPEDF, IBGE, secretarias</td></tr>
+      <tr><td><strong>Entregas e execução</strong></td><td>O que foi prometido, o que foi entregue e o que ainda está em andamento?</td><td>Agenda de entregas, Secretaria de Economia, Portal da Transparência</td></tr>
+    </tbody>
+  </table>
+  </div>
 </section>
 
-<!-- ================= 3 MARCO LEGAL ================= -->
-<section class="part" id="marco" aria-labelledby="h-marco">
-  <div class="part-head"><span class="part-num" aria-hidden="true">4</span><h2 id="h-marco">Base legal e atos necessários</h2></div>
-  <p class="lede">O projeto se apoia em normas que já existem e precisa de alguns atos novos. O primeiro é uma portaria da própria Casa Civil; o decreto tramita em paralelo.</p>
+<!-- ================= 4 RITO ================= -->
+<section class="part tight" id="rito" aria-labelledby="h-rito">
+  <div class="part-head"><span class="part-num" aria-hidden="true">4</span><h2 id="h-rito">A rotina de dados no Gabinete</h2></div>
+  <p class="lede">O painel entra na agenda do Gabinete em cinco momentos fixos, cada um com responsável e registro do que foi decidido.</p>
 
-  <h3>4.1 O que já está em vigor</h3>
+  <div class="rito">
+    <div><div class="when">Todas as manhãs, 7h30</div><div class="who">Governadora</div><p>Resumo no celular com alertas, boatos, entregas e a pauta da imprensa e da Câmara Legislativa. Cinco minutos de leitura.</p></div>
+    <div><div class="when">Todas as manhãs, 8h30</div><div class="who">Titular da Casa Civil e assessores</div><p>Conversa rápida sobre os alertas: quem foi acionado, quem respondeu e o que precisa subir ao Gabinete.</p></div>
+    <div><div class="when">Toda semana</div><div class="who">Gabinete e secretários convocados</div><p>Sala de Situação sobre os temas mais sensíveis da semana, sempre a partir do painel.</p></div>
+    <div><div class="when">Todo mês</div><div class="who">Governadora e secretariado</div><p>Reunião de resultados: tendências, entregas, comparação entre regiões e decisões registradas.</p></div>
+    <div><div class="when">Periodicamente</div><div class="who">Casa Civil, SGDI e encarregado de dados</div><p>Revisão dos índices, das fontes e da qualidade dos dados, e publicação de dados abertos.</p></div>
+  </div>
+
+  <div class="callout"><p><strong>Uma regra simples.</strong> Nenhum número é apresentado na reunião semanal se não estiver no painel. As secretarias passam a manter seus dados em dia, porque é ali que serão cobradas e também reconhecidas.</p></div>
+
+  <h3>O que acontece quando um alerta dispara</h3>
   <div class="table-wrap">
   <table>
-    <caption>Normas que sustentam o projeto (conferidas em dezembro de 2026)</caption>
-    <thead><tr><th scope="col">Norma</th><th scope="col">O que diz</th><th scope="col">Como usamos</th></tr></thead>
+    <thead><tr><th scope="col">Nível</th><th scope="col">Quando acontece</th><th scope="col">Quem é avisado</th><th scope="col">O que se espera</th></tr></thead>
     <tbody>
-      <tr><td class="num">Decreto nº 48.900/2026</td><td>Política de Governança de TIC do DF. Cria o CGTIC, do qual a Casa Civil faz parte, exige o PDTIC de cada órgão e cria o Ecossistema de Dados (art. 14). Alterado pelo Decreto nº 49.765/2026.</td><td>Aprovação no CGTIC, inclusão no PDTIC da Casa Civil e integração ao Ecossistema de Dados.</td></tr>
-      <tr><td class="num">Decreto nº 48.902/2026</td><td>Política de Governança de Dados e Informação (PGDI/DF). Define a Comissão de Curadores e os curadores corporativo, de negócio e técnico, além das regras de compartilhamento.</td><td>Divisão de papéis e base para pedir dados aos órgãos com finalidade clara.</td></tr>
-      <tr><td class="num">Decreto nº 48.901/2026</td><td>Política de Governança de Inteligência Artificial (PGIA/DF): uso ético, classificação de risco e guia de contratações.</td><td>Classificação dos modelos de temas, sentimento e previsão.</td></tr>
-      <tr><td class="num">Decreto nº 48.467/2026</td><td>Cria a Secretaria de Estado de Governança Digital e Integração (SGDI).</td><td>SGDI como curadora técnica, responsável pelos padrões e pelas integrações.</td></tr>
-      <tr><td class="num">Decreto nº 48.924/2026</td><td>Rede de Inteligência em Saúde (RIS-DF), que reúne as unidades de inteligência da Secretaria de Saúde, como o CIEGES-DF.</td><td>Parceira da frente de saúde. A Secretaria de Saúde continua dona dos dados e valida o que vai ao Gabinete.</td></tr>
-      <tr><td class="num">Lei nº 13.709/2018 (LGPD) e Decreto nº 45.771/2024</td><td>Regras para o poder público tratar dados pessoais e sua aplicação no DF. Opinião política é dado sensível (arts. 5º, II, e 11).</td><td>Base legal, relatório de impacto, encarregado, mínimo de dados e anonimização.</td></tr>
-      <tr><td class="num">Lei nº 12.527/2011, Lei distrital nº 4.990/2012 e Decreto nº 34.276/2013</td><td>Acesso à informação no DF.</td><td>Transparência e classificação das informações dos painéis.</td></tr>
-      <tr><td class="num">Decreto nº 38.354/2017</td><td>Política de Dados Abertos do DF (em revisão pela CGDF).</td><td>Devolução de dados agregados à sociedade.</td></tr>
-      <tr><td class="num">Lei distrital nº 4.896/2012 e Decretos nº 36.462/2015 e 39.723/2019</td><td>Sistema de Gestão de Ouvidoria e uso da participação popular para melhorar serviços.</td><td>Ouvidoria como principal voz do cidadão.</td></tr>
-      <tr><td class="num">Lei nº 13.460/2017</td><td>Direitos de quem usa serviços públicos e papel das ouvidorias.</td><td>Base para usar as manifestações como medida de satisfação com os serviços.</td></tr>
-      <tr><td class="num">Decreto nº 39.736/2019</td><td>Política de Governança Pública e Compliance.</td><td>Gestão de riscos e prestação de contas do projeto.</td></tr>
-      <tr><td class="num">Lei nº 12.965/2014 (Marco Civil da Internet)</td><td>Direitos de quem usa a internet e guarda de registros.</td><td>Limites para a escuta de redes e guarda de registros de acesso.</td></tr>
-      <tr><td class="num">Lei nº 9.504/1997 (Lei das Eleições)</td><td>Proíbe o uso da máquina pública em favor de candidatos e partidos.</td><td>Reforça a vedação de qualquer uso eleitoral dos dados.</td></tr>
-      <tr><td class="num">Lei nº 14.133/2021</td><td>Licitações e contratos.</td><td>Estudo técnico preliminar, termo de referência e matriz de riscos.</td></tr>
-      <tr><td class="num">Referências federais</td><td>Decreto nº 8.777/2016 (dados abertos), Lei nº 14.129/2021 (Governo Digital) e Decreto nº 10.046/2019 (compartilhamento de dados).</td><td>Boas práticas e padrões de integração.</td></tr>
+      <tr><td><span class="chip risk">alto</span></td><td>IPS ou IRR a partir de 0,8, ou tema grave (saúde, água, segurança) com repercussão pública</td><td>Titular do órgão, Casa Civil e Gabinete</td><td>Resposta com prioridade máxima e acompanhamento direto da Casa Civil</td></tr>
+      <tr><td><span class="chip new">médio</span></td><td>IPS ou IRR entre 0,5 e 0,8</td><td>Curador de negócio e gestor do serviço</td><td>Resposta prioritária do órgão, registrada no painel</td></tr>
+      <tr><td><span class="chip info">observação</span></td><td>Tendência de alta que se repete por vários dias</td><td>Núcleo de Dados</td><td>Análise e registro no relatório semanal</td></tr>
     </tbody>
   </table>
   </div>
-
-  <h3>4.2 O que precisa ser editado</h3>
-  <p>A ordem abaixo é proposital: começa pelo que a Casa Civil assina sozinha e termina no decreto, depois da análise da Assessoria Jurídico-Legislativa e da Procuradoria-Geral do DF.</p>
-  <div class="table-wrap">
-  <table>
-    <caption>Instrumentos propostos, na ordem sugerida</caption>
-    <thead><tr><th scope="col">Ordem</th><th scope="col">Instrumento</th><th scope="col">Quem assina</th><th scope="col">Para que serve</th></tr></thead>
-    <tbody>
-      <tr><td class="num">1</td><td><strong>Portaria da Casa Civil</strong> (Anexo B)</td><td>Titular da Casa Civil</td><td>Cria o Núcleo de Inteligência de Dados, designa o curador de dados da Casa Civil e institui a rotina de dados no Gabinete.</td></tr>
-      <tr><td class="num">2</td><td><strong>Inclusão no PDTIC da Casa Civil</strong></td><td>Casa Civil, com aprovação do CGTIC</td><td>Condição para qualquer contratação de tecnologia; inclui o inventário de inteligência artificial.</td></tr>
-      <tr><td class="num">3</td><td><strong>Resolução do CGTIC</strong></td><td>CGTIC, por proposta da Casa Civil</td><td>Reconhece a Casa de Dados como solução corporativa de inteligência governamental e indica os órgãos prioritários.</td></tr>
-      <tr><td class="num">4</td><td><strong>Portaria Conjunta Casa Civil e SGDI</strong></td><td>Titulares da Casa Civil e da SGDI</td><td>Deixa claro quem faz o quê: a SGDI cuida dos padrões técnicos e das integrações; a Casa Civil, das regras de uso e dos produtos.</td></tr>
-      <tr><td class="num">5</td><td><strong>Portaria Conjunta Casa Civil e Secretaria de Saúde</strong> (Anexo D)</td><td>Titulares da Casa Civil e da Saúde</td><td>Define quais dados da saúde chegam à Casa de Dados, em que nível de agregação, com que frequência e quem valida.</td></tr>
-      <tr><td class="num">6</td><td><strong>Termos de compartilhamento de dados</strong> (cláusulas mínimas no Anexo E)</td><td>Casa Civil e cada órgão; acordos de cooperação com empresas públicas e órgãos federais</td><td>Para cada fonte: finalidade, base legal, frequência de envio, nível de detalhe, responsáveis e tempo de guarda.</td></tr>
-      <tr><td class="num">7</td><td><strong>Decreto da Governadora</strong> (Anexo A)</td><td>Governadora</td><td>Institui o Sistema Casa de Dados, o dever de compartilhar um catálogo mínimo de dados, a rotina de informação ao Gabinete e as vedações.</td></tr>
-      <tr><td class="num">8</td><td><strong>Resolução da Comissão de Curadores</strong></td><td>Comissão de Curadores de Dados</td><td>Padrões de descrição e qualidade para os dados enviados à Casa de Dados.</td></tr>
-      <tr><td class="num">9</td><td><strong>Relatório de impacto, aviso de privacidade e classificação de risco da IA</strong></td><td>Casa Civil, com o encarregado e a SGDI</td><td>Exigências da LGPD e da PGIA/DF antes de tratar dados pessoais e antes de qualquer escuta de redes sociais.</td></tr>
-      <tr><td class="num">10</td><td><strong>Plano de Dados Abertos da Casa Civil</strong></td><td>Casa Civil, com a CGDF</td><td>Devolve à sociedade indicadores agregados e a metodologia dos índices.</td></tr>
-    </tbody>
-  </table>
-  </div>
-</section>
-
-<!-- ================= 4 GOVERNANÇA ================= -->
-<section class="part" id="governanca" aria-labelledby="h-gov">
-  <div class="part-head"><span class="part-num" aria-hidden="true">5</span><h2 id="h-gov">Quem faz o quê</h2></div>
-  <p class="lede">A divisão de papéis segue o Decreto nº 48.902/2026. À Casa Civil cabe o uso dos dados na coordenação de governo.</p>
-
-  <figure>
-    <svg viewBox="0 0 1040 430" role="img" aria-labelledby="gov-t gov-d" style="width:100%;height:auto">
-      <title id="gov-t">Estrutura de governança da Casa de Dados</title>
-      <desc id="gov-d">A Governadora patrocina e aprova o projeto. Abaixo, o CGTIC e a Comissão de Curadores definem padrões; o Secretário-Chefe da Casa Civil decide o início e a Casa Civil conduz as decisões; o controle reúne encarregado de dados, CGDF e PGDF. O Núcleo de Inteligência de Dados opera os produtos, a SGDI cuida dos padrões técnicos e das integrações e a SECOM recebe os alertas de pauta. Os órgãos setoriais fornecem os dados.</desc>
-      <rect x="390" y="10" width="260" height="62" rx="6" fill="#123B63"/>
-      <text x="520" y="37" fill="#fff" font-size="16" font-weight="700" text-anchor="middle">Governadora</text>
-      <text x="520" y="58" fill="#BFD3E8" font-size="12.5" text-anchor="middle">patrocina e aprova o projeto</text>
-      <rect x="40" y="118" width="290" height="70" rx="6" fill="#EAF1F7" stroke="#1E5A8C"/>
-      <text x="185" y="145" fill="#123B63" font-size="14.5" font-weight="700" text-anchor="middle">CGTIC e Comissão de Curadores</text>
-      <text x="185" y="166" fill="#4A5568" font-size="12" text-anchor="middle">padrões, prioridades e mediação</text>
-      <rect x="375" y="118" width="290" height="70" rx="6" fill="#123B63"/>
-      <text x="520" y="145" fill="#fff" font-size="14.5" font-weight="700" text-anchor="middle">Secretário-Chefe da Casa Civil</text>
-      <text x="520" y="166" fill="#BFD3E8" font-size="12" text-anchor="middle">decide o início e conduz as decisões</text>
-      <rect x="710" y="118" width="290" height="70" rx="6" fill="#FFF4D1" stroke="#E9A800"/>
-      <text x="855" y="145" fill="#3D2C00" font-size="14.5" font-weight="700" text-anchor="middle">Controle e ética</text>
-      <text x="855" y="166" fill="#4A5568" font-size="12" text-anchor="middle">encarregado de dados · CGDF · PGDF</text>
-      <rect x="375" y="232" width="290" height="78" rx="6" fill="#1E5A8C"/>
-      <text x="520" y="259" fill="#fff" font-size="14.5" font-weight="700" text-anchor="middle">Núcleo de Inteligência de Dados</text>
-      <text x="520" y="279" fill="#E6EEF6" font-size="12" text-anchor="middle">SUTEC · curador de negócio da Casa Civil</text>
-      <text x="520" y="297" fill="#E6EEF6" font-size="12" text-anchor="middle">painéis, análises, rotina e alertas</text>
-      <rect x="40" y="232" width="290" height="78" rx="6" fill="#EAF1F7" stroke="#1E5A8C"/>
-      <text x="185" y="259" fill="#123B63" font-size="14.5" font-weight="700" text-anchor="middle">SGDI</text>
-      <text x="185" y="279" fill="#4A5568" font-size="12" text-anchor="middle">curador técnico e operacional</text>
-      <text x="185" y="297" fill="#4A5568" font-size="12" text-anchor="middle">padrões técnicos, integração, segurança</text>
-      <rect x="710" y="232" width="290" height="78" rx="6" fill="#EAF1F7" stroke="#1E5A8C"/>
-      <text x="855" y="259" fill="#123B63" font-size="14.5" font-weight="700" text-anchor="middle">SECOM e Gabinete</text>
-      <text x="855" y="279" fill="#4A5568" font-size="12" text-anchor="middle">pauta, reputação e boatos</text>
-      <text x="855" y="297" fill="#4A5568" font-size="12" text-anchor="middle">resposta pública com informação correta</text>
-      <rect x="40" y="350" width="960" height="62" rx="6" fill="#fff" stroke="#CBD6E2"/>
-      <text x="520" y="376" fill="#123B63" font-size="14.5" font-weight="700" text-anchor="middle">Órgãos setoriais e entidades</text>
-      <text x="520" y="397" fill="#4A5568" font-size="12" text-anchor="middle">curador corporativo (titular) e curador de negócio · enviam dados conforme o termo de compartilhamento · respondem aos alertas</text>
-      <g stroke="#1E5A8C" stroke-width="1.6" fill="none">
-        <path d="M520 72 V118"/><path d="M330 153 H375"/><path d="M665 153 H710"/>
-        <path d="M520 188 V232"/><path d="M330 271 H375"/><path d="M665 271 H710"/>
-        <path d="M185 310 V350"/><path d="M520 310 V350"/><path d="M855 310 V350"/>
-      </g>
-    </svg>
-    <figcaption>Os papéis de curadoria seguem o art. 5º do Decreto nº 48.902/2026: o titular de cada órgão é o curador corporativo e indica o curador de negócio; a SGDI exerce a curadoria técnica.</figcaption>
-  </figure>
-
-  <h3>Quem decide</h3>
-  <div class="decide">
-    <div><span class="ic"><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg></span><h4>Governadora</h4><p><strong>Patrocínio e aprovação.</strong> Aprova a Casa de Dados como prioridade de governo, assina o decreto e dá ao projeto o respaldo para que todos os órgãos participem.</p></div>
-    <div><span class="ic"><svg class="ico" aria-hidden="true"><use href="#i-target"/></svg></span><h4>Secretário-Chefe da Casa Civil</h4><p><strong>Decisão de início.</strong> Autoriza o começo do projeto, publica a portaria da Casa Civil e designa o curador de dados e o Núcleo de Dados.</p></div>
-    <div><span class="ic"><svg class="ico" aria-hidden="true"><use href="#i-team"/></svg></span><h4>Casa Civil</h4><p><strong>Decisões de condução.</strong> Define prioridades, catálogo de indicadores, entrada de novas áreas e regras de uso, por meio do Comitê Interno de Governança (CIG).</p></div>
-  </div>
-
-  <h3>Sem novos colegiados: as instâncias que já existem</h3>
-  <p>A Casa de Dados não cria comitês. As decisões passam pelas instâncias que já funcionam. O <strong>Comitê Interno de Governança (CIG) da Casa Civil</strong> aprova o catálogo de indicadores, decide a entrada de novas áreas e resolve divergências, sempre a partir do painel. A <strong>Comissão de Curadores</strong>, já prevista no Decreto nº 48.902/2026, cuida dos padrões de descrição e qualidade dos dados.</p>
-  <p>Em cada Gabinete, um <strong>ponto focal</strong> traduz a pergunta política em pedido de indicador e leva o painel às reuniões. Na saúde, a Rede de Inteligência em Saúde continua dona dos dados e valida o que vai ao Gabinete: a Casa de Dados recebe do CIEGES-DF os indicadores já validados e os cruza com dados de outras áreas.</p>
-
-  <h3>Ética e inteligência artificial, com quem já responde por isso</h3>
-  <p>A revisão ética fica com papéis que já existem. O <strong>encarregado de dados</strong> aprova a lista de fontes de redes sociais e assina o relatório de impacto. A <strong>SGDI</strong> classifica os modelos de inteligência artificial pelo risco, como manda a Política de Governança de IA (Decreto nº 48.901/2026), e o Núcleo de Dados verifica vieses, por exemplo se o sistema entende mal gírias de uma região. A <strong>CGDF</strong> e a <strong>PGDF</strong> são consultadas quando necessário, e a Casa Civil publica um relatório anual de transparência.</p>
-
-  <div class="keep">
-  <h3>Matriz de responsabilidades</h3>
-  <div class="table-wrap">
-  <table>
-    <caption>R = executa · A = responde · C = é consultado · I = é informado</caption>
-    <thead><tr><th scope="col">Atividade</th><th scope="col">Casa Civil (titular)</th><th scope="col">Núcleo de Dados</th><th scope="col">SGDI</th><th scope="col">Órgãos</th><th scope="col">Encarregado de dados</th></tr></thead>
-    <tbody>
-      <tr><td>Escolher temas e painéis do Gabinete</td><td>A</td><td>R</td><td>I</td><td>C</td><td>I</td></tr>
-      <tr><td>Assinar termos de compartilhamento</td><td>A</td><td>R</td><td>C</td><td>R</td><td>C</td></tr>
-      <tr><td>Cuidar dos padrões técnicos e das integrações</td><td>I</td><td>C</td><td>A/R</td><td>C</td><td>I</td></tr>
-      <tr><td>Garantir a qualidade de cada fonte</td><td>I</td><td>C</td><td>C</td><td>A/R</td><td>I</td></tr>
-      <tr><td>Manter índices e modelos de IA</td><td>I</td><td>A/R</td><td>C</td><td>C</td><td>C</td></tr>
-      <tr><td>Aprovar fontes de redes sociais</td><td>A</td><td>R</td><td>I</td><td>I</td><td>R</td></tr>
-      <tr><td>Relatório de impacto e conformidade com a LGPD</td><td>A</td><td>R</td><td>C</td><td>C</td><td>R</td></tr>
-      <tr><td>Responder aos alertas</td><td>I</td><td>R (emite)</td><td>I</td><td>A/R</td><td>I</td></tr>
-    </tbody>
-  </table>
-  </div>
-  </div>
+  <p class="note">A urgência de cada nível será definida em portaria da Casa Civil, depois de conversa com os órgãos prioritários.</p>
+  <div class="fio"><p class="fio-selo"><span class="vi-selo">Caso Vale do Ipê</span></p><p>Na quinta, o alerta alto foi comunicado na hora à Casa Civil e ao Gabinete, e a SECOM respondeu ao boato. Na sexta, o alerta abriu o resumo das 7h30. Às 8h30, a Casa Civil decidiu quem fazia o quê e registrou no painel: Saúde, com tenda de hidratação e reforço de equipe na UPA; SLU e Vigilância Ambiental, com mutirão contra o mosquito; Obras, com a retomada da UBS; SECOM, com o acompanhamento do boato. Na reunião semanal seguinte, a primeira tela foi o IPS de Vale do Ipê em queda.</p></div>
 </section>
 
 <!-- ================= 5 SENSORES ================= -->
 <section class="part tight" id="sensores" aria-labelledby="h-sens">
-  <div class="part-head"><span class="part-num" aria-hidden="true">6</span><h2 id="h-sens">Como vamos escutar o cidadão</h2></div>
-  <p class="lede">O cidadão fala com o governo o tempo todo, mesmo quando não procura um canal oficial. Reclama da fila nas redes, avalia o posto de saúde no Google Maps, registra queixa no Reclame Aqui, comenta a notícia do jornal. A Casa de Dados acompanha essas fontes de forma agregada, por tema e por serviço. É a visão de fora, que completa o que os sistemas internos do governo já registram (capítulo 7).</p>
+  <div class="part-head"><span class="part-num" aria-hidden="true">5</span><h2 id="h-sens">Como vamos escutar o cidadão</h2></div>
+  <p class="lede">O cidadão fala com o governo o tempo todo, mesmo quando não procura um canal oficial. Reclama da fila nas redes, avalia o posto de saúde no Google Maps, registra queixa no Reclame Aqui, comenta a notícia do jornal. A Casa de Dados acompanha essas fontes de forma agregada, por tema e por serviço. É a visão de fora, que completa o que os sistemas internos do governo já registram (capítulo 6).</p>
 
   <h3>Escuta contínua, 24 horas por dia</h3>
   <p><strong>Vamos monitorar, de forma contínua, o que o cidadão está reclamando nas fontes abertas de informação.</strong> A coleta é automática e funciona 24 horas por dia em redes sociais abertas, imprensa, buscas na internet, avaliações públicas de serviços, lojas de aplicativos, vídeos e canais públicos, inclusive à noite, nos fins de semana e nos feriados, quando muitas crises começam. As queixas são agrupadas por tema e por serviço, e por Região Administrativa quando a fonte informa o local, e comparadas com o volume normal. Fora do expediente, o alerta alto é encaminhado de imediato ao plantão que o órgão já mantém. Os demais alertas entram no resumo da manhã.</p>
@@ -1154,11 +1176,11 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
 
 <!-- ================= 6 FONTES ================= -->
 <section class="part tight" id="fontes" aria-labelledby="h-fontes">
-  <div class="part-head"><span class="part-num" aria-hidden="true">7</span><h2 id="h-fontes">De onde vêm os dados</h2></div>
+  <div class="part-head"><span class="part-num" aria-hidden="true">6</span><h2 id="h-fontes">De onde vêm os dados</h2></div>
   <p class="lede">Boa parte do que o Gabinete precisa saber já existe. Uma parte está <strong>dentro do governo</strong>: nos sistemas que as secretarias usam todos os dias para atender, regular, fiscalizar e registrar. A outra está <strong>fora</strong>: nas bases públicas, na imprensa e no que a população diz em público. A Casa de Dados reúne as duas num só lugar, com regras claras sobre o que pode ser usado e em que ordem.</p>
 
   <div class="duas-visoes">
-  <h3>7.1 Duas visões do mesmo problema</h3>
+  <h3>6.1 Duas visões do mesmo problema</h3>
   <p>Os <strong>dados de dentro</strong> são institucionais: nascem dos sistemas internos do governo, a cada atendimento, notificação, processo ou vistoria. São oficiais e têm responsável, mas só mostram o que chegou ao governo. Os <strong>dados de fora</strong> vêm de fontes abertas e mostram como a população está vivendo e percebendo os serviços, muitas vezes antes de alguém procurar um balcão. Cada visão tem um limite, descrito no quadro abaixo. Por isso são lidas juntas.</p>
   <div class="lentes" role="img" aria-label="Duas visões que se encontram. À esquerda, a visão de dentro: dados institucionais gerados pelos sistemas do governo, como ouvidoria, regulação e leitos da saúde, processos no SEI, execução orçamentária, obras, matrículas e atendimentos, que mostram o que o governo está fazendo e com que capacidade. À direita, a visão de fora: fontes abertas como imprensa, buscas na internet, redes sociais abertas, avaliações públicas, clima, satélite e bases públicas nacionais, que mostram o que a população sente e o que está por vir. No centro, a inteligência, que nasce do encontro das duas.">
     <div class="lente dentro">
@@ -1209,18 +1231,18 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
     <p style="margin-top:.6rem">Nenhum órgão via o quadro inteiro. De dentro, a fila parecia um problema de gestão da UPA. De fora, parecia só barulho nas redes. Juntas, as duas visões mostraram o início de um surto, a causa (a UBS fechada) e o boato a desmentir com o dado oficial.</p>
   </div>
 
-  <h3>7.2 A regra de ouro: em que ordem escutar o cidadão</h3>
+  <h3>6.2 A regra de ouro: em que ordem escutar o cidadão</h3>
   <p>Para a voz do cidadão, nem toda fonte tem o mesmo peso jurídico nem o mesmo risco. Por isso, sempre que a mesma pergunta puder ser respondida por mais de uma fonte, usamos a mais segura primeiro e só descemos um degrau quando o anterior não basta. A escada começa dentro do governo, nos canais que o próprio cidadão escolheu, e só depois vai para fora. Com isso, coleta-se só o necessário.</p>
   <ol class="ladder">
-    <li><div><h4>Canais próprios do governo</h4><p>Ouvidoria, 162, comentários e mensagens recebidas nos perfis oficiais e aplicativos do GDF. É a fonte mais segura do ponto de vista jurídico, porque foi o próprio cidadão quem escolheu falar com o governo.</p></div></li>
-    <li><div><h4>Dados públicos e sem informação pessoal</h4><p>Imprensa, buscas no Google, Waze, clima, satélite e bases de governo aberto. Não envolvem dados de pessoas e costumam mostrar o problema mais cedo.</p></div></li>
-    <li><div><h4>Avaliações públicas de serviços</h4><p>Reclame Aqui, Google Maps, lojas de aplicativos e vídeos públicos. São lidos de forma agregada, por serviço e por local, nunca por pessoa.</p></div></li>
-    <li><div><h4>Redes sociais abertas</h4><p>Somente por meio das interfaces oficiais das plataformas ou de fornecedor contratado, depois do relatório de impacto aprovado, sem contas falsas e sem coleta que desrespeite as regras de uso.</p></div></li>
+    <li><div><h4>Canais próprios do governo <span class="chip ok">conectar</span></h4><p>Ouvidoria, 162, comentários e mensagens recebidas nos perfis oficiais e aplicativos do GDF. É a fonte mais segura do ponto de vista jurídico, porque foi o próprio cidadão quem escolheu falar com o governo.</p></div></li>
+    <li><div><h4>Dados públicos e sem informação pessoal <span class="chip ok">conectar</span></h4><p>Imprensa, buscas no Google, Waze, clima, satélite e bases de governo aberto. Não envolvem dados de pessoas e costumam mostrar o problema mais cedo.</p></div></li>
+    <li><div><h4>Avaliações públicas de serviços <span class="chip new">contrato</span></h4><p>Reclame Aqui, Google Maps, lojas de aplicativos e vídeos públicos. São lidos de forma agregada, por serviço e por local, nunca por pessoa.</p></div></li>
+    <li><div><h4>Redes sociais abertas <span class="chip risk">sensível</span></h4><p>Somente por meio das interfaces oficiais das plataformas ou de fornecedor contratado, depois do relatório de impacto aprovado, sem contas falsas e sem coleta que desrespeite as regras de uso.</p></div></li>
   </ol>
   <div class="fio"><p class="fio-selo"><span class="vi-selo">Caso Vale do Ipê</span></p><p>A voz do cidadão chegou pelos quatro degraus, nesta ordem: a Ouvidoria e o 162, com reclamações de lixo e água parada e, depois, de fila; a imprensa local e as buscas por "sintomas de dengue"; as avaliações públicas da UPA no Google Maps; e, por último, o boato em canais públicos, lido apenas como volume agregado.</p></div>
   <div class="legend"><span><span class="chip ok">conectar</span> acesso público ou já disponível</span><span><span class="chip new">termo</span> depende de termo de compartilhamento ou contrato</span><span><span class="chip risk">sensível</span> exige relatório de impacto e cuidado adicional</span></div>
 
-  <h3>7.3 A visão de dentro: os sistemas do governo</h3>
+  <h3>6.3 A visão de dentro: os sistemas do governo</h3>
   <p>São os dados institucionais, que o governo produz ao trabalhar: consultas reguladas, leitos, processos no SEI, medições de obra, matrículas e benefícios. São as fontes mais ricas e confiáveis, e também as que mais dependem de parceria.</p>
   <p>Cada secretaria continua dona dos seus dados e responsável pela qualidade deles. A Casa Civil recebe só o necessário para coordenar, nos termos de um termo de compartilhamento, e devolve o dado cruzado em forma de painel. Em troca, o órgão recebe o painel do seu tema cruzado com os dados das outras áreas.</p>
   <div class="table-wrap">
@@ -1249,7 +1271,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   </table>
   </div>
 
-  <h3>7.4 A visão de fora: governo aberto do Distrito Federal</h3>
+  <h3>6.4 A visão de fora: governo aberto do Distrito Federal</h3>
   <p>A partir daqui, as fontes são abertas. As primeiras são bases que o próprio GDF publica: nascem dentro do governo, mas estão ao alcance de qualquer pessoa. Por isso funcionam como ponte entre as duas visões. Não dependem de acordo e permitem montar os primeiros painéis antes de qualquer termo assinado.</p>
   <div class="table-wrap">
   <table>
@@ -1266,7 +1288,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   </table>
   </div>
 
-  <h3>7.5 A visão de fora: bases federais e nacionais</h3>
+  <h3>6.5 A visão de fora: bases federais e nacionais</h3>
   <p>Dados oficiais do país que dão contexto ao que se vê de dentro. Permitem comparar o Distrito Federal com outras unidades da federação, por região e ao longo do tempo, e dizer se um número local é alto ou normal.</p>
   <div class="table-wrap">
   <table>
@@ -1290,8 +1312,8 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   </table>
   </div>
 
-  <h3>7.6 A visão de fora: fontes abertas da internet</h3>
-  <p>É aqui que está a escuta 24 horas descrita no capítulo 6: o que a população diz em público e que, muitas vezes, ainda não chegou a nenhum sistema do governo. Cada fonte tem uma condição de uso própria, e todas seguem a mesma regra: conteúdo público, leitura agregada e nenhum perfil pessoal.</p>
+  <h3>6.6 A visão de fora: fontes abertas da internet</h3>
+  <p>É aqui que está a escuta 24 horas descrita no capítulo 5: o que a população diz em público e que, muitas vezes, ainda não chegou a nenhum sistema do governo. Cada fonte tem uma condição de uso própria, e todas seguem a mesma regra: conteúdo público, leitura agregada e nenhum perfil pessoal.</p>
   <div class="table-wrap">
   <table>
     <thead><tr><th scope="col">Fonte</th><th scope="col">O que se observa</th><th scope="col">Condição de uso</th></tr></thead>
@@ -1313,12 +1335,12 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   </div>
 </section>
 
-<!-- ================= 7 INTELIGÊNCIA ================= -->
+<!-- ================= 7 INTELIGENCIA ================= -->
 <section class="part tight" id="inteligencia" aria-labelledby="h-intel">
-  <div class="part-head"><span class="part-num" aria-hidden="true">8</span><h2 id="h-intel">Como o dado vira inteligência</h2></div>
+  <div class="part-head"><span class="part-num" aria-hidden="true">7</span><h2 id="h-intel">Como o dado vira inteligência</h2></div>
   <p class="lede">De milhares de registros por dia, o painel mostra só os que fogem do normal. Para isso, a Casa de Dados cruza o que os sistemas do governo registram com o que as fontes abertas mostram, em quatro passos: percebe o que foge do normal, resume a situação em dois índices, identifica os temas da conversa pública e separa boato de fato. As regras são públicas, e qualquer pessoa pode entender por que um alerta foi disparado.</p>
 
-  <h3>8.1 Percebendo o que é fora do normal</h3>
+  <h3>7.1 Percebendo o que é fora do normal</h3>
   <p>Todo serviço tem um ritmo próprio. Uma UPA recebe mais reclamações às segundas-feiras; a procura por atendimento respiratório sobe no frio; a dengue cresce com as chuvas. O sistema aprende esse ritmo para cada tema em cada região e compara o dia de hoje com o que seria esperado. Quando o volume foge muito do normal, ele sinaliza. Um pico isolado de um dia não dispara alerta.</p>
   <p>O Gabinete vê o que saiu do padrão, onde e desde quando.</p>
 
@@ -1334,7 +1356,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
     </tbody>
   </table></div></div>
 
-  <h3>8.2 Os dois índices do painel</h3>
+  <h3>7.2 Os dois índices do painel</h3>
   <p>Dois números resumem a situação. O IPS diz se o serviço está sob pressão e é calculado por tema e por região, porque a Ouvidoria registra o local. O IRR diz se o problema está virando assunto público e é calculado por tema e por serviço, com região apenas quando a fonte informa o local.</p>
   <div class="index-card">
     <h4>Índice de Pressão de Serviço (IPS)</h4>
@@ -1350,7 +1372,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   </div>
 
   <div class="index-card">
-    <h4>Índice de Risco Reputacional (IRR)</h4>
+    <h4>Índice de Repercussão Pública (IRR)</h4>
     <p class="q">Este problema está ganhando repercussão pública a ponto de virar crise?</p>
     <div class="formula">IRR = <b>0,35</b> × menções fora do normal + <b>0,25</b> × tom negativo + <b>0,25</b> × alcance + <b>0,15</b> × gravidade do tema</div>
     <div class="terms">
@@ -1367,11 +1389,11 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
 
   <div class="fio"><p class="fio-selo"><span class="vi-selo">Caso Vale do Ipê</span></p><p><strong>Os índices na prática.</strong> Na quarta, saúde em Vale do Ipê: volume fora do normal 0,9, atraso nas respostas 0,7 e reincidência 0,6.</p><div class="formula">IPS = 0,5 × 0,9 + 0,3 × 0,7 + 0,2 × 0,6 = <b>0,78</b></div><p>Alerta médio, perto do alto. O IRR do tema ainda era 0,38. O problema era real e pouco debatido, a melhor hora de agir. Na quinta, com o boato, as menções foram a 0,9, o tom negativo a 0,8 e o alcance a 0,7; saúde tem gravidade 1.</p><div class="formula">IRR = 0,35 × 0,9 + 0,25 × 0,8 + 0,25 × 0,7 + 0,15 × 1 = <b>0,84</b></div><p>Alerta alto, comunicado ao Gabinete.</p></div>
 
-  <h3>8.3 Temas e tom da conversa</h3>
+  <h3>7.3 Temas e tom da conversa</h3>
   <p>Ninguém consegue ler, todos os dias, milhares de manifestações, comentários e matérias. Modelos de linguagem treinados em português do Brasil fazem essa primeira leitura: classificam cada texto por tema (por exemplo, "fila em UPA" ou "buraco na via") e por tom (positivo, neutro ou negativo). Assim, o painel mostra do que a população está falando e com que humor, por tema e, quando a fonte informa o local, por região.</p>
   <p>Servidores revisam amostras com frequência para corrigir erros com ironia, gírias e expressões regionais, a meta de acerto é publicada, e nenhum modelo entra em uso sem a classificação de risco feita com a SGDI e a revisão do encarregado de dados.</p>
 
-  <h3>8.4 Triagem de desinformação para a SECOM</h3>
+  <h3>7.4 Triagem de desinformação para a SECOM</h3>
   <p>Um boato sobre um serviço público pode gerar pânico, corrida a postos e desgaste em poucas horas. Quando uma narrativa como "a vacina acabou nos postos" ou "a UPA fechou" começa a ganhar alcance, o sistema avisa a SECOM, mostra o que as agências de checagem já verificaram e reúne o dado oficial sobre o assunto. A resposta sai rápido, com informação correta e pelos canais do governo.</p>
   <div class="cols">
     <div><h4>O que a triagem faz</h4><ul><li>Identifica narrativas, sem identificar pessoas.</li><li>Mostra o volume e onde o boato circula, em números agregados.</li><li>Junta o dado oficial que esclarece o tema.</li><li>Apoia a resposta pública com informação correta, pelos canais oficiais.</li></ul></div>
@@ -1380,7 +1402,32 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   <div class="fio"><p class="fio-selo"><span class="vi-selo">Caso Vale do Ipê</span></p><p>Na quinta, a triagem identificou a narrativa "a UPA fechou por falta de soro", mostrou à SECOM onde e quanto ela circulava, em números, e juntou o dado oficial: UPA aberta e estoque de soro normal. Um servidor revisou, e a resposta saiu pelos canais oficiais na mesma manhã. Ninguém foi identificado, denunciado ou teve conteúdo removido.</p></div>
 </section>
 
-<!-- ================= 8 CUIDADOS ================= -->
+<!-- ================= 8 VISAO ================= -->
+<section class="part" id="visao" aria-labelledby="h-visao">
+  <div class="part-head"><span class="part-num" aria-hidden="true">8</span><h2 id="h-visao">Aonde queremos chegar e o que não faremos</h2></div>
+  <p class="lede">O objetivo é que a Casa Civil chegue às decisões de governo com informação conferida, de dentro e de fora, a tempo de agir.</p>
+
+  <h3>Os princípios que orientam o projeto</h3>
+  <div class="cols">
+    <div><h4>Foco no serviço público</h4><p>A Casa de Dados existe para encontrar falhas de serviço cedo e acionar quem pode resolver. Não é instrumento de comunicação nem de resposta a críticas.</p></div>
+    <div><h4>Olhar para temas e lugares, nunca para pessoas</h4><p>Os painéis mostram assuntos, volumes e tendências por Região Administrativa. Ninguém é identificado ou acompanhado individualmente.</p></div>
+    <div><h4>Todo dado tem um responsável</h4><p>Cada conjunto de dados tem um curador designado, como manda a política distrital de dados. Sem responsável, o dado não entra no painel.</p></div>
+    <div><h4>Acessível e transparente</h4><p>Painéis que funcionam no celular e com leitores de tela, metodologia dos índices publicada e relatório de impacto à proteção de dados disponível ao público.</p></div>
+  </div>
+
+  <h3>Linhas que não serão cruzadas</h3>
+  <p>Estes compromissos estão escritos na minuta de decreto (Anexo A, art. 3º) e valem para qualquer etapa do projeto.</p>
+  <ul class="redlines">
+    <li><b>Nada de perfilar cidadãos</b>Nenhuma base liga opinião, crítica ou sentimento a uma pessoa identificável.</li>
+    <li><b>Nada de vigiar críticos</b>Jornalistas, opositores e ativistas não são acompanhados individualmente.</li>
+    <li><b>Nada de uso eleitoral</b>Nenhum dado, inclusive os do TSE, é usado para fins eleitorais ou partidários.</li>
+    <li><b>Nada de reconhecimento facial</b>Câmeras e biometria não fazem parte da rede de sensores.</li>
+    <li><b>Nada de conteúdo privado</b>Mensagens privadas, grupos fechados e perfis falsos ficam fora de qualquer coleta.</li>
+    <li><b>Nada de decisão automática sobre pessoas</b>A inteligência artificial sugere e avisa; quem decide é sempre um servidor.</li>
+  </ul>
+</section>
+
+<!-- ================= 9 CUIDADOS ================= -->
 <section class="part tight" id="cuidados" aria-labelledby="h-cuidados">
   <div class="part-head"><span class="part-num" aria-hidden="true">9</span><h2 id="h-cuidados">Cuidados com dados pessoais</h2></div>
   <p class="lede">Escutar o cidadão exige cuidado redobrado. O que as pessoas dizem sobre o governo pode revelar sua opinião política, e a lei trata isso com o máximo rigor.</p>
@@ -1404,7 +1451,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   <div class="fio"><p class="fio-selo"><span class="vi-selo">Caso Vale do Ipê</span></p><p>A reclamação de Dona Lúcia no 162 tinha nome, CPF, telefone e endereço. Na entrada, esses dados são apagados ou trocados por códigos. O que chega ao painel é "fila em UPA, Vale do Ipê, tom negativo", somado a outras 311 manifestações. A Ouvidoria continua respondendo a ela pelo canal de sempre; a Casa de Dados só enxerga o conjunto.</p></div>
 </section>
 
-<!-- ================= 9 ARQUITETURA ================= -->
+<!-- ================= 10 ARQUITETURA ================= -->
 <section class="part tight" id="arquitetura" aria-labelledby="h-arq">
   <div class="part-head"><span class="part-num" aria-hidden="true">10</span><h2 id="h-arq">A estrutura técnica</h2></div>
   <p class="lede">O desenho abaixo resume o caminho do dado, da fonte ao painel. A segurança acompanha o dado do começo ao fim.</p>
@@ -1487,238 +1534,99 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   </ul>
 </section>
 
-<!-- ================= 10 PAINÉIS ================= -->
-<section class="part" id="paineis" aria-labelledby="h-pain">
-  <div class="part-head"><span class="part-num" aria-hidden="true">11</span><h2 id="h-pain">O que o Gabinete vai ver</h2></div>
-  <p class="lede">Cada tela responde a uma pergunta que hoje exige pedir relatório e esperar.</p>
-  <p>Pela manhã, a Governadora abre o celular e vê, em uma tela, o que pede a sua atenção. No computador, a Casa Civil acompanha quais órgãos estão travando e por quê. Em uma crise, a Sala de Situação reúne tudo em um telão para quem foi convocado.</p>
+<!-- ================= 11 GOVERNANCA ================= -->
+<section class="part" id="governanca" aria-labelledby="h-gov">
+  <div class="part-head"><span class="part-num" aria-hidden="true">11</span><h2 id="h-gov">Quem faz o quê</h2></div>
+  <p class="lede">A divisão de papéis segue o Decreto nº 48.902/2026. À Casa Civil cabe o uso dos dados na coordenação de governo.</p>
 
-  <div class="mock">
-    <div class="screen" role="img" aria-label="Exemplo ilustrativo do Painel da Governadora no computador, com indicadores, alertas e regiões com maior pressão de serviço">
-      <div class="bar"><b>Painel da Governadora</b><span>atualizado às 07h12 · dados fictícios</span></div>
-      <p style="margin:0 0 .35rem;font-size:.72rem;color:#9FB6CE"><span class="mk" aria-hidden="true">1</span>Números do dia</p>
-      <div class="kpis">
-        <div class="kpi hot"><span>Alertas ativos</span><b>3</b></div>
-        <div class="kpi"><span>Manifestações nas últimas 24h</span><b>1.284</b></div>
-        <div class="kpi"><span>Respondidas a tempo</span><b>87%</b></div>
-        <div class="kpi"><span>Maior IRR do dia</span><b>0,80</b></div>
-      </div>
-      <div class="panes">
-        <div class="pane">
-          <h5><span class="mk" aria-hidden="true">2</span>Alertas do dia (IPS)</h5>
-          <div class="alert-row"><span class="dot h"></span><span>Saúde e dengue · Vale do Ipê</span><span>0,86</span></div>
-          <div class="alert-row"><span class="dot m"></span><span>Fila de UPA · Ceilândia</span><span>0,71</span></div>
-          <div class="alert-row"><span class="dot m"></span><span>Linha de ônibus atrasada · Gama</span><span>0,58</span></div>
-          <div class="alert-row"><span class="dot l"></span><span>Iluminação · Samambaia</span><span>0,41</span></div>
-        </div>
-        <div class="pane">
-          <h5><span class="mk" aria-hidden="true">3</span>Pressão de serviço por região</h5>
-          <svg viewBox="0 0 200 110" width="100%" aria-hidden="true">
-            <g font-size="8.5" fill="#CFE0F0">
-              <text x="0" y="12">Vale do Ipê</text><rect x="70" y="4" width="120" height="10" rx="2" fill="#F26B4F"/>
-              <text x="0" y="32">Ceilândia</text><rect x="70" y="24" width="96" height="10" rx="2" fill="#E9A800"/>
-              <text x="0" y="52">Gama</text><rect x="70" y="44" width="78" height="10" rx="2" fill="#E9A800"/>
-              <text x="0" y="72">Samambaia</text><rect x="70" y="64" width="60" height="10" rx="2" fill="#7FB069"/>
-              <text x="0" y="92">Planaltina</text><rect x="70" y="84" width="48" height="10" rx="2" fill="#7FB069"/>
-            </g>
-          </svg>
-        </div>
-      </div>
-    </div>
-    <div class="phone" role="img" aria-label="Exemplo ilustrativo do resumo diário no celular">
-      <h5><span class="mk" aria-hidden="true">4</span>Bom dia, Governadora</h5>
-      <div class="card"><b>1 alerta alto</b><br>Vale do Ipê: dengue em alta e espera de cinco horas na UPA. Saúde e SLU já foram acionadas.</div>
-      <div class="card"><b>Boato em circulação</b><br>Mensagem falsa diz que a UPA de Vale do Ipê fechou por falta de soro. SECOM já tem o dado oficial.</div>
-      <div class="card"><b>Na imprensa</b><br>Três matérias sobre filas em UPAs, com tom negativo em alta.</div>
-      <div class="card"><b>Obras</b><br>Duas obras em dia, uma com risco de atraso.</div>
-    </div>
-  </div>
-  <ol class="mk-legend" aria-label="Como ler o painel">
-    <li><span class="mk" aria-hidden="true">1</span><span><b>Os números do dia</b>Quantos alertas estão abertos, quanto o cidadão se manifestou e se o governo está respondendo a tempo.</span></li>
-    <li><span class="mk" aria-hidden="true">2</span><span><b>Os alertas, por prioridade</b>Cada um com seu Índice de Pressão de Serviço. Vermelho pede ação; amarelo pede atenção.</span></li>
-    <li><span class="mk" aria-hidden="true">3</span><span><b>Onde a pressão está</b>As regiões lado a lado, para ver de relance onde o serviço está mais cobrado.</span></li>
-    <li><span class="mk" aria-hidden="true">4</span><span><b>O resumo no celular</b>Em poucas linhas: o que aconteceu, o que circula e quem já foi acionado.</span></li>
-  </ol>
-  <p class="note">Telas ilustrativas, com números fictícios. O desenho final será validado com o Gabinete.</p>
+  <figure>
+    <svg viewBox="0 0 800 444" role="img" aria-labelledby="gov-t gov-d" style="width:100%;height:auto" font-family="Archivo, Helvetica Neue, Arial, sans-serif">
+      <title id="gov-t">Estrutura de governança da Casa de Dados</title>
+      <desc id="gov-d">Quatro faixas. Decide: a Governadora patrocina e aprova o projeto, e o Secretário-Chefe da Casa Civil decide o início. Conduz e opera: a Casa Civil, pelo Comitê Interno de Governança, define prioridades, catálogo e regras de uso, e o Núcleo de Inteligência de Dados, na SUTEC, produz painéis, análises e alertas. Apoia e controla: a SGDI cuida dos padrões técnicos e da integração; o CGTIC e a Comissão de Curadores, das normas e padrões de dados; o encarregado de dados, a CGDF e a PGDF, do controle; e a SECOM, da resposta pública. Fornece dados: os órgãos setoriais enviam dados conforme o termo de compartilhamento e respondem aos alertas.</desc>
+      <rect x="0" y="0" width="800" height="100" rx="8" fill="#EEF3F8"/>
+      <text x="14" y="55" fill="#123B63" font-size="15" font-weight="800">Decide</text>
+      <rect x="118" y="10" width="332" height="80" rx="6" fill="#123B63"/>
+      <text x="284" y="45" fill="#fff" font-size="17" font-weight="700" text-anchor="middle">Governadora</text>
+      <text x="284" y="66" fill="#D5E2EF" font-size="14" text-anchor="middle">patrocina e aprova o projeto</text>
+      <rect x="460" y="10" width="332" height="80" rx="6" fill="#123B63"/>
+      <text x="626" y="45" fill="#fff" font-size="17" font-weight="700" text-anchor="middle">Secretário-Chefe da Casa Civil</text>
+      <text x="626" y="66" fill="#D5E2EF" font-size="14" text-anchor="middle">decide o início do projeto</text>
+      <rect x="0" y="108" width="800" height="100" rx="8" fill="#EEF3F8"/>
+      <text x="14" y="154" fill="#123B63" font-size="15" font-weight="800">Conduz</text>
+      <text x="14" y="173" fill="#123B63" font-size="15" font-weight="800">e opera</text>
+      <rect x="118" y="118" width="332" height="80" rx="6" fill="#1E5A8C"/>
+      <text x="284" y="153" fill="#fff" font-size="17" font-weight="700" text-anchor="middle">Casa Civil, pelo CIG</text>
+      <text x="284" y="174" fill="#D5E2EF" font-size="14" text-anchor="middle">prioridades, catálogo e regras de uso</text>
+      <rect x="460" y="118" width="332" height="80" rx="6" fill="#1E5A8C"/>
+      <text x="626" y="153" fill="#fff" font-size="17" font-weight="700" text-anchor="middle">Núcleo de Inteligência de Dados</text>
+      <text x="626" y="174" fill="#D5E2EF" font-size="14" text-anchor="middle">SUTEC: painéis, análises e alertas</text>
+      <rect x="0" y="216" width="800" height="112" rx="8" fill="#EEF3F8"/>
+      <text x="14" y="268" fill="#123B63" font-size="15" font-weight="800">Apoia e</text>
+      <text x="14" y="287" fill="#123B63" font-size="15" font-weight="800">controla</text>
+      <rect x="118" y="226" width="161" height="92" rx="6" fill="#fff" stroke="#1E5A8C"/>
+      <text x="198.5" y="258" fill="#123B63" font-size="17" font-weight="700" text-anchor="middle">SGDI</text>
+      <text x="198.5" y="279" fill="#4A5568" font-size="14" text-anchor="middle">padrões técnicos,</text>
+      <text x="198.5" y="297" fill="#4A5568" font-size="14" text-anchor="middle">integração, segurança</text>
+      <rect x="289" y="226" width="161" height="92" rx="6" fill="#fff" stroke="#1E5A8C"/>
+      <text x="369.5" y="258" fill="#123B63" font-size="15" font-weight="700" text-anchor="middle">CGTIC e curadores</text>
+      <text x="369.5" y="279" fill="#4A5568" font-size="14" text-anchor="middle">normas e padrões</text>
+      <text x="369.5" y="297" fill="#4A5568" font-size="14" text-anchor="middle">de dados</text>
+      <rect x="460" y="226" width="161" height="92" rx="6" fill="#fff" stroke="#1E5A8C"/>
+      <text x="540.5" y="258" fill="#123B63" font-size="17" font-weight="700" text-anchor="middle">Controle</text>
+      <text x="540.5" y="279" fill="#4A5568" font-size="14" text-anchor="middle">encarregado de dados,</text>
+      <text x="540.5" y="297" fill="#4A5568" font-size="14" text-anchor="middle">CGDF e PGDF</text>
+      <rect x="631" y="226" width="161" height="92" rx="6" fill="#fff" stroke="#1E5A8C"/>
+      <text x="711.5" y="258" fill="#123B63" font-size="17" font-weight="700" text-anchor="middle">SECOM</text>
+      <text x="711.5" y="279" fill="#4A5568" font-size="14" text-anchor="middle">resposta pública</text>
+      <text x="711.5" y="297" fill="#4A5568" font-size="14" text-anchor="middle">com dado conferido</text>
+      <rect x="0" y="336" width="800" height="100" rx="8" fill="#EEF3F8"/>
+      <text x="14" y="382" fill="#123B63" font-size="15" font-weight="800">Fornece</text>
+      <text x="14" y="401" fill="#123B63" font-size="15" font-weight="800">dados</text>
+      <rect x="118" y="346" width="674" height="80" rx="6" fill="#fff" stroke="#1E5A8C"/>
+      <text x="455" y="381" fill="#123B63" font-size="17" font-weight="700" text-anchor="middle">Órgãos setoriais e entidades</text>
+      <text x="455" y="402" fill="#4A5568" font-size="14" text-anchor="middle">enviam dados conforme o termo de compartilhamento e respondem aos alertas</text>
+    </svg>
+    <figcaption>Os papéis de curadoria seguem o art. 5º do Decreto nº 48.902/2026: o titular de cada órgão é o curador corporativo e indica o curador de negócio; a SGDI exerce a curadoria técnica.</figcaption>
+  </figure>
 
-  <div class="drill-block">
-  <h3>Do alerta à evidência, em dois toques</h3>
-  <p>Ao tocar em um alerta, a Governadora vê por que ele subiu. Com mais um toque, vê a fonte e quem já está cuidando.</p>
-  <div class="drill" role="img" aria-label="Três telas de celular em sequência: o alerta alto de saúde em Vale do Ipê com IPS 0,86; o motivo da alta, com o índice subindo de 0,31 na segunda para 0,86 na sexta, 348 manifestações em sete dias contra 104 numa semana normal e dengue 45% acima; e as fontes da informação, com a Secretaria de Saúde e o SLU já acionados">
-    <div class="phone">
-      <p class="step-t">Tela 1 · o alerta</p>
-      <h5>Alertas de hoje</h5>
-      <div class="card hot"><b>Alerta alto</b><br>Saúde e dengue<br>Vale do Ipê<div class="big">IPS 0,86</div></div>
-      <div class="card muted">Fila de UPA · Ceilândia · 0,71</div>
-      <div class="card muted">Ônibus · Gama · 0,58</div>
-      <div class="tap">Por que subiu?</div>
-    </div>
-    <div class="phone">
-      <p class="step-t">Tela 2 · o motivo</p>
-      <h5>Por que subiu</h5>
-      <div class="card">IPS na semana
-          <svg viewBox="0 0 180 84" width="100%" aria-hidden="true">
-            <line x1="14" y1="22" x2="178" y2="22" stroke="#F26B4F" stroke-dasharray="3 3" stroke-width="1"/>
-            <line x1="14" y1="40" x2="178" y2="40" stroke="#E9A800" stroke-dasharray="3 3" stroke-width="1"/>
-            <g font-size="7.5" fill="#9FB6CE"><text x="0" y="25">0,8</text><text x="0" y="43">0,5</text>
-            <text x="20" y="82">Seg</text><text x="56" y="82">Ter</text><text x="92" y="82">Qua</text><text x="128" y="82">Qui</text><text x="160" y="82">Sex</text></g>
-            <polyline points="26,51.4 62,37.0 98,23.2 134,20.2 168,18.4" fill="none" stroke="#E9A800" stroke-width="2.4" stroke-linejoin="round"/>
-            <g fill="#E9A800"><circle cx="26" cy="51.4" r="2.6"/><circle cx="62" cy="37.0" r="2.6"/><circle cx="98" cy="23.2" r="2.6"/><circle cx="134" cy="20.2" r="2.6"/></g>
-            <circle cx="168" cy="18.4" r="3.4" fill="#F26B4F"/>
-          </svg>
-      </div>
-      <div class="card">Manifestações em sete dias
-        <div class="bars"><span>Semana normal</span><i style="width:30%;background:#7FA3C6"></i><span>Esta semana</span><i style="width:100%;background:#F26B4F"></i></div>
-        <b>348</b> contra 104 · dengue <b>+45%</b>
-      </div>
-      <div class="tap">De onde vem?</div>
-    </div>
-    <div class="phone">
-      <p class="step-t">Tela 3 · a fonte</p>
-      <h5>De onde vem</h5>
-      <div class="card">
-        <div class="src"><span class="dot h"></span><span>Ouvidoria (Participa DF) · dentro</span></div>
-        <div class="src"><span class="dot h"></span><span>Central 162 · dentro</span></div>
-        <div class="src"><span class="dot m"></span><span>Saúde: casos de dengue · dentro</span></div>
-        <div class="src"><span class="dot m"></span><span>Imprensa e redes abertas · fora</span></div>
-      </div>
-      <div class="card"><b>Quem está cuidando</b><br>Secretaria de Saúde e SLU, acionadas desde terça-feira. Resposta da SECOM ao boato no ar desde quinta.</div>
-      <div class="tap" style="background:#7FB069">Acompanhar</div>
-    </div>
-  </div>
-  </div>
-  <div class="fio"><p class="fio-selo"><span class="vi-selo">Caso Vale do Ipê</span></p><p>As telas mostram a manhã de sexta-feira do caso. No topo do painel está o alerta alto de saúde em Vale do Ipê, emitido na quinta. No celular aparece o boato do soro, e o IRR do dia está em 0,80, já caindo depois da resposta da SECOM. Com dois toques, a Governadora chega às 348 manifestações dos últimos sete dias e vê que a Secretaria de Saúde já está agindo.</p></div>
-
-  <h3>Os oito produtos</h3>
-  <p>Cada produto existe para responder a uma pergunta de quem decide. O Painel da Governadora, em destaque, é a porta de entrada. Os demais aprofundam o assunto para a Casa Civil, a SECOM, os órgãos e as regiões.</p>
-  <div class="prods">
-    <div class="prod lead"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M10.5 18.5h3"/><path d="M9.5 7h5M9.5 10h5M9.5 13h3"/></svg><h4>Painel da Governadora</h4><p class="q">O que exige minha atenção hoje?</p><p class="who">Governadora · no celular, em uma tela</p></div>
-    <div class="prod"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10M19 21V10M9 21v-7M15 21v-7M3 10l9-6 9 6z"/></svg><h4>Painel da Casa Civil</h4><p class="q">Quais órgãos estão travando e por quê?</p><p class="who">Secretário-Chefe e assessores · no computador</p></div>
-    <div class="prod"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4" width="19" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/><path d="M6 12l3-3 3 2 4-4 2 2"/></svg><h4>Sala de Situação</h4><p class="q">Como está a crise agora e quem está agindo?</p><p class="who">Gabinete e secretários convocados · telão e computador</p></div>
-    <div class="prod"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v10H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg><h4>Radar do Cidadão</h4><p class="q">O que a população está pedindo, onde e com que urgência?</p><p class="who">Casa Civil, órgãos e CGDF · no computador</p></div>
-    <div class="prod"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h3l2-6 3 12 3-9 2 3h5"/></svg><h4>Radar de Pauta, Reputação e Boatos</h4><p class="q">Que tema pode virar crise, e há boato a esclarecer?</p><p class="who">Gabinete e SECOM · computador e alertas</p></div>
-    <div class="prod"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M8 9l2 2 4-4M8 15h8"/></svg><h4>Monitor de Entregas e Obras</h4><p class="q">As prioridades do governo estão andando como previsto?</p><p class="who">Governadora e Casa Civil · no computador</p></div>
-    <div class="prod"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6-5.5-6-10a6 6 0 0 1 12 0c0 4.5-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg><h4>Mapa das Regiões Administrativas</h4><p class="q">Como está cada região em serviços e demandas?</p><p class="who">Gabinete e administradores regionais · mapa interativo</p></div>
-    <div class="prod"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M7 20h10M5 7h14M5 7l-2.5 6a2.5 2.5 0 0 0 5 0zM19 7l-2.5 6a2.5 2.5 0 0 0 5 0z"/></svg><h4>Monitor Legislativo e de Controle</h4><p class="q">O que Câmara Legislativa, Tribunal de Contas e Ministério Público estão cobrando?</p><p class="who">Casa Civil e assessoria parlamentar · computador e alertas</p></div>
+  <h3>Quem decide</h3>
+  <div class="decide">
+    <div><span class="ic"><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg></span><h4>Governadora</h4><p><strong>Patrocínio e aprovação.</strong> Aprova a Casa de Dados como prioridade de governo, assina o decreto e dá ao projeto o respaldo para que todos os órgãos participem.</p></div>
+    <div><span class="ic"><svg class="ico" aria-hidden="true"><use href="#i-target"/></svg></span><h4>Secretário-Chefe da Casa Civil</h4><p><strong>Decisão de início.</strong> Autoriza o começo do projeto, publica a portaria da Casa Civil e designa o curador de dados e o Núcleo de Dados.</p></div>
+    <div><span class="ic"><svg class="ico" aria-hidden="true"><use href="#i-team"/></svg></span><h4>Casa Civil</h4><p><strong>Decisões de condução.</strong> Define prioridades, catálogo de indicadores, entrada de novas áreas e regras de uso, por meio do Comitê Interno de Governança (CIG).</p></div>
   </div>
 
-  <h3>Painéis da primeira leva, começando pela saúde</h3>
-  <p>Começamos pela saúde porque é onde a espera mais pesa na vida do cidadão e onde a Secretaria já tem dados organizados. Os seis painéis abaixo formam a primeira leva. Os demais entram à medida que novas fontes forem conectadas.</p>
+  <h3>Sem novos colegiados: as instâncias que já existem</h3>
+  <p>A Casa de Dados não cria comitês. As decisões passam pelas instâncias que já funcionam. O <strong>Comitê Interno de Governança (CIG) da Casa Civil</strong> aprova o catálogo de indicadores, decide a entrada de novas áreas e resolve divergências, sempre a partir do painel. A <strong>Comissão de Curadores</strong>, já prevista no Decreto nº 48.902/2026, cuida dos padrões de descrição e qualidade dos dados.</p>
+  <p>Em cada Gabinete, um <strong>ponto focal</strong> traduz a pergunta política em pedido de indicador e leva o painel às reuniões. Na saúde, a Rede de Inteligência em Saúde continua dona dos dados e valida o que vai ao Gabinete: a Casa de Dados recebe do CIEGES-DF os indicadores já validados e os cruza com dados de outras áreas.</p>
+
+  <h3>Ética e inteligência artificial, com quem já responde por isso</h3>
+  <p>A revisão ética fica com papéis que já existem. O <strong>encarregado de dados</strong> aprova a lista de fontes de redes sociais e assina o relatório de impacto. A <strong>SGDI</strong> classifica os modelos de inteligência artificial pelo risco, como manda a Política de Governança de IA (Decreto nº 48.901/2026), e o Núcleo de Dados verifica vieses, por exemplo se o sistema entende mal gírias de uma região. A <strong>CGDF</strong> e a <strong>PGDF</strong> são consultadas quando necessário, e a Casa Civil publica um relatório anual de transparência.</p>
+
+  <div class="keep">
+  <h3>Matriz de responsabilidades</h3>
   <div class="table-wrap">
   <table>
-    <thead><tr><th scope="col">Painel</th><th scope="col">Pergunta que responde</th><th scope="col">Fontes principais</th></tr></thead>
+    <caption>R = executa · A = responde · C = é consultado · I = é informado</caption>
+    <thead><tr><th scope="col">Atividade</th><th scope="col">Casa Civil (titular)</th><th scope="col">Núcleo de Dados</th><th scope="col">SGDI</th><th scope="col">Órgãos</th><th scope="col">Encarregado de dados</th></tr></thead>
     <tbody>
-      <tr><td><strong>Saúde: acesso e espera</strong></td><td>Quantas pessoas esperam, por quanto tempo, em qual especialidade e Região de Saúde?</td><td>Secretaria de Saúde (Rede de Inteligência em Saúde), CNES</td></tr>
-      <tr><td><strong>Saúde: urgência e leitos</strong></td><td>Onde a emergência está sobrecarregada agora e o que esperar para os próximos dias?</td><td>Secretaria de Saúde, INMET</td></tr>
-      <tr><td><strong>Vigilância e clima</strong></td><td>Onde dengue e doenças respiratórias estão subindo e o que o clima indica?</td><td>Secretaria de Saúde, DataSUS, INMET</td></tr>
-      <tr><td><strong>Voz do cidadão</strong></td><td>O que mais gerou reclamação esta semana, em qual região e sobre qual serviço?</td><td>Ouvidoria (Participa DF) e Central 162</td></tr>
-      <tr><td><strong>Território</strong></td><td>Como cada região está em saúde, renda, educação e serviços, comparada com as demais?</td><td>IPEDF, IBGE, secretarias</td></tr>
-      <tr><td><strong>Entregas e execução</strong></td><td>O que foi prometido, o que foi entregue e o que ainda está em andamento?</td><td>Agenda de entregas, Secretaria de Economia, Portal da Transparência</td></tr>
+      <tr><td>Escolher temas e painéis do Gabinete</td><td>A</td><td>R</td><td>I</td><td>C</td><td>I</td></tr>
+      <tr><td>Assinar termos de compartilhamento</td><td>A</td><td>R</td><td>C</td><td>R</td><td>C</td></tr>
+      <tr><td>Cuidar dos padrões técnicos e das integrações</td><td>I</td><td>C</td><td>A/R</td><td>C</td><td>I</td></tr>
+      <tr><td>Garantir a qualidade de cada fonte</td><td>I</td><td>C</td><td>C</td><td>A/R</td><td>I</td></tr>
+      <tr><td>Manter índices e modelos de IA</td><td>I</td><td>A/R</td><td>C</td><td>C</td><td>C</td></tr>
+      <tr><td>Aprovar fontes de redes sociais</td><td>A</td><td>R</td><td>I</td><td>I</td><td>R</td></tr>
+      <tr><td>Relatório de impacto e conformidade com a LGPD</td><td>A</td><td>R</td><td>C</td><td>C</td><td>R</td></tr>
+      <tr><td>Responder aos alertas</td><td>I</td><td>R (emite)</td><td>I</td><td>A/R</td><td>I</td></tr>
     </tbody>
   </table>
   </div>
-</section>
-
-<!-- ================= 11 RITO ================= -->
-<section class="part tight" id="rito" aria-labelledby="h-rito">
-  <div class="part-head"><span class="part-num" aria-hidden="true">12</span><h2 id="h-rito">A rotina de dados no Gabinete</h2></div>
-  <p class="lede">O painel entra na agenda do Gabinete em cinco momentos fixos, cada um com responsável e registro do que foi decidido.</p>
-
-  <div class="rito">
-    <div><div class="when">Todas as manhãs, 7h30</div><div class="who">Governadora</div><p>Resumo no celular com alertas, boatos, entregas e a pauta da imprensa e da Câmara Legislativa. Cinco minutos de leitura.</p></div>
-    <div><div class="when">Todas as manhãs, 8h30</div><div class="who">Titular da Casa Civil e assessores</div><p>Conversa rápida sobre os alertas: quem foi acionado, quem respondeu e o que precisa subir ao Gabinete.</p></div>
-    <div><div class="when">Toda semana</div><div class="who">Gabinete e secretários convocados</div><p>Sala de Situação sobre os temas mais sensíveis da semana, sempre a partir do painel.</p></div>
-    <div><div class="when">Todo mês</div><div class="who">Governadora e secretariado</div><p>Reunião de resultados: tendências, entregas, comparação entre regiões e decisões registradas.</p></div>
-    <div><div class="when">Periodicamente</div><div class="who">Casa Civil, SGDI e encarregado de dados</div><p>Revisão dos índices, das fontes e da qualidade dos dados, e publicação de dados abertos.</p></div>
   </div>
-
-  <div class="callout"><p><strong>Uma regra simples.</strong> Nenhum número é apresentado na reunião semanal se não estiver no painel. As secretarias passam a manter seus dados em dia, porque é ali que serão cobradas e também reconhecidas.</p></div>
-
-  <h3>O que acontece quando um alerta dispara</h3>
-  <div class="table-wrap">
-  <table>
-    <thead><tr><th scope="col">Nível</th><th scope="col">Quando acontece</th><th scope="col">Quem é avisado</th><th scope="col">O que se espera</th></tr></thead>
-    <tbody>
-      <tr><td><span class="chip risk">alto</span></td><td>IPS ou IRR a partir de 0,8, ou tema grave (saúde, água, segurança) com repercussão pública</td><td>Titular do órgão, Casa Civil e Gabinete</td><td>Resposta com prioridade máxima e acompanhamento direto da Casa Civil</td></tr>
-      <tr><td><span class="chip new">médio</span></td><td>IPS ou IRR entre 0,5 e 0,8</td><td>Curador de negócio e gestor do serviço</td><td>Resposta prioritária do órgão, registrada no painel</td></tr>
-      <tr><td><span class="chip info">observação</span></td><td>Tendência de alta que se repete por vários dias</td><td>Núcleo de Dados</td><td>Análise e registro no relatório semanal</td></tr>
-    </tbody>
-  </table>
-  </div>
-  <p class="note">A urgência de cada nível será definida em portaria da Casa Civil, depois de conversa com os órgãos prioritários.</p>
-  <div class="fio"><p class="fio-selo"><span class="vi-selo">Caso Vale do Ipê</span></p><p>Na quinta, o alerta alto foi comunicado na hora à Casa Civil e ao Gabinete, e a SECOM respondeu ao boato. Na sexta, o alerta abriu o resumo das 7h30. Às 8h30, a Casa Civil decidiu quem fazia o quê e registrou no painel: Saúde, com tenda de hidratação e reforço de equipe na UPA; SLU e Vigilância Ambiental, com mutirão contra o mosquito; Obras, com a retomada da UBS; SECOM, com o acompanhamento do boato. Na reunião semanal seguinte, a primeira tela foi o IPS de Vale do Ipê em queda.</p></div>
 </section>
 
-<!-- ================= 12 PASSOS ================= -->
-<section class="part" id="passos" aria-labelledby="h-passos">
-  <div class="part-head"><span class="part-num" aria-hidden="true">13</span><h2 id="h-passos">O caminho de implantação</h2></div>
-  <p class="lede">A implantação segue uma sequência lógica. Cada etapa termina com algo visível para o Gabinete: um ato publicado, uma fonte conectada ou um painel em uso.</p>
-
-  <div class="callout green"><p><strong>Por onde começar: a saúde.</strong> É a área com mais dados, mais pressão da população e uma estrutura de inteligência pronta para ser parceira, a Rede de Inteligência em Saúde. Os primeiros painéis cruzam o que a saúde já produz com clima, assistência social e a voz do cidadão nas ouvidorias.</p></div>
-  <p>Cada etapa tem um critério para seguir: só se passa à próxima quando o anterior está cumprido. Algumas podem andar em paralelo.</p>
-  <ol class="steps">
-    <li class="step"><div class="n">0</div><div>
-      <h3>Patrocínio e mandato</h3>
-      <p>Garantir que o projeto nasce no topo e com responsável.</p>
-      <div class="deliv">
-        <div><b>O que fazer</b><ul><li>Apresentar o projeto ao Secretário-Chefe da Casa Civil e obter a aprovação para iniciar.</li><li>Levar o projeto à Governadora, para patrocínio e aprovação.</li><li>Designar o curador de dados da Casa Civil e o líder do Núcleo de Dados.</li><li>Levar a proposta ao Comitê Interno de Governança (CIG) da Casa Civil.</li></ul></div>
-        <div><b>O que fica pronto</b><ul><li>Aprovação do Secretário-Chefe da Casa Civil para iniciar.</li><li>Patrocínio e aprovação da Governadora.</li><li>Portaria da Casa Civil publicada (Anexo B).</li></ul></div>
-      </div>
-      <p class="exit"><b>Critério para seguir:</b> Início aprovado pelo Secretário-Chefe, patrocínio da Governadora confirmado e Núcleo de Dados designado.</p></div></li>
-    <li class="step"><div class="n">1</div><div>
-      <h3>Base normativa</h3>
-      <p>Dar segurança jurídica para os dados começarem a chegar.</p>
-      <div class="deliv">
-        <div><b>O que fazer</b><ul><li>Incluir a Casa de Dados no PDTIC da Casa Civil.</li><li>Aprovar a resolução no CGTIC e a portaria conjunta com a SGDI.</li><li>Classificar os modelos de IA com a SGDI e definir a revisão pelo encarregado de dados.</li><li>Elaborar o relatório de impacto.</li><li>Enviar a minuta de decreto à AJL e à PGDF.</li></ul></div>
-        <div><b>O que fica pronto</b><ul><li>PDTIC atualizado, resolução e portaria conjunta publicadas.</li><li>Relatório de impacto assinado com o encarregado.</li></ul></div>
-      </div>
-      <p class="exit"><b>Critério para seguir:</b> Atos publicados no DODF e relatório de impacto assinado.</p></div></li>
-    <li class="step"><div class="n">2</div><div>
-      <h3>Fundação técnica</h3>
-      <p>Montar o repositório de dados, integrado ao Ecossistema de Dados.</p>
-      <div class="deliv">
-        <div><b>O que fazer</b><ul><li>Preparar o ambiente com a SGDI, com login único e perfis por órgão.</li><li>Implantar o catálogo, os controles de qualidade e a proteção de dados pessoais.</li><li>Testar desempenho e segurança.</li></ul></div>
-        <div><b>O que fica pronto</b><ul><li>Ambiente aprovado pela SGDI.</li><li>Catálogo com as primeiras fichas de fonte.</li></ul></div>
-      </div>
-      <p class="exit"><b>Critério para seguir:</b> Ambiente aprovado pela SGDI, com teste de segurança concluído.</p></div></li>
-    <li class="step"><div class="n">3</div><div>
-      <h3>Primeiras fontes e piloto do painel</h3>
-      <p>Mostrar resultado cedo, com o que já está disponível. O primeiro painel pode ser montado só com dados abertos, em paralelo às etapas anteriores.</p>
-      <div class="deliv">
-        <div><b>O que fazer</b><ul><li>Conectar Ouvidoria, relatórios de ouvidoria, dados abertos do DF, IBGE e IPEDF.</li><li>Colocar em teste o Painel da Governadora e o Radar do Cidadão, já com o IPS.</li><li>Iniciar o resumo da manhã e a conversa das 8h30.</li></ul></div>
-        <div><b>O que fica pronto</b><ul><li>Painel em uso diário pelo Gabinete.</li><li>Primeiros alertas emitidos e respondidos.</li></ul></div>
-      </div>
-      <p class="exit"><b>Critério para seguir:</b> Gabinete usando o painel em pelo menos uma reunião por semana.</p></div></li>
-    <li class="step"><div class="n">4</div><div>
-      <h3>Rede de sensores ampliada</h3>
-      <p>Trazer os órgãos prioritários e a conversa pública, seguindo a regra de ouro.</p>
-      <div class="deliv">
-        <div><b>O que fazer</b><ul><li>Integrar a saúde pela Rede de Inteligência em Saúde, com a portaria conjunta (Anexo D): acesso e espera, urgência e leitos, vigilância e clima.</li><li>Assinar termos com SSP, SEDES, SEEDF, SEMOB, CAESB, Obras, Terracap e Economia.</li><li>Conectar imprensa, buscas, Waze, avaliações públicas e YouTube.</li><li>Contratar a escuta de redes sociais, com relatório de impacto aprovado.</li><li>Abrir a Sala de Situação e a triagem de desinformação com a SECOM.</li></ul></div>
-        <div><b>O que fica pronto</b><ul><li>Órgãos prioritários conectados.</li><li>IRR e Radar de Pauta, Reputação e Boatos em funcionamento.</li></ul></div>
-      </div>
-      <p class="exit"><b>Critério para seguir:</b> Painéis de saúde validados pela Secretaria de Saúde e usados na rotina semanal.</p></div></li>
-    <li class="step"><div class="n">5</div><div>
-      <h3>Institucionalização</h3>
-      <p>Tornar o uso permanente, para que não dependa de pessoas específicas.</p>
-      <div class="deliv">
-        <div><b>O que fazer</b><ul><li>Publicar o decreto do Sistema Casa de Dados.</li><li>Formar servidores com a Escola de Governo (EGOV).</li><li>Publicar o Plano de Dados Abertos e a metodologia dos índices.</li></ul></div>
-        <div><b>O que fica pronto</b><ul><li>Decreto publicado e rotina consolidada.</li><li>Primeiro relatório de transparência da Casa de Dados.</li></ul></div>
-      </div>
-      <p class="exit"><b>Critério para seguir:</b> Rotina cumprida por três ciclos mensais seguidos.</p></div></li>
-    <li class="step"><div class="n">6</div><div>
-      <h3>Escala e inteligência artificial</h3>
-      <p>Passar de ver o que aconteceu para antecipar o que vai acontecer.</p>
-      <div class="deliv">
-        <div><b>O que fazer</b><ul><li>Previsão de demanda por região.</li><li>Consulta aos dados em linguagem natural para o Gabinete.</li><li>Experiências com o Centro de Inteligência Artificial mantido pela FAPDF.</li></ul></div>
-        <div><b>O que fica pronto</b><ul><li>Previsões em uso nas reuniões de resultados.</li><li>Avaliação de impacto dos modelos de IA.</li></ul></div>
-      </div>
-      <p class="exit"><b>Critério para seguir:</b> Decisão do Comitê Interno de Governança (CIG) da Casa Civil sobre a próxima área a integrar.</p></div></li>
-  </ol>
-</section>
-
-<!-- ================= 13 PESSOAS ================= -->
+<!-- ================= 12 PESSOAS ================= -->
 <section class="part" id="pessoas" aria-labelledby="h-pessoas">
-  <div class="part-head"><span class="part-num" aria-hidden="true">14</span><h2 id="h-pessoas">Pessoas e cultura</h2></div>
+  <div class="part-head"><span class="part-num" aria-hidden="true">12</span><h2 id="h-pessoas">Pessoas e cultura</h2></div>
   <p class="lede">A Casa de Dados depende de quatro grupos de servidores: quem registra o atendimento, quem cuida da qualidade do dado, quem o analisa e quem decide.</p>
 
   <h3>Os quatro papéis</h3>
@@ -1777,7 +1685,126 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   </div>
 </section>
 
-<!-- ================= 16 DECISÕES ================= -->
+<!-- ================= 13 MARCO ================= -->
+<section class="part" id="marco" aria-labelledby="h-marco">
+  <div class="part-head"><span class="part-num" aria-hidden="true">13</span><h2 id="h-marco">Base legal e atos necessários</h2></div>
+  <p class="lede">O projeto se apoia em normas que já existem e precisa de alguns atos novos. O primeiro é uma portaria da própria Casa Civil; o decreto tramita em paralelo.</p>
+
+  <h3>13.1 O que já está em vigor</h3>
+  <div class="table-wrap">
+  <table>
+    <caption>Normas que sustentam o projeto (conferidas em dezembro de 2026)</caption>
+    <thead><tr><th scope="col">Norma</th><th scope="col">O que diz</th><th scope="col">Como usamos</th></tr></thead>
+    <tbody>
+      <tr><td class="num">Decreto nº 48.900/2026</td><td>Política de Governança de TIC do DF. Cria o CGTIC, do qual a Casa Civil faz parte, exige o PDTIC de cada órgão e cria o Ecossistema de Dados (art. 14). Alterado pelo Decreto nº 49.765/2026.</td><td>Aprovação no CGTIC, inclusão no PDTIC da Casa Civil e integração ao Ecossistema de Dados.</td></tr>
+      <tr><td class="num">Decreto nº 48.902/2026</td><td>Política de Governança de Dados e Informação (PGDI/DF). Define a Comissão de Curadores e os curadores corporativo, de negócio e técnico, além das regras de compartilhamento.</td><td>Divisão de papéis e base para pedir dados aos órgãos com finalidade clara.</td></tr>
+      <tr><td class="num">Decreto nº 48.901/2026</td><td>Política de Governança de Inteligência Artificial (PGIA/DF): uso ético, classificação de risco e guia de contratações.</td><td>Classificação dos modelos de temas, sentimento e previsão.</td></tr>
+      <tr><td class="num">Decreto nº 48.467/2026</td><td>Cria a Secretaria de Estado de Governança Digital e Integração (SGDI).</td><td>SGDI como curadora técnica, responsável pelos padrões e pelas integrações.</td></tr>
+      <tr><td class="num">Decreto nº 48.924/2026</td><td>Rede de Inteligência em Saúde (RIS-DF), que reúne as unidades de inteligência da Secretaria de Saúde, como o CIEGES-DF.</td><td>Parceira da frente de saúde. A Secretaria de Saúde continua dona dos dados e valida o que vai ao Gabinete.</td></tr>
+      <tr><td class="num">Lei nº 13.709/2018 (LGPD) e Decreto nº 45.771/2024</td><td>Regras para o poder público tratar dados pessoais e sua aplicação no DF. Opinião política é dado sensível (arts. 5º, II, e 11).</td><td>Base legal, relatório de impacto, encarregado, mínimo de dados e anonimização.</td></tr>
+      <tr><td class="num">Lei nº 12.527/2011, Lei distrital nº 4.990/2012 e Decreto nº 34.276/2013</td><td>Acesso à informação no DF.</td><td>Transparência e classificação das informações dos painéis.</td></tr>
+      <tr><td class="num">Decreto nº 38.354/2017</td><td>Política de Dados Abertos do DF (em revisão pela CGDF).</td><td>Devolução de dados agregados à sociedade.</td></tr>
+      <tr><td class="num">Lei distrital nº 4.896/2012 e Decretos nº 36.462/2015 e 39.723/2019</td><td>Sistema de Gestão de Ouvidoria e uso da participação popular para melhorar serviços.</td><td>Ouvidoria como principal voz do cidadão.</td></tr>
+      <tr><td class="num">Lei nº 13.460/2017</td><td>Direitos de quem usa serviços públicos e papel das ouvidorias.</td><td>Base para usar as manifestações como medida de satisfação com os serviços.</td></tr>
+      <tr><td class="num">Decreto nº 39.736/2019</td><td>Política de Governança Pública e Compliance.</td><td>Gestão de riscos e prestação de contas do projeto.</td></tr>
+      <tr><td class="num">Lei nº 12.965/2014 (Marco Civil da Internet)</td><td>Direitos de quem usa a internet e guarda de registros.</td><td>Limites para a escuta de redes e guarda de registros de acesso.</td></tr>
+      <tr><td class="num">Lei nº 9.504/1997 (Lei das Eleições)</td><td>Proíbe o uso da máquina pública em favor de candidatos e partidos.</td><td>Reforça a vedação de qualquer uso eleitoral dos dados.</td></tr>
+      <tr><td class="num">Lei nº 14.133/2021</td><td>Licitações e contratos.</td><td>Estudo técnico preliminar, termo de referência e matriz de riscos.</td></tr>
+      <tr><td class="num">Referências federais</td><td>Decreto nº 8.777/2016 (dados abertos), Lei nº 14.129/2021 (Governo Digital) e Decreto nº 10.046/2019 (compartilhamento de dados).</td><td>Boas práticas e padrões de integração.</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>13.2 O que precisa ser editado</h3>
+  <p>A ordem abaixo é proposital: começa pelo que a Casa Civil assina sozinha e termina no decreto, depois da análise da Assessoria Jurídico-Legislativa e da Procuradoria-Geral do DF.</p>
+  <div class="table-wrap">
+  <table>
+    <caption>Instrumentos propostos, na ordem sugerida</caption>
+    <thead><tr><th scope="col">Ordem</th><th scope="col">Instrumento</th><th scope="col">Quem assina</th><th scope="col">Para que serve</th></tr></thead>
+    <tbody>
+      <tr><td class="num">1</td><td><strong>Portaria da Casa Civil</strong> (Anexo B)</td><td>Titular da Casa Civil</td><td>Cria o Núcleo de Inteligência de Dados, designa o curador de dados da Casa Civil e institui a rotina de dados no Gabinete.</td></tr>
+      <tr><td class="num">2</td><td><strong>Inclusão no PDTIC da Casa Civil</strong></td><td>Casa Civil, com aprovação do CGTIC</td><td>Condição para qualquer contratação de tecnologia; inclui o inventário de inteligência artificial.</td></tr>
+      <tr><td class="num">3</td><td><strong>Resolução do CGTIC</strong></td><td>CGTIC, por proposta da Casa Civil</td><td>Reconhece a Casa de Dados como solução corporativa de apoio à decisão e indica os órgãos prioritários.</td></tr>
+      <tr><td class="num">4</td><td><strong>Portaria Conjunta Casa Civil e SGDI</strong></td><td>Titulares da Casa Civil e da SGDI</td><td>Deixa claro quem faz o quê: a SGDI cuida dos padrões técnicos e das integrações; a Casa Civil, das regras de uso e dos produtos.</td></tr>
+      <tr><td class="num">5</td><td><strong>Portaria Conjunta Casa Civil e Secretaria de Saúde</strong> (Anexo D)</td><td>Titulares da Casa Civil e da Saúde</td><td>Define quais dados da saúde chegam à Casa de Dados, em que nível de agregação, com que frequência e quem valida.</td></tr>
+      <tr><td class="num">6</td><td><strong>Termos de compartilhamento de dados</strong> (cláusulas mínimas no Anexo E)</td><td>Casa Civil e cada órgão; acordos de cooperação com empresas públicas e órgãos federais</td><td>Para cada fonte: finalidade, base legal, frequência de envio, nível de detalhe, responsáveis e tempo de guarda.</td></tr>
+      <tr><td class="num">7</td><td><strong>Decreto da Governadora</strong> (Anexo A)</td><td>Governadora</td><td>Institui o Sistema Casa de Dados, o dever de compartilhar um catálogo mínimo de dados, a rotina de informação ao Gabinete e as vedações.</td></tr>
+      <tr><td class="num">8</td><td><strong>Resolução da Comissão de Curadores</strong></td><td>Comissão de Curadores de Dados</td><td>Padrões de descrição e qualidade para os dados enviados à Casa de Dados.</td></tr>
+      <tr><td class="num">9</td><td><strong>Relatório de impacto, aviso de privacidade e classificação de risco da IA</strong></td><td>Casa Civil, com o encarregado e a SGDI</td><td>Exigências da LGPD e da PGIA/DF antes de tratar dados pessoais e antes de qualquer escuta de redes sociais.</td></tr>
+      <tr><td class="num">10</td><td><strong>Plano de Dados Abertos da Casa Civil</strong></td><td>Casa Civil, com a CGDF</td><td>Devolve à sociedade indicadores agregados e a metodologia dos índices.</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<!-- ================= 14 PASSOS ================= -->
+<section class="part" id="passos" aria-labelledby="h-passos">
+  <div class="part-head"><span class="part-num" aria-hidden="true">14</span><h2 id="h-passos">O caminho de implantação</h2></div>
+  <p class="lede">A implantação segue uma sequência lógica. Cada etapa termina com algo visível para o Gabinete: um ato publicado, uma fonte conectada ou um painel em uso.</p>
+
+  <div class="callout green"><p><strong>Por onde começar: a saúde.</strong> É a área com mais dados, mais pressão da população e uma estrutura de inteligência pronta para ser parceira, a Rede de Inteligência em Saúde. Os primeiros painéis cruzam o que a saúde já produz com clima, assistência social e a voz do cidadão nas ouvidorias.</p></div>
+  <p>Cada etapa tem um critério para seguir: só se passa à próxima quando o anterior está cumprido. Algumas podem andar em paralelo.</p>
+  <ol class="steps">
+    <li class="step"><div class="n">0</div><div>
+      <h3>Patrocínio e mandato</h3>
+      <p>Garantir que o projeto nasce no topo e com responsável.</p>
+      <div class="deliv">
+        <div><b>O que fazer</b><ul><li>Apresentar o projeto ao Secretário-Chefe da Casa Civil e obter a aprovação para iniciar.</li><li>Levar o projeto à Governadora, para patrocínio e aprovação.</li><li>Designar o curador de dados da Casa Civil e o líder do Núcleo de Dados.</li><li>Levar a proposta ao Comitê Interno de Governança (CIG) da Casa Civil.</li></ul></div>
+        <div><b>O que fica pronto</b><ul><li>Aprovação do Secretário-Chefe da Casa Civil para iniciar.</li><li>Patrocínio e aprovação da Governadora.</li><li>Portaria da Casa Civil publicada (Anexo B).</li></ul></div>
+      </div>
+      <p class="exit"><b>Critério para seguir:</b> Início aprovado pelo Secretário-Chefe, patrocínio da Governadora confirmado e Núcleo de Dados designado.</p></div></li>
+    <li class="step"><div class="n">1</div><div>
+      <h3>Base normativa</h3>
+      <p>Dar segurança jurídica para os dados começarem a chegar.</p>
+      <div class="deliv">
+        <div><b>O que fazer</b><ul><li>Incluir a Casa de Dados no PDTIC da Casa Civil.</li><li>Aprovar a resolução no CGTIC e a portaria conjunta com a SGDI.</li><li>Classificar os modelos de IA com a SGDI e definir a revisão pelo encarregado de dados.</li><li>Elaborar o relatório de impacto.</li><li>Enviar a minuta de decreto à AJL e à PGDF.</li></ul></div>
+        <div><b>O que fica pronto</b><ul><li>PDTIC atualizado, resolução e portaria conjunta publicadas.</li><li>Relatório de impacto assinado com o encarregado.</li></ul></div>
+      </div>
+      <p class="exit"><b>Critério para seguir:</b> Atos publicados no DODF e relatório de impacto assinado.</p></div></li>
+    <li class="step"><div class="n">2</div><div>
+      <h3>Fundação técnica</h3>
+      <p>Montar o repositório de dados, integrado ao Ecossistema de Dados.</p>
+      <div class="deliv">
+        <div><b>O que fazer</b><ul><li>Preparar o ambiente com a SGDI, com login único e perfis por órgão.</li><li>Implantar o catálogo, os controles de qualidade e a proteção de dados pessoais.</li><li>Testar desempenho e segurança.</li></ul></div>
+        <div><b>O que fica pronto</b><ul><li>Ambiente aprovado pela SGDI.</li><li>Catálogo com as primeiras fichas de fonte.</li></ul></div>
+      </div>
+      <p class="exit"><b>Critério para seguir:</b> Ambiente aprovado pela SGDI, com teste de segurança concluído.</p></div></li>
+    <li class="step"><div class="n">3</div><div>
+      <h3>Primeiras fontes e piloto do painel</h3>
+      <p>Mostrar resultado cedo, com o que já está disponível. O primeiro painel pode ser montado só com dados abertos, em paralelo às etapas anteriores.</p>
+      <div class="deliv">
+        <div><b>O que fazer</b><ul><li>Conectar Ouvidoria, relatórios de ouvidoria, dados abertos do DF, IBGE e IPEDF.</li><li>Colocar em teste o Painel da Governadora e o Radar do Cidadão, já com o IPS.</li><li>Iniciar o resumo da manhã e a conversa das 8h30.</li></ul></div>
+        <div><b>O que fica pronto</b><ul><li>Painel em uso diário pelo Gabinete.</li><li>Primeiros alertas emitidos e respondidos.</li></ul></div>
+      </div>
+      <p class="exit"><b>Critério para seguir:</b> Gabinete usando o painel em pelo menos uma reunião por semana.</p></div></li>
+    <li class="step"><div class="n">4</div><div>
+      <h3>Rede de sensores ampliada</h3>
+      <p>Trazer os órgãos prioritários e a conversa pública, seguindo a regra de ouro.</p>
+      <div class="deliv">
+        <div><b>O que fazer</b><ul><li>Integrar a saúde pela Rede de Inteligência em Saúde, com a portaria conjunta (Anexo D): acesso e espera, urgência e leitos, vigilância e clima.</li><li>Assinar termos com SSP, SEDES, SEEDF, SEMOB, CAESB, Obras, Terracap e Economia.</li><li>Conectar imprensa, buscas, Waze, avaliações públicas e YouTube.</li><li>Contratar a escuta de redes sociais, com relatório de impacto aprovado.</li><li>Abrir a Sala de Situação e a triagem de desinformação com a SECOM.</li></ul></div>
+        <div><b>O que fica pronto</b><ul><li>Órgãos prioritários conectados.</li><li>IRR e Radar de Pauta e Boatos em funcionamento.</li></ul></div>
+      </div>
+      <p class="exit"><b>Critério para seguir:</b> Painéis de saúde validados pela Secretaria de Saúde e usados na rotina semanal.</p></div></li>
+    <li class="step"><div class="n">5</div><div>
+      <h3>Institucionalização</h3>
+      <p>Tornar o uso permanente, para que não dependa de pessoas específicas.</p>
+      <div class="deliv">
+        <div><b>O que fazer</b><ul><li>Publicar o decreto do Sistema Casa de Dados.</li><li>Formar servidores com a Escola de Governo (EGOV).</li><li>Publicar o Plano de Dados Abertos e a metodologia dos índices.</li></ul></div>
+        <div><b>O que fica pronto</b><ul><li>Decreto publicado e rotina consolidada.</li><li>Primeiro relatório de transparência da Casa de Dados.</li></ul></div>
+      </div>
+      <p class="exit"><b>Critério para seguir:</b> Rotina cumprida por três ciclos mensais seguidos.</p></div></li>
+    <li class="step"><div class="n">6</div><div>
+      <h3>Escala e inteligência artificial</h3>
+      <p>Passar de ver o que aconteceu para antecipar o que vai acontecer.</p>
+      <div class="deliv">
+        <div><b>O que fazer</b><ul><li>Previsão de demanda por região.</li><li>Consulta aos dados em linguagem natural para o Gabinete.</li><li>Experiências com o Centro de Inteligência Artificial mantido pela FAPDF.</li></ul></div>
+        <div><b>O que fica pronto</b><ul><li>Previsões em uso nas reuniões de resultados.</li><li>Avaliação de impacto dos modelos de IA.</li></ul></div>
+      </div>
+      <p class="exit"><b>Critério para seguir:</b> Decisão do Comitê Interno de Governança (CIG) da Casa Civil sobre a próxima área a integrar.</p></div></li>
+  </ol>
+</section>
+
+<!-- ================= 15 DECISOES ================= -->
 <section class="part tight" id="decisoes" aria-labelledby="h-dec">
   <div class="part-head"><span class="part-num" aria-hidden="true">15</span><h2 id="h-dec">Decisões sugeridas</h2></div>
   <p class="lede">A decisão de iniciar o projeto é do Secretário-Chefe da Casa Civil; as decisões de condução são da Casa Civil; e o projeto conta com o patrocínio e a aprovação da Governadora. Sugerimos as decisões abaixo.</p>
@@ -1805,11 +1832,11 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   <p class="note">Proposta técnica para análise da Assessoria Jurídico-Legislativa e da Procuradoria-Geral do DF. Não tramitar sem parecer jurídico.</p>
   <div class="minuta">
     <p class="titulo">DECRETO Nº ____, DE ____ DE __________ DE ____</p>
-    <p class="ementa">Institui o Sistema de Inteligência Governamental do Distrito Federal – Casa de Dados, no âmbito da Casa Civil, e dá outras providências.</p>
+    <p class="ementa">Institui o Sistema Casa de Dados, no âmbito da Casa Civil, e dá outras providências.</p>
     <p>A GOVERNADORA DO DISTRITO FEDERAL, no uso das atribuições que lhe confere o artigo 100, incisos VII, X e XXVI, da Lei Orgânica do Distrito Federal, e tendo em vista o disposto nos Decretos nº 48.900, nº 48.901 e nº 48.902, de 3 de julho de 2026, DECRETA:</p>
 
     <p class="cap">CAPÍTULO I – DISPOSIÇÕES GERAIS</p>
-    <p><strong>Art. 1º</strong> Fica instituído o Sistema de Inteligência Governamental do Distrito Federal – Casa de Dados, coordenado pela Casa Civil, destinado a subsidiar a tomada de decisão estratégica do Governo do Distrito Federal por meio da integração, análise e visualização de dados.</p>
+    <p><strong>Art. 1º</strong> Fica instituído o Sistema Casa de Dados, coordenado pela Casa Civil, destinado a subsidiar a tomada de decisão estratégica do Governo do Distrito Federal por meio da integração, análise e visualização de dados.</p>
     <p>Parágrafo único. A Casa de Dados constitui solução corporativa integrada ao Ecossistema de Dados de que trata o art. 14 do Decreto nº 48.900, de 2026, mantido pela Secretaria de Estado de Governança Digital e Integração, e observa a Política de Governança de Dados e Informação do Distrito Federal – PGDI/DF.</p>
     <p><strong>Art. 2º</strong> São finalidades da Casa de Dados:</p>
     <p class="inc">I – identificar demandas e necessidades da população por tema e por Região Administrativa;</p>
@@ -1870,7 +1897,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
     <p class="inc">II – reunião diária de acompanhamento de alertas;</p>
     <p class="inc">III – sala de situação semanal; e</p>
     <p class="inc">IV – reunião mensal de resultados.</p>
-    <p><strong>Art. 4º</strong> O Núcleo de Inteligência de Dados elaborará, em conjunto com o encarregado pelo tratamento de dados pessoais, a proposta de Catálogo Mínimo de Dados, o relatório de impacto à proteção de dados pessoais e a metodologia dos índices de pressão de serviço e de risco reputacional.</p>
+    <p><strong>Art. 4º</strong> O Núcleo de Inteligência de Dados elaborará, em conjunto com o encarregado pelo tratamento de dados pessoais, a proposta de Catálogo Mínimo de Dados, o relatório de impacto à proteção de dados pessoais e a metodologia dos índices de pressão de serviço e de repercussão pública.</p>
     <p><strong>Art. 5º</strong> Esta Portaria entra em vigor na data de sua publicação.</p>
   </div>
 </section>
