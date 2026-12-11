@@ -380,6 +380,15 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   section.part.tight .callout,section.part.tight .fio{margin:.8rem 0}
 }
 
+.decide{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:1rem 0 1.6rem;max-width:var(--wide)}
+.decide>div{border:1px solid var(--line);border-top:4px solid var(--planalto);border-radius:8px;padding:.9rem 1rem}
+.decide>div:nth-child(2){border-top-color:var(--planalto-2)}.decide>div:nth-child(3){border-top-color:var(--ipe)}
+.decide .ic{width:2.4rem;height:2.4rem;border-radius:50%;background:var(--ceu);color:var(--planalto);display:grid;place-items:center;margin-bottom:.5rem}
+.decide h4{font-family:var(--sans);margin:0 0 .3rem;color:var(--planalto)}
+.decide p{font-size:.93rem;margin:0}
+@media (max-width:760px){.decide{grid-template-columns:1fr}}
+@media print{.pg-next{break-before:page}.decide{break-inside:avoid}.decide>div{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
 /* ---------- Responsivo ---------- */
 @media (max-width:1000px){
   .layout{grid-template-columns:1fr}
@@ -576,7 +585,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
     <li><a href="#contratacao"><span>16</span><span>Contratação e custos</span></a></li>
     <li><a href="#riscos"><span>17</span><span>Riscos e como evitá-los</span></a></li>
     <li><a href="#indicadores"><span>18</span><span>Como saberemos que deu certo</span></a></li>
-    <li><a href="#decisoes"><span>19</span><span>Decisões sugeridas ao Gabinete</span></a></li>
+    <li><a href="#decisoes"><span>19</span><span>Decisões sugeridas</span></a></li>
     <li><a href="#anexo-a"><span>A</span><span>Minuta de decreto</span></a></li>
     <li><a href="#anexo-b"><span>B</span><span>Minuta de portaria</span></a></li>
     <li><a href="#anexo-c"><span>C</span><span>Ficha técnica</span></a></li>
@@ -618,6 +627,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
         <h3>O que sugerimos</h3>
         <ol class="asks">
           <li>Aprovação do Secretário-Chefe da Casa Civil para iniciar o projeto.</li>
+          <li>Patrocínio e aprovação da Governadora, como prioridade de governo.</li>
           <li>Apresentação da proposta e da minuta de decreto (Anexo A) ao Comitê Interno de Governança (CIG) da Casa Civil.</li>
           <li>Convite aos órgãos prioritários, começando pela Saúde, para compartilhar seus dados com a Casa Civil.</li>
         </ol>
@@ -973,16 +983,16 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   <figure>
     <svg viewBox="0 0 1040 430" role="img" aria-labelledby="gov-t gov-d" style="width:100%;height:auto">
       <title id="gov-t">Estrutura de governança da Casa de Dados</title>
-      <desc id="gov-d">A Governadora patrocina e usa. Abaixo, o CGTIC e a Comissão de Curadores definem padrões; o titular da Casa Civil responde pelo produto; o controle reúne encarregado de dados, CGDF e PGDF. O Núcleo de Inteligência de Dados opera os produtos, a SGDI cuida dos padrões técnicos e das integrações e a SECOM recebe os alertas de pauta. Os órgãos setoriais fornecem os dados.</desc>
+      <desc id="gov-d">A Governadora patrocina e aprova o projeto. Abaixo, o CGTIC e a Comissão de Curadores definem padrões; o Secretário-Chefe da Casa Civil decide o início e a Casa Civil conduz as decisões; o controle reúne encarregado de dados, CGDF e PGDF. O Núcleo de Inteligência de Dados opera os produtos, a SGDI cuida dos padrões técnicos e das integrações e a SECOM recebe os alertas de pauta. Os órgãos setoriais fornecem os dados.</desc>
       <rect x="390" y="10" width="260" height="62" rx="6" fill="#123B63"/>
       <text x="520" y="37" fill="#fff" font-size="16" font-weight="700" text-anchor="middle">Governadora</text>
-      <text x="520" y="58" fill="#BFD3E8" font-size="12.5" text-anchor="middle">patrocina e decide com o painel</text>
+      <text x="520" y="58" fill="#BFD3E8" font-size="12.5" text-anchor="middle">patrocina e aprova o projeto</text>
       <rect x="40" y="118" width="290" height="70" rx="6" fill="#EAF1F7" stroke="#1E5A8C"/>
       <text x="185" y="145" fill="#123B63" font-size="14.5" font-weight="700" text-anchor="middle">CGTIC e Comissão de Curadores</text>
       <text x="185" y="166" fill="#4A5568" font-size="12" text-anchor="middle">padrões, prioridades e mediação</text>
       <rect x="375" y="118" width="290" height="70" rx="6" fill="#123B63"/>
-      <text x="520" y="145" fill="#fff" font-size="14.5" font-weight="700" text-anchor="middle">Titular da Casa Civil</text>
-      <text x="520" y="166" fill="#BFD3E8" font-size="12" text-anchor="middle">curador corporativo e dono do produto</text>
+      <text x="520" y="145" fill="#fff" font-size="14.5" font-weight="700" text-anchor="middle">Secretário-Chefe da Casa Civil</text>
+      <text x="520" y="166" fill="#BFD3E8" font-size="12" text-anchor="middle">decide o início e conduz as decisões</text>
       <rect x="710" y="118" width="290" height="70" rx="6" fill="#FFF4D1" stroke="#E9A800"/>
       <text x="855" y="145" fill="#3D2C00" font-size="14.5" font-weight="700" text-anchor="middle">Controle e ética</text>
       <text x="855" y="166" fill="#4A5568" font-size="12" text-anchor="middle">encarregado de dados · CGDF · PGDF</text>
@@ -1009,6 +1019,13 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
     </svg>
     <figcaption>Os papéis de curadoria seguem o art. 5º do Decreto nº 48.902/2026: o titular de cada órgão é o curador corporativo e indica o curador de negócio; a SGDI exerce a curadoria técnica.</figcaption>
   </figure>
+
+  <h3>Quem decide</h3>
+  <div class="decide">
+    <div><span class="ic"><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg></span><h4>Governadora</h4><p><strong>Patrocínio e aprovação.</strong> Aprova a Casa de Dados como prioridade de governo, assina o decreto e dá ao projeto o respaldo para que todos os órgãos participem.</p></div>
+    <div><span class="ic"><svg class="ico" aria-hidden="true"><use href="#i-target"/></svg></span><h4>Secretário-Chefe da Casa Civil</h4><p><strong>Decisão de início.</strong> Autoriza o começo do projeto, publica a portaria da Casa Civil e designa o curador de dados e o Núcleo de Dados.</p></div>
+    <div><span class="ic"><svg class="ico" aria-hidden="true"><use href="#i-team"/></svg></span><h4>Casa Civil</h4><p><strong>Decisões de condução.</strong> Define prioridades, catálogo de indicadores, entrada de novas áreas e regras de uso, por meio do Comitê Interno de Governança (CIG).</p></div>
+  </div>
 
   <h3>Sem novos colegiados: as instâncias que já existem</h3>
   <p>A Casa de Dados não cria comitês. As decisões passam pelas instâncias que já funcionam. O <strong>Comitê Interno de Governança (CIG) da Casa Civil</strong> aprova o catálogo de indicadores, decide a entrada de novas áreas e resolve divergências, sempre a partir do painel. A <strong>Comissão de Curadores</strong>, já prevista no Decreto nº 48.902/2026, cuida dos padrões de descrição e qualidade dos dados.</p>
@@ -1080,7 +1097,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
 </section>
 
 <!-- ================= 6 FONTES ================= -->
-<section class="part" id="fontes" aria-labelledby="h-fontes">
+<section class="part tight" id="fontes" aria-labelledby="h-fontes">
   <div class="part-head"><span class="part-num" aria-hidden="true">8</span><h2 id="h-fontes">De onde vêm os dados</h2></div>
   <p class="lede">Três famílias de fontes: os dados do próprio governo, as bases públicas de governo aberto e as fontes abertas da internet. Para usá-las com segurança, seguimos uma regra de prioridade.</p>
 
@@ -1119,7 +1136,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   </table>
   </div>
 
-  <h3>8.3 Governo aberto do Distrito Federal</h3>
+  <h3 class="pg-next">8.3 Governo aberto do Distrito Federal</h3>
   <div class="table-wrap">
   <table>
     <thead><tr><th scope="col">Fonte</th><th scope="col">Conteúdo</th><th scope="col">Acesso</th></tr></thead>
@@ -1478,10 +1495,10 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
       <h3>Patrocínio e mandato</h3>
       <p>Garantir que o projeto nasce no topo e com responsável.</p>
       <div class="deliv">
-        <div><b>O que fazer</b><ul><li>Apresentar o projeto ao Secretário-Chefe da Casa Civil e obter a aprovação para iniciar.</li><li>Designar o curador de dados da Casa Civil e o líder do Núcleo de Dados.</li><li>Levar a proposta ao Comitê Interno de Governança (CIG) da Casa Civil.</li></ul></div>
-        <div><b>O que fica pronto</b><ul><li>Aprovação do Secretário-Chefe da Casa Civil para iniciar.</li><li>Portaria da Casa Civil publicada (Anexo B).</li></ul></div>
+        <div><b>O que fazer</b><ul><li>Apresentar o projeto ao Secretário-Chefe da Casa Civil e obter a aprovação para iniciar.</li><li>Levar o projeto à Governadora, para patrocínio e aprovação.</li><li>Designar o curador de dados da Casa Civil e o líder do Núcleo de Dados.</li><li>Levar a proposta ao Comitê Interno de Governança (CIG) da Casa Civil.</li></ul></div>
+        <div><b>O que fica pronto</b><ul><li>Aprovação do Secretário-Chefe da Casa Civil para iniciar.</li><li>Patrocínio e aprovação da Governadora.</li><li>Portaria da Casa Civil publicada (Anexo B).</li></ul></div>
       </div>
-      <p class="exit"><b>Critério para seguir:</b> Aprovação para iniciar formalizada e Núcleo de Dados designado.</p></div></li>
+      <p class="exit"><b>Critério para seguir:</b> Início aprovado pelo Secretário-Chefe, patrocínio da Governadora confirmado e Núcleo de Dados designado.</p></div></li>
     <li class="step"><div class="n">1</div><div>
       <h3>Base normativa</h3>
       <p>Dar segurança jurídica para os dados começarem a chegar.</p>
@@ -1625,17 +1642,31 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
 </section>
 
 <!-- ================= 17 DECISÕES ================= -->
-<section class="part" id="decisoes" aria-labelledby="h-dec">
-  <div class="part-head"><span class="part-num" aria-hidden="true">19</span><h2 id="h-dec">Decisões sugeridas ao Gabinete</h2></div>
-  <p class="lede">Algumas escolhas não são técnicas. Sugerimos que sejam avaliadas pelo Secretário-Chefe da Casa Civil.</p>
+<section class="part tight" id="decisoes" aria-labelledby="h-dec">
+  <div class="part-head"><span class="part-num" aria-hidden="true">19</span><h2 id="h-dec">Decisões sugeridas</h2></div>
+  <p class="lede">Algumas escolhas não são técnicas. A decisão de iniciar o projeto é do Secretário-Chefe da Casa Civil; as decisões de condução são da Casa Civil; e o projeto conta com o patrocínio e a aprovação da Governadora. Sugerimos as decisões abaixo.</p>
+
+  <h3>Ao Secretário-Chefe da Casa Civil</h3>
   <ul class="check">
-    <li>Aprovar o início do projeto e adotar o resumo da manhã como rotina do Gabinete.</li><li>Levar a proposta ao Comitê Interno de Governança (CIG) da Casa Civil.</li>
+    <li>Aprovar o início do projeto e publicar a portaria da Casa Civil (Anexo B).</li>
+    <li>Levar a proposta ao Comitê Interno de Governança (CIG) da Casa Civil.</li>
     <li>Indicar formalmente o encarregado de dados responsável pela Casa de Dados.</li>
-    <li>Definir o teto anual de gasto com a escuta de redes sociais.</li>
-    <li>Escolher os órgãos prioritários que serão convidados primeiro.</li>
     <li>Autorizar o envio da minuta de decreto à AJL e à PGDF.</li>
+  </ul>
+
+  <h3>À Casa Civil, na condução do projeto</h3>
+  <ul class="check">
+    <li>Acompanhar a Casa de Dados pelo Comitê Interno de Governança (CIG), sem criar novos colegiados.</li>
+    <li>Escolher os órgãos prioritários que serão convidados primeiro.</li>
     <li>Começar pela saúde e firmar com a Secretaria de Saúde a portaria conjunta do fluxo de dados (Anexo E).</li>
-    <li>Atribuir ao Comitê Interno de Governança (CIG) da Casa Civil o acompanhamento da Casa de Dados, sem criar novos colegiados.</li>
+    <li>Definir o teto anual de gasto com a escuta de redes sociais.</li>
+  </ul>
+
+  <h3>À Governadora</h3>
+  <ul class="check">
+    <li>Patrocinar e aprovar a Casa de Dados como prioridade de governo.</li>
+    <li>Adotar o resumo da manhã como rotina do Gabinete.</li>
+    <li>Assinar o decreto do Sistema Casa de Dados, depois da análise da AJL e da PGDF.</li>
   </ul>
 
   <h3>Pontos a confirmar</h3>
