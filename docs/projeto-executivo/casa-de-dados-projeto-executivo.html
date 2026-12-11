@@ -211,10 +211,10 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
 
 
 /* ---------- Capa: fluxo animado ---------- */
-.cover-flow{margin:1.4rem 0 0;max-width:62rem}
+.cover-flow{margin:.6rem 0 0;max-width:64rem;padding:clamp(1rem,2.4vw,1.8rem);background:rgba(255,255,255,.04);border:1px solid #2B5482;border-radius:14px}
 .cover-flow svg{width:100%;height:auto;display:block}
 .cover-flow .m{display:none}
-.cover-flow figcaption{font-family:var(--sans);font-size:.85rem;color:#BFD3E8;margin-top:.6rem;max-width:none}
+.cover-flow figcaption{font-family:var(--sans);font-size:.88rem;color:#BFD3E8;margin-top:1rem;padding-top:.8rem;border-top:1px solid #2B5482;max-width:none}
 .flow{stroke-dasharray:6 8;animation:flow 1.4s linear infinite}
 @keyframes flow{to{stroke-dashoffset:-28}}
 .ping{transform-box:fill-box;transform-origin:center;animation:ping 2.2s ease-out infinite}
@@ -369,59 +369,51 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
     <p class="kicker">Casa Civil do Distrito Federal · Subsecretaria de Tecnologia da Informação (SUTEC)</p>
     <h1>Casa de Dados</h1>
     <p class="sub">Dados que viram inteligência: para que a Governadora e a Casa Civil saibam antes o que a população precisa, onde os serviços estão falhando e o que pode virar crise.</p>
-    <div class="meta">
-      <div><b>Natureza</b>Projeto técnico e institucional</div>
-      <div><b>Para quem</b>Gabinete da Governadora e Gabinete da Casa Civil</div>
-      <div><b>Base normativa</b>Decretos distritais nº 48.900, 48.901 e 48.902/2026</div>
-    </div>
 
     <figure class="cover-flow">
-      <svg class="d" viewBox="0 0 1000 350" role="img" aria-labelledby="cf-t cf-d" font-family="Archivo, Helvetica Neue, Arial, sans-serif">
+      <svg class="d" viewBox="0 0 1000 250" role="img" aria-labelledby="cf-t cf-d" font-family="Archivo, Helvetica Neue, Arial, sans-serif">
         <title id="cf-t">Como o dado chega a quem decide</title>
         <desc id="cf-d">Dados do governo, dados abertos e sensores passam por uma entrada protegida, são guardados nas camadas bruta, tratada e pronta, viram painéis e alertas e chegam ao Gabinete da Governadora e ao Gabinete da Casa Civil.</desc>
         <defs><marker id="cfa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#E6EEF6"/></marker></defs>
-        <g font-size="13" font-weight="600" fill="#BFD3E8"><text x="20" y="26">Fontes</text><text x="344" y="26">Casa de Dados</text><text x="794" y="26">Quem decide</text></g>
-        <rect x="20" y="48" width="200" height="76" rx="10" fill="#1E5A8C" stroke="#5E86AD"/>
-        <text x="38" y="80" font-size="16" font-weight="700" fill="#fff">Dados do governo</text><text x="38" y="102" font-size="12.5" fill="#E6EEF6">Ouvidoria, saúde, obras</text>
-        <rect x="20" y="140" width="200" height="76" rx="10" fill="#4F6F2F"/>
-        <text x="38" y="172" font-size="16" font-weight="700" fill="#fff">Dados abertos</text><text x="38" y="194" font-size="12.5" fill="#EEF4E4">IBGE, DataSUS, IPEDF, INMET</text>
-        <rect x="20" y="232" width="200" height="76" rx="10" fill="#E9A800"/>
-        <text x="38" y="264" font-size="16" font-weight="700" fill="#1D1600">Sensores e escuta</text><text x="38" y="286" font-size="12.5" fill="#3D2C00">Clima, água, filas, imprensa</text>
         <g fill="none" stroke-width="3" stroke-linecap="round">
-          <path class="flow" d="M220 86 C246 86 236 186 258 186" stroke="#8FB3D9"/>
-          <path class="flow" d="M220 178 C236 178 242 186 258 186" stroke="#A9C77F"/>
-          <path class="flow" d="M220 270 C246 270 236 186 258 186" stroke="#E9A800"/>
-          <path class="flow" d="M318 186 H340" stroke="#E6EEF6" marker-end="url(#cfa)"/>
-          <path class="flow" d="M552 186 H596" stroke="#E6EEF6" marker-end="url(#cfa)"/>
-          <path class="flow" d="M742 176 C768 176 764 110 790 110" stroke="#E9A800" marker-end="url(#cfa)"/>
-          <path class="flow" d="M742 196 C768 196 764 250 790 250" stroke="#E9A800" marker-end="url(#cfa)"/>
+          <path class="flow" d="M200 41 C228 41 226 125 252 125" stroke="#8FB3D9"/>
+          <path class="flow" d="M200 125 H252" stroke="#A9C77F"/>
+          <path class="flow" d="M200 209 C228 209 226 125 252 125" stroke="#E9A800"/>
+          <path class="flow" d="M308 125 H354" stroke="#E6EEF6" marker-end="url(#cfa)"/>
+          <path class="flow" d="M560 125 H594" stroke="#E6EEF6" marker-end="url(#cfa)"/>
+          <path class="flow" d="M740 116 C764 116 762 69 784 69" stroke="#E9A800" marker-end="url(#cfa)"/>
+          <path class="flow" d="M740 134 C764 134 762 181 784 181" stroke="#E9A800" marker-end="url(#cfa)"/>
         </g>
-        <path d="M288 150 L316 161 L316 188 C316 206 302 218 288 224 C274 218 260 206 260 188 L260 161 Z" fill="#fff"/>
-        <path d="M276 187 L285 196 L301 177" fill="none" stroke="#123B63" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-        <text x="288" y="248" text-anchor="middle" font-size="12.5" font-weight="600" fill="#fff">Entrada</text><text x="288" y="264" text-anchor="middle" font-size="12.5" font-weight="600" fill="#fff">protegida</text>
-        <rect x="344" y="89" width="206" height="58" rx="8" fill="#2B5482"/>
-        <text x="360" y="114" font-size="15" font-weight="700" fill="#fff">Bruta</text><text x="360" y="133" font-size="12" fill="#D5E2EF">guardada como chegou</text>
-        <rect x="344" y="157" width="206" height="58" rx="8" fill="#1E5A8C" stroke="#5E86AD"/>
-        <text x="360" y="182" font-size="15" font-weight="700" fill="#fff">Tratada</text><text x="360" y="201" font-size="12" fill="#D5E2EF">padronizada e sem identificação</text>
-        <rect x="344" y="225" width="206" height="58" rx="8" fill="#fff"/>
-        <text x="360" y="250" font-size="15" font-weight="700" fill="#123B63">Pronta</text><text x="360" y="269" font-size="12" fill="#4A5568">indicadores para o painel</text>
-        <rect x="600" y="132" width="142" height="94" rx="8" fill="#0C2A48" stroke="#BFD3E8" stroke-width="2"/>
+        <rect x="0" y="5" width="200" height="72" rx="10" fill="#1E5A8C" stroke="#5E86AD"/>
+        <text x="18" y="36" font-size="16" font-weight="700" fill="#fff">Dados do governo</text><text x="18" y="58" font-size="12.5" fill="#E6EEF6">Ouvidoria, saúde, obras</text>
+        <rect x="0" y="89" width="200" height="72" rx="10" fill="#4F6F2F"/>
+        <text x="18" y="120" font-size="16" font-weight="700" fill="#fff">Dados abertos</text><text x="18" y="142" font-size="12.5" fill="#EEF4E4">IBGE, DataSUS, INMET</text>
+        <rect x="0" y="173" width="200" height="72" rx="10" fill="#E9A800"/>
+        <text x="18" y="204" font-size="16" font-weight="700" fill="#1D1600">Sensores e escuta</text><text x="18" y="226" font-size="12.5" fill="#3D2C00">Clima, água, filas, imprensa</text>
+        <path d="M280 89 L308 100 L308 127 C308 145 294 157 280 163 C266 157 252 145 252 127 L252 100 Z" fill="#fff"/>
+        <path d="M268 126 L277 135 L293 116" fill="none" stroke="#123B63" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="280" y="186" text-anchor="middle" font-size="12.5" font-weight="600" fill="#fff">Entrada</text><text x="280" y="202" text-anchor="middle" font-size="12.5" font-weight="600" fill="#fff">protegida</text>
+        <rect x="360" y="5" width="200" height="72" rx="10" fill="#2B5482"/>
+        <text x="378" y="36" font-size="16" font-weight="700" fill="#fff">Bruta</text><text x="378" y="58" font-size="12.5" fill="#D5E2EF">guardada como chegou</text>
+        <rect x="360" y="89" width="200" height="72" rx="10" fill="#1E5A8C" stroke="#5E86AD"/>
+        <text x="378" y="120" font-size="16" font-weight="700" fill="#fff">Tratada</text><text x="378" y="142" font-size="12.5" fill="#D5E2EF">limpa e sem identificação</text>
+        <rect x="360" y="173" width="200" height="72" rx="10" fill="#fff"/>
+        <text x="378" y="204" font-size="16" font-weight="700" fill="#123B63">Pronta</text><text x="378" y="226" font-size="12.5" fill="#4A5568">indicadores para o painel</text>
+        <rect x="600" y="73" width="140" height="96" rx="8" fill="#0C2A48" stroke="#BFD3E8" stroke-width="2"/>
         <g fill="#5E86AD">
-          <rect class="grow" x="616" y="184" width="14" height="28" rx="2"/>
-          <rect class="grow" x="638" y="168" width="14" height="44" rx="2" style="animation-delay:.5s"/>
-          <rect class="grow" x="660" y="190" width="14" height="22" rx="2" style="animation-delay:1s"/>
-          <rect class="grow" x="682" y="160" width="14" height="52" rx="2" style="animation-delay:.25s"/>
-          <rect class="grow" x="704" y="176" width="14" height="36" rx="2" fill="#E9A800" style="animation-delay:.75s"/>
+          <rect class="grow" x="616" y="127" width="14" height="28" rx="2"/>
+          <rect class="grow" x="638" y="111" width="14" height="44" rx="2" style="animation-delay:.5s"/>
+          <rect class="grow" x="660" y="133" width="14" height="22" rx="2" style="animation-delay:1s"/>
+          <rect class="grow" x="682" y="103" width="14" height="52" rx="2" style="animation-delay:.25s"/>
+          <rect class="grow" x="704" y="119" width="14" height="36" rx="2" fill="#E9A800" style="animation-delay:.75s"/>
         </g>
-        <circle class="ping" cx="726" cy="146" r="6" fill="#F26B4F"/><circle cx="726" cy="146" r="6" fill="#F26B4F"/>
-        <rect x="661" y="226" width="20" height="13" fill="#BFD3E8"/><rect x="644" y="239" width="54" height="5" rx="2" fill="#BFD3E8"/>
-        <text x="671" y="270" text-anchor="middle" font-size="12.5" font-weight="600" fill="#fff">Painéis e alertas</text>
-        <rect x="794" y="70" width="190" height="80" rx="10" fill="#E9A800"/>
-        <text x="812" y="104" font-size="16" font-weight="700" fill="#1D1600">Gabinete da</text><text x="812" y="126" font-size="16" font-weight="700" fill="#1D1600">Governadora</text>
-        <rect x="794" y="210" width="190" height="80" rx="10" fill="#E9A800"/>
-        <text x="812" y="244" font-size="16" font-weight="700" fill="#1D1600">Gabinete da</text><text x="812" y="266" font-size="16" font-weight="700" fill="#1D1600">Casa Civil</text>
-        <path d="M20 322 H984" stroke="#2B5482" stroke-width="1"/>
-        <text x="502" y="342" text-anchor="middle" font-size="12.5" fill="#BFD3E8">Proteção de dados pessoais, registro de acessos e regras de uso em todas as etapas</text>
+        <circle class="ping" cx="724" cy="88" r="6" fill="#F26B4F"/><circle cx="724" cy="88" r="6" fill="#F26B4F"/>
+        <rect x="660" y="169" width="20" height="12" fill="#BFD3E8"/><rect x="643" y="181" width="54" height="5" rx="2" fill="#BFD3E8"/>
+        <text x="670" y="210" text-anchor="middle" font-size="12.5" font-weight="600" fill="#fff">Painéis e alertas</text>
+        <rect x="790" y="25" width="210" height="88" rx="10" fill="#E9A800"/>
+        <text x="810" y="64" font-size="17" font-weight="700" fill="#1D1600">Gabinete da</text><text x="810" y="87" font-size="17" font-weight="700" fill="#1D1600">Governadora</text>
+        <rect x="790" y="137" width="210" height="88" rx="10" fill="#E9A800"/>
+        <text x="810" y="176" font-size="17" font-weight="700" fill="#1D1600">Gabinete da</text><text x="810" y="199" font-size="17" font-weight="700" fill="#1D1600">Casa Civil</text>
       </svg>
       <svg class="m" viewBox="0 0 360 700" role="img" aria-labelledby="cfm-t" font-family="Archivo, Helvetica Neue, Arial, sans-serif">
         <title id="cfm-t">Como o dado chega a quem decide: fontes, entrada protegida, camadas bruta, tratada e pronta, painéis e alertas, Gabinetes</title>
@@ -458,7 +450,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
         <rect x="0" y="616" width="172" height="70" rx="9" fill="#E9A800"/><text x="86" y="646" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1D1600">Gabinete da</text><text x="86" y="665" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1D1600">Governadora</text>
         <rect x="188" y="616" width="172" height="70" rx="9" fill="#E9A800"/><text x="274" y="646" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1D1600">Gabinete da</text><text x="274" y="665" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1D1600">Casa Civil</text>
       </svg>
-      <figcaption>Do sinal à decisão: os dados entram protegidos, viram indicadores e chegam a quem decide.</figcaption>
+      <figcaption>Do sinal à decisão: os dados entram protegidos, viram indicadores e chegam a quem decide, com registro de acessos e regras de uso em todas as etapas.</figcaption>
     </figure>
   </div>
   <svg class="tiles" role="img" aria-label="Faixa decorativa de azulejos geométricos em azul, branco e amarelo" preserveAspectRatio="none"><rect width="100%" height="100%" fill="url(#azulejo)"/></svg>
