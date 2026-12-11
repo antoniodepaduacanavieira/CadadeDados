@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Casa de Dados — Projeto Executivo</title>
-<meta name="description" content="Projeto técnico e institucional para institucionalizar o consumo de dados na Casa Civil do Distrito Federal por meio de um data lake integrado ao Ecossistema de Dados da SGDI.">
+<meta name="description" content="Projeto técnico e institucional para tornar o uso de dados parte da rotina do Gabinete da Governadora e da Casa Civil do Distrito Federal, com um data lake integrado ao Ecossistema de Dados da SGDI.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&display=swap" rel="stylesheet">
@@ -42,22 +42,21 @@ p{margin:0 0 1rem;max-width:var(--measure)}
 ul,ol{max-width:var(--measure);padding-left:1.3rem;margin:0 0 1rem}
 li{margin:.25rem 0}
 strong{font-weight:650}
-small,.note{font-size:.88rem;color:var(--ink-2)}
-.sans{font-family:var(--sans)}
+.note{font-size:.88rem;color:var(--ink-2)}
 
 /* ---------- Capa ---------- */
-.cover{background:var(--planalto);color:#fff;min-height:100vh;display:grid;grid-template-rows:1fr auto;position:relative;overflow:hidden}
+.cover{background:var(--planalto);color:#fff;min-height:100vh;display:grid;grid-template-rows:1fr auto;overflow:hidden}
 .cover-inner{padding:clamp(2rem,6vw,5.5rem) clamp(1rem,6vw,6rem) 3rem;max-width:80rem;display:flex;flex-direction:column;justify-content:center;gap:1.6rem}
-.cover .kicker{font-family:var(--sans);font-size:1rem;color:#BFD3E8;font-stretch:105%;max-width:40rem}
+.cover .kicker{font-family:var(--sans);font-size:1rem;color:#BFD3E8;font-stretch:105%;max-width:40rem;margin:0}
 .cover h1{color:#fff;font-size:clamp(3.2rem,2rem + 7vw,7.5rem);font-stretch:125%;font-weight:800;letter-spacing:-.02em;line-height:.95}
-.cover .sub{font-family:var(--serif);font-size:clamp(1.15rem,1rem + .8vw,1.6rem);line-height:1.45;max-width:44rem;color:#E6EEF6;margin:0}
+.cover .sub{font-size:clamp(1.15rem,1rem + .8vw,1.6rem);line-height:1.45;max-width:44rem;color:#E6EEF6;margin:0}
 .cover .meta{display:flex;flex-wrap:wrap;gap:.6rem 2.2rem;font-family:var(--sans);font-size:.92rem;color:#BFD3E8;margin-top:1rem}
 .cover .meta b{display:block;color:#fff;font-weight:600}
 .tiles{height:clamp(110px,16vw,190px);width:100%;display:block}
 .status-flag{display:inline-block;background:var(--ipe);color:#1D1600;font-family:var(--sans);font-weight:650;font-size:.85rem;padding:.25rem .7rem;border-radius:3px;align-self:flex-start}
 
 /* ---------- Estrutura ---------- */
-.layout{display:grid;grid-template-columns:16rem minmax(0,1fr);gap:0;max-width:92rem;margin:0 auto}
+.layout{display:grid;grid-template-columns:16rem minmax(0,1fr);max-width:92rem;margin:0 auto}
 nav.toc{position:sticky;top:0;align-self:start;height:100vh;overflow:auto;padding:2.2rem 1.2rem 2rem 1.6rem;border-right:1px solid var(--line);font-family:var(--sans);font-size:.88rem;line-height:1.35}
 nav.toc p{font-weight:700;color:var(--planalto);margin:0 0 .8rem;font-stretch:110%}
 nav.toc ol{list-style:none;padding:0;margin:0}
@@ -71,7 +70,7 @@ section.part:last-of-type{border-bottom:0}
 .part-head{display:grid;grid-template-columns:auto 1fr;gap:1.1rem;align-items:baseline;margin-bottom:1.4rem}
 .part-num{font-family:var(--sans);font-stretch:125%;font-weight:800;font-size:clamp(2.4rem,1.6rem + 2.6vw,3.6rem);color:var(--ipe);line-height:1}
 .part-head h2{margin:0}
-.lede{font-size:1.2rem;line-height:1.55;color:var(--ink);max-width:46rem}
+.lede{font-size:1.2rem;line-height:1.55;max-width:46rem}
 
 /* ---------- Sumário executivo ---------- */
 .exec{background:var(--ceu);border-radius:6px;padding:clamp(1.2rem,3vw,2.4rem);margin:1.6rem 0}
@@ -108,7 +107,32 @@ figure{margin:1.6rem 0;max-width:var(--wide)}
 figcaption{font-family:var(--sans);font-size:.85rem;color:var(--ink-2);margin-top:.6rem}
 svg text{font-family:var(--sans)}
 
-/* ---------- Linha vermelha ---------- */
+/* ---------- Índices ---------- */
+.index-card{border:1px solid var(--line);border-radius:6px;padding:1.3rem 1.4rem;margin:1.2rem 0;max-width:var(--wide);background:#fff}
+.index-card h4{margin:0 0 .2rem;color:var(--planalto);font-size:1.15rem;font-stretch:110%}
+.index-card .q{font-style:italic;color:var(--ink-2);margin-bottom:.8rem}
+.formula{font-family:var(--sans);background:var(--ceu);border-radius:5px;padding:.9rem 1.1rem;margin:.8rem 0 1rem;font-size:1rem;line-height:1.5;max-width:none}
+.formula b{color:var(--planalto)}
+.terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:.6rem 1.4rem;margin:.4rem 0 .8rem}
+.terms div{font-family:var(--sans);font-size:.88rem;line-height:1.42}
+.terms b{display:block;color:var(--ink);font-size:.9rem}
+.scale{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.4rem;margin:.6rem 0 0;font-family:var(--sans);font-size:.82rem}
+.scale span{padding:.45rem .6rem;border-radius:4px}
+.scale .s1{background:var(--cerrado-soft);color:var(--cerrado)}
+.scale .s2{background:var(--ipe-soft);color:#6B4D00}
+.scale .s3{background:var(--alerta-soft);color:var(--alerta)}
+
+/* ---------- Regra de ouro ---------- */
+.ladder{list-style:none;padding:0;margin:1.2rem 0;max-width:var(--wide);counter-reset:lad}
+.ladder li{counter-increment:lad;display:grid;grid-template-columns:3rem 1fr;gap:1rem;align-items:start;padding:1rem 0;border-top:1px solid var(--line);margin:0}
+.ladder li::before{content:counter(lad);font-family:var(--sans);font-stretch:125%;font-weight:800;font-size:1.6rem;color:#fff;background:var(--planalto);width:2.5rem;height:2.5rem;border-radius:50%;display:grid;place-items:center}
+.ladder li:nth-child(2)::before{background:var(--planalto-2)}
+.ladder li:nth-child(3)::before{background:#5E86AD}
+.ladder li:nth-child(4)::before{background:var(--ipe);color:#1D1600}
+.ladder h4{margin:.1rem 0 .3rem;color:var(--planalto)}
+.ladder p{margin:0;font-size:.98rem}
+
+/* ---------- Linhas vermelhas ---------- */
 .redlines{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:.8rem;margin:1rem 0 1.6rem;padding:0;list-style:none;max-width:var(--wide)}
 .redlines li{border:1px solid #E6B9AE;background:#FFF8F6;border-radius:6px;padding:.8rem 1rem;font-family:var(--sans);font-size:.92rem;line-height:1.4;margin:0}
 .redlines b{display:block;color:var(--alerta);margin-bottom:.2rem}
@@ -119,12 +143,11 @@ svg text{font-family:var(--sans)}
 .sensor h4{margin:0 0 .35rem;color:var(--planalto);font-stretch:108%}
 .sensor p{font-size:.95rem;margin:.2rem 0 .6rem}
 .sensor ul{font-family:var(--sans);font-size:.86rem;line-height:1.4;margin:0;padding-left:1.1rem}
-.sensor .freq{font-family:var(--sans);font-size:.8rem;color:var(--ink-2);margin-top:.6rem}
 
 /* ---------- Painel (mockup) ---------- */
 .mock{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,.8fr);gap:1.4rem;align-items:start;margin:1.4rem 0}
 .screen{background:#0F2742;border-radius:10px;padding:1rem;color:#E9F0F7;font-family:var(--sans);box-shadow:0 18px 40px -24px rgba(18,59,99,.6)}
-.screen .bar{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:#9FB6CE;margin-bottom:.8rem}
+.screen .bar{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:#9FB6CE;margin-bottom:.8rem;gap:1rem}
 .screen .bar b{color:#fff;font-size:.95rem;font-stretch:112%}
 .kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.6rem;margin-bottom:.7rem}
 .kpi{background:#163659;border-radius:6px;padding:.6rem .7rem}
@@ -144,7 +167,7 @@ svg text{font-family:var(--sans)}
 .phone .card b{color:var(--ipe)}
 
 /* ---------- Rito ---------- */
-.rito{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;margin:1.2rem 0;max-width:var(--wide)}
+.rito{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));border:1px solid var(--line);border-radius:6px;overflow:hidden;margin:1.2rem 0;max-width:var(--wide)}
 .rito > div{padding:1rem 1.1rem;border-right:1px solid var(--line);background:#fff}
 .rito > div:last-child{border-right:0}
 .rito .when{font-family:var(--sans);font-weight:750;color:var(--planalto);font-stretch:112%;font-size:1.05rem}
@@ -152,11 +175,10 @@ svg text{font-family:var(--sans)}
 .rito p{font-size:.92rem;margin:0}
 
 /* ---------- Etapas ---------- */
-.steps{list-style:none;padding:0;margin:1.4rem 0;max-width:var(--wide);counter-reset:st}
-.step{display:grid;grid-template-columns:4.2rem 1fr;gap:1rem;padding:1.3rem 0;border-top:1px solid var(--line)}
+.steps{list-style:none;padding:0;margin:1.4rem 0;max-width:var(--wide)}
+.step{display:grid;grid-template-columns:4.2rem 1fr;gap:1rem;padding:1.3rem 0;border-top:1px solid var(--line);margin:0}
 .step .n{font-family:var(--sans);font-stretch:125%;font-weight:800;font-size:2.3rem;color:var(--planalto);line-height:1}
-.step .when{font-family:var(--sans);font-size:.85rem;color:var(--ink-2);margin:.1rem 0 .4rem}
-.step h3{margin:0;font-size:1.2rem}
+.step h3{margin:0 0 .4rem;font-size:1.2rem}
 .step .deliv{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:.6rem 1.6rem;margin-top:.6rem}
 .step .deliv div{font-family:var(--sans);font-size:.88rem;line-height:1.42}
 .step .deliv b{display:block;color:var(--planalto);font-size:.82rem;margin-bottom:.15rem}
@@ -165,7 +187,7 @@ svg text{font-family:var(--sans)}
 /* ---------- Minuta ---------- */
 .minuta{border:1px solid var(--line);border-radius:6px;padding:clamp(1.2rem,3vw,2.6rem);background:#FBFCFE;max-width:50rem;font-size:1rem}
 .minuta .ementa{margin-left:auto;max-width:26rem;font-style:italic;color:var(--ink-2);font-size:.95rem}
-.minuta .titulo{font-family:var(--sans);text-align:center;font-weight:700;color:var(--ink);font-stretch:108%;margin:0 0 1.2rem;max-width:none}
+.minuta .titulo{font-family:var(--sans);text-align:center;font-weight:700;font-stretch:108%;margin:0 0 1.2rem;max-width:none}
 .minuta .cap{font-family:var(--sans);text-align:center;font-weight:700;font-size:.9rem;margin:1.6rem 0 .6rem;max-width:none;color:var(--planalto)}
 .minuta p{max-width:none;text-align:justify;hyphens:auto}
 .minuta .inc{padding-left:1.6rem}
@@ -176,6 +198,16 @@ svg text{font-family:var(--sans)}
 
 .legend{display:flex;flex-wrap:wrap;gap:.5rem 1rem;font-family:var(--sans);font-size:.82rem;color:var(--ink-2);margin:.4rem 0 0}
 footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(--ink-2);max-width:var(--wide)}
+
+
+/* ---------- Cadeia dado > inteligência ---------- */
+.chain{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin:1.4rem 0 1.8rem;max-width:var(--wide);list-style:none;padding:0}
+.chain li{margin:0;padding:1rem .9rem 1.1rem;font-family:var(--sans);font-size:.86rem;line-height:1.38;color:#fff;position:relative}
+.chain li b{display:block;font-size:1.05rem;font-stretch:115%;margin-bottom:.3rem}
+.chain li:nth-child(1){background:#5E86AD}.chain li:nth-child(2){background:#3F6E99}.chain li:nth-child(3){background:var(--planalto-2)}.chain li:nth-child(4){background:var(--planalto)}.chain li:nth-child(5){background:var(--ipe);color:#1D1600}
+.chain li:first-child{border-radius:6px 0 0 6px}.chain li:last-child{border-radius:0 6px 6px 0}
+@media (max-width:760px){.chain{grid-template-columns:1fr}.chain li:first-child{border-radius:6px 6px 0 0}.chain li:last-child{border-radius:0 0 6px 6px}}
+@media print{.chain li{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 
 /* ---------- Responsivo ---------- */
 @media (max-width:1000px){
@@ -193,6 +225,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   .step{grid-template-columns:3rem 1fr}
   .step .n{font-size:1.8rem}
   .part-head{grid-template-columns:1fr;gap:.3rem}
+  .scale{grid-template-columns:1fr}
 }
 
 /* ---------- Impressão (A4) ---------- */
@@ -204,9 +237,9 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   main{padding:0}
   .cover{min-height:auto;height:265mm;break-after:page;-webkit-print-color-adjust:exact;print-color-adjust:exact}
   section.part{break-before:page;padding-top:0;border-bottom:0;max-width:none}
-  .exec,.screen,.phone,.chip,thead th,.callout,.kpi,.pane,.step .n,.redlines li{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .exec,.screen,.phone,.chip,thead th,.callout,.kpi,.pane,.step .n,.redlines li,.formula,.scale span,.ladder li::before{-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .table-wrap{overflow:visible}
-  tr,.step,.sensor,.callout,figure,.rito,.redlines li{break-inside:avoid}
+  tr,.step,.sensor,.callout,figure,.rito,.redlines li,.index-card,.ladder li{break-inside:avoid}
   a{color:inherit;text-decoration:none}
   .mock{grid-template-columns:1.6fr .8fr}
 }
@@ -219,39 +252,29 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   <defs>
     <pattern id="azulejo" width="96" height="96" patternUnits="userSpaceOnUse">
       <rect width="96" height="96" fill="#123B63"/>
-      <g>
-        <rect x="0" y="0" width="48" height="48" fill="#F4F7FB"/>
-        <path d="M0 0 H48 A48 48 0 0 1 0 48 Z" fill="#1E5A8C"/>
-        <circle cx="48" cy="48" r="9" fill="#E9A800"/>
-      </g>
-      <g>
-        <rect x="48" y="0" width="48" height="48" fill="#123B63"/>
-        <path d="M48 48 L96 0 V48 Z" fill="#F4F7FB"/>
-        <rect x="62" y="14" width="10" height="10" fill="#E9A800"/>
-      </g>
-      <g>
-        <rect x="0" y="48" width="48" height="48" fill="#1E5A8C"/>
-        <path d="M0 96 A48 48 0 0 1 48 48 V96 Z" fill="#F4F7FB"/>
-      </g>
-      <g>
-        <rect x="48" y="48" width="48" height="48" fill="#F4F7FB"/>
-        <path d="M48 48 H96 V96 Z" fill="#123B63"/>
-        <circle cx="72" cy="72" r="0" fill="#E9A800"/>
-        <rect x="52" y="78" width="14" height="14" fill="#E9A800"/>
-      </g>
+      <rect x="0" y="0" width="48" height="48" fill="#F4F7FB"/>
+      <path d="M0 0 H48 A48 48 0 0 1 0 48 Z" fill="#1E5A8C"/>
+      <circle cx="48" cy="48" r="9" fill="#E9A800"/>
+      <path d="M48 48 L96 0 V48 Z" fill="#F4F7FB"/>
+      <rect x="62" y="14" width="10" height="10" fill="#E9A800"/>
+      <rect x="0" y="48" width="48" height="48" fill="#1E5A8C"/>
+      <path d="M0 96 A48 48 0 0 1 48 48 V96 Z" fill="#F4F7FB"/>
+      <rect x="48" y="48" width="48" height="48" fill="#F4F7FB"/>
+      <path d="M48 48 H96 V96 Z" fill="#123B63"/>
+      <rect x="52" y="78" width="14" height="14" fill="#E9A800"/>
     </pattern>
   </defs>
 </svg>
 
 <header class="cover" id="topo">
   <div class="cover-inner">
-    <span class="status-flag">Minuta para validação interna · dezembro de 2026</span>
+    <span class="status-flag">Minuta para validação interna</span>
     <p class="kicker">Casa Civil do Distrito Federal · Subsecretaria de Tecnologia da Informação (SUTEC)</p>
     <h1>Casa de Dados</h1>
-    <p class="sub">Projeto executivo para institucionalizar o uso de dados no Gabinete da Governadora e no Gabinete da Casa Civil, com um data lake integrado ao Ecossistema de Dados da SGDI e uma rede de sensores que escuta o cidadão todos os dias.</p>
+    <p class="sub">Dados que viram inteligência: para que a Governadora e a Casa Civil saibam antes o que a população precisa, onde os serviços estão falhando e o que pode virar crise.</p>
     <div class="meta">
-      <div><b>Tipo de documento</b>Projeto técnico e institucional</div>
-      <div><b>Horizonte</b>12 meses de implantação, a partir de janeiro de 2027</div>
+      <div><b>Natureza</b>Projeto técnico e institucional</div>
+      <div><b>Para quem</b>Gabinete da Governadora e Gabinete da Casa Civil</div>
       <div><b>Base normativa</b>Decretos distritais nº 48.900, 48.901 e 48.902/2026</div>
     </div>
   </div>
@@ -263,24 +286,28 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   <p>Sumário</p>
   <ol>
     <li><a href="#sumario"><span>—</span><span>Sumário executivo</span></a></li>
-    <li><a href="#contexto"><span>1</span><span>Contexto e problema</span></a></li>
-    <li><a href="#visao"><span>2</span><span>Visão e limites éticos</span></a></li>
-    <li><a href="#marco"><span>3</span><span>Marco legal e atos a editar</span></a></li>
-    <li><a href="#governanca"><span>4</span><span>Governança e papéis</span></a></li>
-    <li><a href="#sensores"><span>5</span><span>Rede de sensores do cidadão</span></a></li>
-    <li><a href="#fontes"><span>6</span><span>Fontes de dados</span></a></li>
-    <li><a href="#arquitetura"><span>7</span><span>Arquitetura do data lake</span></a></li>
-    <li><a href="#paineis"><span>8</span><span>Painéis e produtos</span></a></li>
-    <li><a href="#rito"><span>9</span><span>O rito de dados no Gabinete</span></a></li>
-    <li><a href="#passos"><span>10</span><span>Passo a passo de implantação</span></a></li>
-    <li><a href="#pessoas"><span>11</span><span>Pessoas e cultura</span></a></li>
-    <li><a href="#contratacao"><span>12</span><span>Contratação e custos</span></a></li>
-    <li><a href="#riscos"><span>13</span><span>Riscos</span></a></li>
-    <li><a href="#indicadores"><span>14</span><span>Indicadores de sucesso</span></a></li>
-    <li><a href="#noventa"><span>15</span><span>Próximos 90 dias</span></a></li>
+    <li><a href="#antecipar"><span>1</span><span>Saber antes para decidir melhor</span></a></li>
+    <li><a href="#contexto"><span>2</span><span>Por que este projeto</span></a></li>
+    <li><a href="#visao"><span>3</span><span>Aonde queremos chegar e o que não faremos</span></a></li>
+    <li><a href="#marco"><span>4</span><span>Base legal e atos necessários</span></a></li>
+    <li><a href="#governanca"><span>5</span><span>Quem faz o quê</span></a></li>
+    <li><a href="#sensores"><span>6</span><span>Como vamos escutar o cidadão</span></a></li>
+    <li><a href="#fontes"><span>7</span><span>De onde vêm os dados</span></a></li>
+    <li><a href="#inteligencia"><span>8</span><span>Como o dado vira inteligência</span></a></li>
+    <li><a href="#cuidados"><span>9</span><span>Cuidados com dados pessoais</span></a></li>
+    <li><a href="#arquitetura"><span>10</span><span>A estrutura técnica</span></a></li>
+    <li><a href="#paineis"><span>11</span><span>O que o Gabinete vai ver</span></a></li>
+    <li><a href="#rito"><span>12</span><span>A rotina de dados no Gabinete</span></a></li>
+    <li><a href="#passos"><span>13</span><span>O caminho de implantação</span></a></li>
+    <li><a href="#pessoas"><span>14</span><span>Pessoas e cultura</span></a></li>
+    <li><a href="#contratacao"><span>15</span><span>Contratação e custos</span></a></li>
+    <li><a href="#riscos"><span>16</span><span>Riscos e como evitá-los</span></a></li>
+    <li><a href="#indicadores"><span>17</span><span>Como saberemos que deu certo</span></a></li>
+    <li><a href="#decisoes"><span>18</span><span>Decisões que dependem do Gabinete</span></a></li>
     <li><a href="#anexo-a"><span>A</span><span>Minuta de decreto</span></a></li>
     <li><a href="#anexo-b"><span>B</span><span>Minuta de portaria</span></a></li>
-    <li><a href="#anexo-c"><span>C</span><span>Referências normativas</span></a></li>
+    <li><a href="#anexo-c"><span>C</span><span>Ficha técnica</span></a></li>
+    <li><a href="#anexo-d"><span>D</span><span>Referências normativas</span></a></li>
   </ol>
 </nav>
 
@@ -289,195 +316,232 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
 <!-- ================= SUMÁRIO EXECUTIVO ================= -->
 <section class="part" id="sumario" aria-labelledby="h-sumario">
   <div class="part-head"><span class="part-num" aria-hidden="true">—</span><h2 id="h-sumario">Sumário executivo</h2></div>
-  <p class="lede">A Casa Civil articula todo o governo, mas ainda decide com relatórios dispersos, planilhas enviadas por e-mail e percepções de imprensa. A Casa de Dados reúne, num só lugar e todos os dias, o que o cidadão está pedindo, onde os serviços estão travando e quais temas podem virar crise.</p>
+  <p class="lede">Hoje a Casa Civil coordena o governo inteiro, mas ainda fica sabendo dos problemas por relatórios que chegam em formatos diferentes, por mensagens avulsas ou pela imprensa. A Casa de Dados junta essas informações em um só lugar, transforma dados em inteligência e entrega, todos os dias e em primeira mão, o que quem decide precisa saber para se antecipar aos fatos.</p>
 
   <div class="exec">
     <div class="exec-grid">
       <div>
         <h3>O que propomos</h3>
-        <p>Um <strong>data lake de inteligência governamental</strong> operado pela Casa Civil, hospedado na infraestrutura corporativa da SGDI e integrado ao Ecossistema de Dados, como determinam os Decretos nº 48.900 e 48.902/2026. Sobre ele, painéis executivos para a Governadora e para o titular da Casa Civil, e um <strong>rito diário</strong> de consulta e decisão.</p>
+        <p>Criar um <strong>repositório central de dados (data lake)</strong> a serviço da Casa Civil, hospedado na infraestrutura corporativa da SGDI, e sobre ele construir painéis para a Governadora e para o titular da Casa Civil. Mais importante que a ferramenta: criar o <strong>hábito</strong> de olhar os dados antes de decidir.</p>
       </div>
       <div>
         <h3>Por que agora</h3>
-        <p>Em 2026 o DF ganhou a SGDI, a Política de Governança de TIC, a política de IA e a Política de Governança de Dados e Informação (PGDI/DF). A Casa Civil já integra o CGTIC. O caminho normativo existe: falta transformá-lo em rotina de decisão no centro do governo.</p>
+        <p>O Distrito Federal acaba de ganhar as regras de que precisava: a SGDI, a Política de Governança de TIC, a política de inteligência artificial e a Política de Governança de Dados e Informação. A Casa Civil já tem assento no comitê que coordena tudo isso. Falta transformar essas regras em rotina de decisão.</p>
       </div>
       <div>
         <h3>O que muda no dia a dia</h3>
         <ul>
-          <li>Briefing de dados da Governadora todas as manhãs, no celular.</li>
-          <li>Sala de Situação semanal com os secretários dos temas críticos.</li>
-          <li>Alertas automáticos quando uma demanda dispara em uma Região Administrativa.</li>
-          <li>Toda decisão relevante registrada com a evidência que a sustentou.</li>
+          <li>A Governadora recebe, toda manhã, um resumo no celular.</li>
+          <li>A Casa Civil acompanha os alertas e cobra resposta dos órgãos.</li>
+          <li>Os temas mais sensíveis da semana são tratados numa Sala de Situação.</li>
+          <li>As decisões importantes ficam registradas junto com os dados que as sustentaram.</li>
         </ul>
       </div>
       <div>
         <h3>O que pedimos à Governadora</h3>
         <ol class="asks">
-          <li>Patrocinar o projeto e adotar o briefing diário como rotina do Gabinete.</li>
-          <li>Autorizar a pauta no CGTIC e a minuta de decreto (Anexo A).</li>
-          <li>Determinar aos órgãos prioritários a disponibilização de dados em 90 dias.</li>
+          <li>Patrocinar o projeto e adotar o resumo diário como rotina do Gabinete.</li>
+          <li>Autorizar a proposta ao CGTIC e a minuta de decreto (Anexo A).</li>
+          <li>Pedir aos órgãos prioritários que compartilhem seus dados com a Casa Civil.</li>
         </ol>
       </div>
     </div>
   </div>
 
   <div class="cols">
-    <div><h4>Em 90 dias</h4><p>Base normativa publicada (portaria e resolução), equipe designada, Ouvidoria e dados abertos ingeridos, primeiro painel da Governadora em piloto.</p></div>
-    <div><h4>Em 6 meses</h4><p>Rito diário consolidado, Sala de Situação ativa, dez órgãos conectados, escuta de redes e imprensa em operação.</p></div>
-    <div><h4>Em 12 meses</h4><p>Decreto publicado, mais de vinte fontes integradas, alertas com tempo de resposta medido e dados agregados devolvidos à sociedade em formato aberto.</p></div>
+    <div><h4>Para a Governadora</h4><p>Saber antes: uma visão clara e diária do que exige atenção e do que está para acontecer, sem precisar pedir relatório.</p></div>
+    <div><h4>Para a Casa Civil</h4><p>Instrumentos para coordenar os órgãos com base em fatos e acompanhar se as respostas chegam.</p></div>
+    <div><h4>Para o cidadão</h4><p>Serviços corrigidos mais cedo e, de volta, dados abertos sobre o que o governo aprendeu ouvindo a população.</p></div>
   </div>
 </section>
 
-<!-- ================= 1 CONTEXTO ================= -->
+<!-- ================= 1 ANTECIPAR ================= -->
+<section class="part" id="antecipar" aria-labelledby="h-antecipar">
+  <div class="part-head"><span class="part-num" aria-hidden="true">1</span><h2 id="h-antecipar">Saber antes para decidir melhor</h2></div>
+  <p class="lede">Em governo, quem sabe primeiro escolhe o caminho. Quem sabe depois só reage. A Casa de Dados existe para que a Governadora e a Casa Civil tenham, em primeira mão, a informação que mostra o que está acontecendo e o que está prestes a acontecer, a tempo de agir antes que o problema chegue às manchetes.</p>
+
+  <h3>Do dado à decisão</h3>
+  <p>Um número isolado não diz nada. O valor está em juntar sinais de fontes diferentes, dar sentido a eles e entregá-los a quem pode agir. É esse caminho que a Casa de Dados percorre todos os dias.</p>
+  <ol class="chain" aria-label="Etapas que transformam dado em decisão">
+    <li><b>Dado</b>Uma reclamação no 162, uma queda de pressão na rede de água, uma busca no Google.</li>
+    <li><b>Informação</b>Os sinais organizados: 240 reclamações de falta de água no Sol Nascente desde ontem.</li>
+    <li><b>Conhecimento</b>O contexto: é o triplo do normal, a pressão caiu e o tema começa a circular nas redes.</li>
+    <li><b>Inteligência</b>A leitura para decidir: o problema é real, tende a crescer e já tem órgão responsável.</li>
+    <li><b>Decisão</b>CAESB acionada, comunicação preventiva à população e acompanhamento pela Casa Civil.</li>
+  </ol>
+
+  <h3>Exemplos de antecipação</h3>
+  <p>Situações em que cruzar fontes permite agir antes que o fato se imponha.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">Os sinais que aparecem juntos</th><th scope="col">O que a inteligência indica</th><th scope="col">Como o governo se antecipa</th></tr></thead>
+    <tbody>
+      <tr><td>Previsão de chuva forte, histórico de alagamento numa via e bueiros com reclamações recentes</td><td>Alto risco de alagamento naquele ponto</td><td>Defesa Civil e NOVACAP agem antes da chuva; a população é avisada</td></tr>
+      <tr><td>Seca prolongada, queda de pressão na rede e aumento de buscas por "falta de água"</td><td>Desabastecimento a caminho em determinadas regiões</td><td>CAESB reforça o abastecimento e o governo comunica antes da reclamação</td></tr>
+      <tr><td>Casos de dengue subindo numa região e reclamações de lixo e água parada</td><td>Surto provável naquela área</td><td>Mutirão conjunto de saúde e limpeza urbana no lugar certo</td></tr>
+      <tr><td>Requerimento na Câmara Legislativa, pedidos de acesso à informação e matérias sobre o mesmo tema</td><td>O assunto vai virar cobrança pública</td><td>A Casa Civil prepara dados e resposta antes da convocação</td></tr>
+      <tr><td>Uma mensagem falsa ganha alcance e as agências de checagem começam a verificá-la</td><td>Boato com potencial de gerar pânico ou corrida a serviços</td><td>A SECOM responde rápido, com o dado oficial</td></tr>
+      <tr><td>Obra com execução financeira parada e moradores reclamando do canteiro</td><td>Risco de atraso e de desgaste local</td><td>Cobrança à secretaria responsável antes que o atraso vire notícia</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>O que o Gabinete ganha</h3>
+  <div class="cols">
+    <div><h4>Tempo</h4><p>Cada hora de antecedência é uma chance a mais de resolver antes que o problema cresça e fique mais caro.</p></div>
+    <div><h4>Foco</h4><p>Entre centenas de assuntos do dia, o painel mostra os poucos que realmente exigem a atenção da Governadora.</p></div>
+    <div><h4>Coordenação</h4><p>Com o mesmo número na mesa, a conversa com os secretários sai do "acho que" e vai para o "o dado mostra".</p></div>
+    <div><h4>Credibilidade</h4><p>Um governo que chega antes do problema e explica com números conquista a confiança da população.</p></div>
+  </div>
+
+  <div class="callout">
+    <p><strong>Informação de primeira mão, com responsabilidade.</strong> Saber antes é uma vantagem do governo a serviço da população, nunca de interesses particulares. Por isso, o acesso aos painéis é restrito a perfis autorizados, todo acesso fica registrado, as informações sensíveis seguem a classificação da Lei de Acesso à Informação e nenhum dado pode ser usado para fins pessoais, eleitorais ou partidários.</p>
+  </div>
+</section>
+
+<!-- ================= 2 CONTEXTO ================= -->
 <section class="part" id="contexto" aria-labelledby="h-contexto">
-  <div class="part-head"><span class="part-num" aria-hidden="true">1</span><h2 id="h-contexto">Contexto e problema</h2></div>
-  <p>O Distrito Federal produz dados em volume suficiente para antecipar quase todo problema de serviço público: manifestações na Ouvidoria e na Central 162, filas da saúde, ocorrências de segurança, telemetria de água e energia, linhas de ônibus, pedidos de acesso à informação, atos no Diário Oficial, conversas públicas nas redes. O problema não é a falta de dado. É que ele chega fragmentado, atrasado e sem dono no centro do governo.</p>
+  <div class="part-head"><span class="part-num" aria-hidden="true">2</span><h2 id="h-contexto">Por que este projeto</h2></div>
+  <p>O governo já produz dados suficientes para perceber quase todo problema antes que ele cresça. Cada reclamação na Ouvidoria, cada fila numa UPA, cada falta de água registrada, cada matéria de jornal e cada comentário público sobre um serviço é um sinal. O problema não é a falta de informação: é que ela chega aos pedaços, tarde e sem ninguém no centro do governo olhando para o conjunto.</p>
 
   <div class="cols">
     <div>
       <h4>Como é hoje</h4>
       <ul>
-        <li>Cada secretaria tem seus sistemas e relatórios, em formatos diferentes.</li>
-        <li>A Casa Civil recebe informação sob demanda, por ofício, e-mail ou reunião.</li>
-        <li>Crises costumam ser percebidas primeiro pela imprensa ou pelas redes.</li>
-        <li>Não há visão única por Região Administrativa nem série histórica comparável.</li>
-        <li>Decisões estratégicas raramente registram a evidência que as motivou.</li>
+        <li>Cada secretaria tem seus sistemas e relatórios, cada um num formato.</li>
+        <li>A Casa Civil recebe informação quando pede, por ofício, e-mail ou reunião.</li>
+        <li>Muitas crises são percebidas primeiro pela imprensa ou pelas redes.</li>
+        <li>Não há uma visão única por Região Administrativa.</li>
+        <li>As decisões raramente registram em que evidência se basearam.</li>
       </ul>
     </div>
     <div>
-      <h4>Como deve ficar</h4>
+      <h4>Como queremos que seja</h4>
       <ul>
-        <li>Dados dos órgãos chegam automaticamente, com periodicidade e qualidade acordadas.</li>
-        <li>A Casa Civil vê o governo inteiro num só painel, por tema e por território.</li>
-        <li>Sinais de crise aparecem horas ou dias antes, com alerta ao órgão responsável.</li>
-        <li>As reuniões do Gabinete começam pelos dados, não pelos relatos.</li>
-        <li>O cidadão recebe de volta, em dados abertos, o que o governo aprendeu.</li>
+        <li>Os dados dos órgãos chegam sozinhos, com qualidade combinada.</li>
+        <li>A Casa Civil enxerga o governo inteiro, por tema e por território.</li>
+        <li>Os sinais de problema aparecem cedo, com aviso ao órgão responsável.</li>
+        <li>As reuniões do Gabinete começam pelos dados, e não pelos relatos.</li>
+        <li>A população recebe de volta, em dados abertos, o que o governo aprendeu.</li>
       </ul>
     </div>
   </div>
 
   <div class="callout">
-    <p><strong>Mudança de premissa em relação às versões anteriores deste projeto.</strong> Os Decretos nº 48.900/2026 (art. 13, § 2º) e nº 48.902/2026 vedam data centers paralelos e exigem que bases de dados de interesse do DF integrem o Ecossistema de Dados da SGDI. Por isso, a Casa de Dados não é uma infraestrutura própria da Casa Civil: é a <strong>camada de inteligência e decisão</strong> da Casa Civil, construída sobre a infraestrutura corporativa da SGDI.</p>
+    <p><strong>Uma premissa importante.</strong> Os Decretos nº 48.900/2026 e nº 48.902/2026 não permitem que cada órgão monte seu próprio data center e pedem que as bases de dados do governo façam parte do Ecossistema de Dados da SGDI. Por isso, a Casa de Dados não é uma estrutura técnica própria da Casa Civil: é a <strong>camada de inteligência e de decisão</strong> da Casa Civil, construída em parceria com a SGDI e sobre a infraestrutura que ela já oferece.</p>
   </div>
 </section>
 
 <!-- ================= 2 VISÃO ================= -->
 <section class="part" id="visao" aria-labelledby="h-visao">
-  <div class="part-head"><span class="part-num" aria-hidden="true">2</span><h2 id="h-visao">Visão e limites éticos</h2></div>
-  <p class="lede">Transformar a Casa Civil no centro de inteligência do Governo do Distrito Federal: um lugar onde a decisão de alto nível é tomada com evidência, a tempo e de forma transparente.</p>
+  <div class="part-head"><span class="part-num" aria-hidden="true">3</span><h2 id="h-visao">Aonde queremos chegar e o que não faremos</h2></div>
+  <p class="lede">Queremos que a Casa Civil seja o centro de inteligência do Governo do Distrito Federal: o lugar onde as decisões mais importantes são tomadas com informação confiável, na hora certa e de forma transparente.</p>
 
-  <h3>Princípios de operação</h3>
+  <h3>Os princípios que orientam o projeto</h3>
   <div class="cols">
-    <div><h4>Serviço antes de reputação</h4><p>A reputação do governo é protegida quando o serviço melhora. A plataforma existe para detectar falhas e acionar quem resolve, não para gerenciar narrativas.</p></div>
-    <div><h4>Território como unidade de leitura</h4><p>Tudo que puder ser localizado é lido por Região Administrativa, para que a decisão chegue a quem mora lá.</p></div>
-    <div><h4>Agregado, nunca individual</h4><p>Os painéis mostram temas, volumes e tendências. Nenhum painel identifica uma pessoa física.</p></div>
-    <div><h4>Dado com dono</h4><p>Cada conjunto tem um curador responsável, conforme a PGDI/DF. Sem dono, o dado não entra no painel executivo.</p></div>
+    <div><h4>Cuidar do serviço é cuidar da imagem</h4><p>A boa reputação do governo vem de serviços que funcionam. A Casa de Dados existe para encontrar falhas cedo e acionar quem pode resolver, não para controlar narrativas ou calar críticas.</p></div>
+    <div><h4>Olhar para temas e lugares, nunca para pessoas</h4><p>Os painéis mostram assuntos, volumes e tendências por Região Administrativa. Ninguém é identificado ou acompanhado individualmente.</p></div>
+    <div><h4>Todo dado tem um responsável</h4><p>Cada conjunto de dados tem um curador designado, como manda a política distrital de dados. Sem responsável, o dado não entra no painel.</p></div>
+    <div><h4>Acessível e transparente</h4><p>Painéis que funcionam no celular e com leitores de tela, metodologia dos índices publicada e relatório de impacto à proteção de dados disponível ao público.</p></div>
   </div>
 
-  <h3>Linhas vermelhas</h3>
-  <p>Estas vedações constam da minuta de decreto (Anexo A, art. 3º) e valem para qualquer fase do projeto.</p>
+  <h3>Linhas que não serão cruzadas</h3>
+  <p>Estes compromissos estão escritos na minuta de decreto (Anexo A, art. 3º) e valem para qualquer etapa do projeto.</p>
   <ul class="redlines">
-    <li><b>Sem perfilamento de cidadãos</b>Nenhuma base relaciona opinião, crítica ou sentimento a uma pessoa identificável.</li>
-    <li><b>Sem monitoramento de críticos</b>Jornalistas, opositores e ativistas não são alvos de acompanhamento individual.</li>
-    <li><b>Sem reconhecimento facial</b>Câmeras e biometria não fazem parte da rede de sensores.</li>
-    <li><b>Sem conteúdo privado</b>Mensagens privadas, grupos fechados e contas falsas estão fora de qualquer coleta.</li>
-    <li><b>Sem decisão automática sobre pessoas</b>A IA sugere e alerta; decisões com efeito sobre pessoas passam por um servidor.</li>
+    <li><b>Nada de perfilar cidadãos</b>Nenhuma base liga opinião, crítica ou sentimento a uma pessoa identificável.</li>
+    <li><b>Nada de vigiar críticos</b>Jornalistas, opositores e ativistas não são acompanhados individualmente.</li>
+    <li><b>Nada de uso eleitoral</b>Nenhum dado, inclusive os do TSE, é usado para fins eleitorais ou partidários.</li>
+    <li><b>Nada de reconhecimento facial</b>Câmeras e biometria não fazem parte da rede de sensores.</li>
+    <li><b>Nada de conteúdo privado</b>Mensagens privadas, grupos fechados e perfis falsos ficam fora de qualquer coleta.</li>
+    <li><b>Nada de decisão automática sobre pessoas</b>A inteligência artificial sugere e avisa; quem decide é sempre um servidor.</li>
   </ul>
 </section>
 
 <!-- ================= 3 MARCO LEGAL ================= -->
 <section class="part" id="marco" aria-labelledby="h-marco">
-  <div class="part-head"><span class="part-num" aria-hidden="true">3</span><h2 id="h-marco">Marco legal e atos a editar</h2></div>
-  <p class="lede">A chegada dos dados à Casa Civil se apoia em normas que já existem e em quatro atos novos, editados em sequência para dar velocidade sem esperar o decreto final.</p>
+  <div class="part-head"><span class="part-num" aria-hidden="true">4</span><h2 id="h-marco">Base legal e atos necessários</h2></div>
+  <p class="lede">O projeto se apoia em normas que já existem e precisa de alguns atos novos. Eles foram ordenados para que o trabalho comece com o que a própria Casa Civil pode assinar, enquanto o decreto segue sua tramitação.</p>
 
-  <h3>3.1 Normas vigentes que sustentam o projeto</h3>
+  <h3>4.1 O que já está em vigor</h3>
   <div class="table-wrap">
   <table>
-    <caption>Base normativa vigente (verificada em dezembro de 2026)</caption>
-    <thead><tr><th scope="col">Norma</th><th scope="col">O que estabelece</th><th scope="col">Uso no projeto</th></tr></thead>
+    <caption>Normas que sustentam o projeto (conferidas em dezembro de 2026)</caption>
+    <thead><tr><th scope="col">Norma</th><th scope="col">O que diz</th><th scope="col">Como usamos</th></tr></thead>
     <tbody>
-      <tr><td class="num">Decreto nº 48.900/2026</td><td>Política de Governança de TIC do DF; CGTIC, do qual a Casa Civil é membro; PETIC-DF; PDTIC obrigatório; datacenter oficial único, hoje sob a SGDI; Ecossistema de Dados (art. 14). Alterado pelo Decreto nº 49.765/2026.</td><td>Hospedagem na infraestrutura da SGDI; aprovação no CGTIC; inclusão no PDTIC da Casa Civil.</td></tr>
-      <tr><td class="num">Decreto nº 48.902/2026</td><td>Política de Governança de Dados e Informação (PGDI/DF): Comissão de Curadores e curadores corporativo, de negócio e técnico; diretrizes de metadados, qualidade e compartilhamento.</td><td>Modelo de papéis; fundamento do dever de compartilhar com finalidade definida.</td></tr>
-      <tr><td class="num">Decreto nº 48.901/2026</td><td>Política de Governança de Inteligência Artificial (PGIA/DF): uso ético, classificação de risco e guia de contratações de IA.</td><td>Classificação dos modelos de sentimento, temas e previsão.</td></tr>
-      <tr><td class="num">Decreto nº 48.467/2026</td><td>Cria a Secretaria de Estado de Governança Digital e Integração (SGDI).</td><td>SGDI como curadora técnica e operadora da infraestrutura.</td></tr>
-      <tr><td class="num">Lei nº 13.709/2018 (LGPD) e Decreto nº 45.771/2024</td><td>Tratamento de dados pessoais pelo poder público (arts. 7º, III; 23; 26) e sua aplicação no DF.</td><td>Base legal, RIPD, encarregado, minimização e anonimização.</td></tr>
-      <tr><td class="num">Lei nº 12.527/2011, Lei distrital nº 4.990/2012 e Decreto nº 34.276/2013</td><td>Acesso à informação no DF.</td><td>Transparência ativa e classificação das informações dos painéis.</td></tr>
-      <tr><td class="num">Decreto nº 38.354/2017</td><td>Política de Dados Abertos do DF (em revisão pela CGDF).</td><td>Plano de Dados Abertos da Casa Civil e devolução de dados agregados.</td></tr>
-      <tr><td class="num">Lei distrital nº 4.896/2012 e Decretos nº 36.462/2015 e 39.723/2019</td><td>Sistema de Gestão de Ouvidoria (SIGO/DF) e uso da participação popular na melhoria dos serviços.</td><td>Ouvidoria como principal fonte da voz do cidadão.</td></tr>
-      <tr><td class="num">Decreto nº 39.736/2019</td><td>Política de Governança Pública e Compliance.</td><td>Gestão de riscos e prestação de contas do programa.</td></tr>
-      <tr><td class="num">Lei nº 12.965/2014 (Marco Civil da Internet)</td><td>Direitos dos usuários e guarda de registros.</td><td>Limites à coleta em plataformas e guarda de logs.</td></tr>
-      <tr><td class="num">Lei nº 14.133/2021</td><td>Licitações e contratos.</td><td>ETP, TR, matriz de riscos e plano de contratações.</td></tr>
-      <tr><td class="num">Referências federais</td><td>Decreto nº 8.777/2016 (dados abertos, citado pela PGDI/DF); Lei nº 14.129/2021 (Governo Digital); Decreto nº 10.046/2019 (compartilhamento de dados).</td><td>Boas práticas e padrões de interoperabilidade.</td></tr>
+      <tr><td class="num">Decreto nº 48.900/2026</td><td>Política de Governança de TIC do DF. Cria o CGTIC, do qual a Casa Civil faz parte, exige o PDTIC de cada órgão, define um datacenter oficial único e cria o Ecossistema de Dados (art. 14). Alterado pelo Decreto nº 49.765/2026.</td><td>Hospedagem na infraestrutura da SGDI, aprovação no CGTIC e inclusão no PDTIC da Casa Civil.</td></tr>
+      <tr><td class="num">Decreto nº 48.902/2026</td><td>Política de Governança de Dados e Informação (PGDI/DF). Define a Comissão de Curadores e os curadores corporativo, de negócio e técnico, além das regras de compartilhamento.</td><td>Divisão de papéis e base para pedir dados aos órgãos com finalidade clara.</td></tr>
+      <tr><td class="num">Decreto nº 48.901/2026</td><td>Política de Governança de Inteligência Artificial (PGIA/DF): uso ético, classificação de risco e guia de contratações.</td><td>Classificação dos modelos de temas, sentimento e previsão.</td></tr>
+      <tr><td class="num">Decreto nº 48.467/2026</td><td>Cria a Secretaria de Estado de Governança Digital e Integração (SGDI).</td><td>SGDI como responsável técnica e operadora da infraestrutura.</td></tr>
+      <tr><td class="num">Lei nº 13.709/2018 (LGPD) e Decreto nº 45.771/2024</td><td>Regras para o poder público tratar dados pessoais e sua aplicação no DF. Opinião política é dado sensível (arts. 5º, II, e 11).</td><td>Base legal, relatório de impacto, encarregado, mínimo de dados e anonimização.</td></tr>
+      <tr><td class="num">Lei nº 12.527/2011, Lei distrital nº 4.990/2012 e Decreto nº 34.276/2013</td><td>Acesso à informação no DF.</td><td>Transparência e classificação das informações dos painéis.</td></tr>
+      <tr><td class="num">Decreto nº 38.354/2017</td><td>Política de Dados Abertos do DF (em revisão pela CGDF).</td><td>Devolução de dados agregados à sociedade.</td></tr>
+      <tr><td class="num">Lei distrital nº 4.896/2012 e Decretos nº 36.462/2015 e 39.723/2019</td><td>Sistema de Gestão de Ouvidoria e uso da participação popular para melhorar serviços.</td><td>Ouvidoria como principal voz do cidadão.</td></tr>
+      <tr><td class="num">Decreto nº 39.736/2019</td><td>Política de Governança Pública e Compliance.</td><td>Gestão de riscos e prestação de contas do projeto.</td></tr>
+      <tr><td class="num">Lei nº 12.965/2014 (Marco Civil da Internet)</td><td>Direitos de quem usa a internet e guarda de registros.</td><td>Limites para a escuta de redes e guarda de registros de acesso.</td></tr>
+      <tr><td class="num">Lei nº 9.504/1997 (Lei das Eleições)</td><td>Proíbe o uso da máquina pública em favor de candidatos e partidos.</td><td>Reforça a vedação de qualquer uso eleitoral dos dados.</td></tr>
+      <tr><td class="num">Lei nº 14.133/2021</td><td>Licitações e contratos.</td><td>Estudo técnico preliminar, termo de referência e matriz de riscos.</td></tr>
+      <tr><td class="num">Referências federais</td><td>Decreto nº 8.777/2016 (dados abertos), Lei nº 14.129/2021 (Governo Digital) e Decreto nº 10.046/2019 (compartilhamento de dados).</td><td>Boas práticas e padrões de integração.</td></tr>
     </tbody>
   </table>
   </div>
 
-  <h3>3.2 Atos que farão os dados chegarem à Casa Civil</h3>
-  <p>A sequência começa pelo que a própria Casa Civil assina e termina no decreto. Assim o projeto opera desde o primeiro trimestre, enquanto o decreto tramita na Assessoria Jurídico-Legislativa e na PGDF.</p>
+  <h3>4.2 O que precisa ser editado</h3>
+  <p>A ordem abaixo é proposital: começa pelo que a Casa Civil assina sozinha e termina no decreto, depois da análise da Assessoria Jurídico-Legislativa e da Procuradoria-Geral do DF.</p>
   <div class="table-wrap">
   <table>
-    <caption>Instrumentos propostos, em ordem de edição</caption>
-    <thead><tr><th scope="col">Ordem</th><th scope="col">Instrumento</th><th scope="col">Quem edita</th><th scope="col">O que resolve</th><th scope="col">Prazo</th></tr></thead>
+    <caption>Instrumentos propostos, na ordem sugerida</caption>
+    <thead><tr><th scope="col">Ordem</th><th scope="col">Instrumento</th><th scope="col">Quem assina</th><th scope="col">Para que serve</th></tr></thead>
     <tbody>
-      <tr><td class="num">1</td><td><strong>Portaria da Casa Civil</strong> (Anexo B)<br><span class="chip new">a editar</span></td><td>Titular da Casa Civil</td><td>Cria o Núcleo de Inteligência de Dados (Escritório de Dados), designa o Curador de Dados de Negócio da Casa Civil e institui o rito de dados no Gabinete.</td><td class="num">Mês 1</td></tr>
-      <tr><td class="num">2</td><td><strong>Inclusão no PDTIC da Casa Civil</strong><br><span class="chip new">a editar</span></td><td>Casa Civil, aprovação do CGTIC</td><td>Condição para qualquer contratação de TIC, com inventário de IA e ações de governança de dados (Dec. 48.900, art. 12).</td><td class="num">Mês 1–2</td></tr>
-      <tr><td class="num">3</td><td><strong>Resolução do CGTIC</strong><br><span class="chip new">a propor</span></td><td>CGTIC, por proposta da Casa Civil</td><td>Reconhece a Casa de Dados como solução corporativa de inteligência governamental no Ecossistema de Dados e define o rol inicial de órgãos prioritários.</td><td class="num">Mês 2</td></tr>
-      <tr><td class="num">4</td><td><strong>Portaria Conjunta Casa Civil e SGDI</strong><br><span class="chip new">a editar</span></td><td>Titulares da Casa Civil e da SGDI</td><td>Divide responsabilidades: SGDI opera infraestrutura e integração (curador técnico); Casa Civil define regras de uso e produtos.</td><td class="num">Mês 2</td></tr>
-      <tr><td class="num">5</td><td><strong>Termos de Compartilhamento de Dados</strong><br><span class="chip new">a firmar</span></td><td>Casa Civil e cada órgão; Acordo de Cooperação Técnica com empresas públicas e entes federais</td><td>Para cada fonte: finalidade, base legal, periodicidade, nível de agregação, responsáveis e prazo de retenção (PGDI/DF, arts. 16 a 19).</td><td class="num">Mês 2–9</td></tr>
-      <tr><td class="num">6</td><td><strong>Decreto da Governadora</strong> (Anexo A)<br><span class="chip new">a propor</span></td><td>Governadora, após AJL e PGDF</td><td>Institui o Sistema Casa de Dados, o dever de disponibilização do Catálogo Mínimo de Dados, o rito de informação ao Gabinete e o prazo de resposta a alertas.</td><td class="num">Mês 4–9</td></tr>
-      <tr><td class="num">7</td><td><strong>Resolução da Comissão de Curadores</strong><br><span class="chip new">a propor</span></td><td>Comissão de Curadores de Dados</td><td>Padrões de metadados, qualidade e catálogo aplicáveis aos dados enviados à Casa de Dados.</td><td class="num">Mês 4–6</td></tr>
-      <tr><td class="num">8</td><td><strong>RIPD, aviso de privacidade e classificação de risco de IA</strong><br><span class="chip new">a elaborar</span></td><td>Casa Civil, com o encarregado e a SGDI</td><td>Relatório de impacto (LGPD, art. 38), aviso público de privacidade e classificação dos modelos conforme a PGIA/DF.</td><td class="num">Mês 1–3</td></tr>
-      <tr><td class="num">9</td><td><strong>Plano de Dados Abertos da Casa Civil</strong><br><span class="chip new">a editar</span></td><td>Casa Civil, com a CGDF</td><td>Devolve à sociedade indicadores agregados e a metodologia dos índices (Dec. 38.354/2017).</td><td class="num">Mês 9–12</td></tr>
+      <tr><td class="num">1</td><td><strong>Portaria da Casa Civil</strong> (Anexo B)</td><td>Titular da Casa Civil</td><td>Cria o Núcleo de Inteligência de Dados, designa o curador de dados da Casa Civil e institui a rotina de dados no Gabinete.</td></tr>
+      <tr><td class="num">2</td><td><strong>Inclusão no PDTIC da Casa Civil</strong></td><td>Casa Civil, com aprovação do CGTIC</td><td>Condição para qualquer contratação de tecnologia; inclui o inventário de inteligência artificial.</td></tr>
+      <tr><td class="num">3</td><td><strong>Resolução do CGTIC</strong></td><td>CGTIC, por proposta da Casa Civil</td><td>Reconhece a Casa de Dados como solução corporativa de inteligência governamental e indica os órgãos prioritários.</td></tr>
+      <tr><td class="num">4</td><td><strong>Portaria Conjunta Casa Civil e SGDI</strong></td><td>Titulares da Casa Civil e da SGDI</td><td>Deixa claro quem faz o quê: a SGDI cuida da infraestrutura e das integrações; a Casa Civil, das regras de uso e dos produtos.</td></tr>
+      <tr><td class="num">5</td><td><strong>Termos de compartilhamento de dados</strong></td><td>Casa Civil e cada órgão; acordos de cooperação com empresas públicas e órgãos federais</td><td>Para cada fonte: finalidade, base legal, frequência de envio, nível de detalhe, responsáveis e tempo de guarda.</td></tr>
+      <tr><td class="num">6</td><td><strong>Decreto da Governadora</strong> (Anexo A)</td><td>Governadora</td><td>Institui o Sistema Casa de Dados, o dever de compartilhar um catálogo mínimo de dados, a rotina de informação ao Gabinete e as vedações.</td></tr>
+      <tr><td class="num">7</td><td><strong>Resolução da Comissão de Curadores</strong></td><td>Comissão de Curadores de Dados</td><td>Padrões de descrição e qualidade para os dados enviados à Casa de Dados.</td></tr>
+      <tr><td class="num">8</td><td><strong>Relatório de impacto, aviso de privacidade e classificação de risco da IA</strong></td><td>Casa Civil, com o encarregado e a SGDI</td><td>Exigências da LGPD e da PGIA/DF antes de tratar dados pessoais e antes de qualquer escuta de redes sociais.</td></tr>
+      <tr><td class="num">9</td><td><strong>Plano de Dados Abertos da Casa Civil</strong></td><td>Casa Civil, com a CGDF</td><td>Devolve à sociedade indicadores agregados e a metodologia dos índices.</td></tr>
     </tbody>
   </table>
   </div>
-  <p class="note">Os números de decretos de 2026 foram conferidos no SINJ-DF e no DODF. As minutas dos Anexos A e B são propostas técnicas e dependem de análise jurídica antes de qualquer tramitação.</p>
 </section>
 
 <!-- ================= 4 GOVERNANÇA ================= -->
 <section class="part" id="governanca" aria-labelledby="h-gov">
-  <div class="part-head"><span class="part-num" aria-hidden="true">4</span><h2 id="h-gov">Governança e papéis</h2></div>
-  <p class="lede">O modelo segue os papéis da PGDI/DF e acrescenta apenas o que é próprio da Casa Civil: o uso dos dados para decisão no centro de governo.</p>
+  <div class="part-head"><span class="part-num" aria-hidden="true">5</span><h2 id="h-gov">Quem faz o quê</h2></div>
+  <p class="lede">A divisão de papéis segue a política distrital de dados. A novidade é o papel da Casa Civil: usar os dados para coordenar o governo.</p>
 
   <figure>
     <svg viewBox="0 0 1040 430" role="img" aria-labelledby="gov-t gov-d" style="width:100%;height:auto">
       <title id="gov-t">Estrutura de governança da Casa de Dados</title>
-      <desc id="gov-d">A Governadora patrocina e consome. Abaixo, o CGTIC e a Comissão de Curadores definem padrões. A Casa Civil, por meio do titular e do Núcleo de Inteligência de Dados, opera os produtos. A SGDI opera a infraestrutura corporativa. Os órgãos setoriais fornecem dados por meio de curadores de negócio. Encarregado LGPD, CGDF e PGDF atuam como controle.</desc>
+      <desc id="gov-d">A Governadora patrocina e usa. Abaixo, o CGTIC e a Comissão de Curadores definem padrões; o titular da Casa Civil responde pelo produto; o controle reúne encarregado, CGDF, PGDF e o comitê de ética e IA. O Núcleo de Inteligência de Dados opera os produtos, a SGDI opera a infraestrutura e a SECOM recebe os alertas de pauta. Os órgãos setoriais fornecem os dados.</desc>
       <rect x="390" y="10" width="260" height="62" rx="6" fill="#123B63"/>
       <text x="520" y="37" fill="#fff" font-size="16" font-weight="700" text-anchor="middle">Governadora</text>
       <text x="520" y="58" fill="#BFD3E8" font-size="12.5" text-anchor="middle">patrocina e decide com o painel</text>
-
       <rect x="40" y="118" width="290" height="70" rx="6" fill="#EAF1F7" stroke="#1E5A8C"/>
       <text x="185" y="145" fill="#123B63" font-size="14.5" font-weight="700" text-anchor="middle">CGTIC e Comissão de Curadores</text>
-      <text x="185" y="166" fill="#4A5568" font-size="12" text-anchor="middle">padrões, prioridades, mediação (PGDI)</text>
-
+      <text x="185" y="166" fill="#4A5568" font-size="12" text-anchor="middle">padrões, prioridades e mediação</text>
       <rect x="375" y="118" width="290" height="70" rx="6" fill="#123B63"/>
       <text x="520" y="145" fill="#fff" font-size="14.5" font-weight="700" text-anchor="middle">Titular da Casa Civil</text>
-      <text x="520" y="166" fill="#BFD3E8" font-size="12" text-anchor="middle">curador corporativo · dono do produto</text>
-
+      <text x="520" y="166" fill="#BFD3E8" font-size="12" text-anchor="middle">curador corporativo e dono do produto</text>
       <rect x="710" y="118" width="290" height="70" rx="6" fill="#FFF4D1" stroke="#E9A800"/>
-      <text x="855" y="145" fill="#3D2C00" font-size="14.5" font-weight="700" text-anchor="middle">Controle e conformidade</text>
-      <text x="855" y="166" fill="#4A5568" font-size="12" text-anchor="middle">encarregado LGPD · CGDF · PGDF/AJL</text>
-
+      <text x="855" y="145" fill="#3D2C00" font-size="14.5" font-weight="700" text-anchor="middle">Controle e ética</text>
+      <text x="855" y="166" fill="#4A5568" font-size="12" text-anchor="middle">encarregado · CGDF · PGDF · comitê de IA</text>
       <rect x="375" y="232" width="290" height="78" rx="6" fill="#1E5A8C"/>
       <text x="520" y="259" fill="#fff" font-size="14.5" font-weight="700" text-anchor="middle">Núcleo de Inteligência de Dados</text>
       <text x="520" y="279" fill="#E6EEF6" font-size="12" text-anchor="middle">SUTEC · curador de negócio da Casa Civil</text>
-      <text x="520" y="297" fill="#E6EEF6" font-size="12" text-anchor="middle">produtos, análises, rito e alertas</text>
-
+      <text x="520" y="297" fill="#E6EEF6" font-size="12" text-anchor="middle">painéis, análises, rotina e alertas</text>
       <rect x="40" y="232" width="290" height="78" rx="6" fill="#EAF1F7" stroke="#1E5A8C"/>
       <text x="185" y="259" fill="#123B63" font-size="14.5" font-weight="700" text-anchor="middle">SGDI</text>
       <text x="185" y="279" fill="#4A5568" font-size="12" text-anchor="middle">curador técnico e operacional</text>
       <text x="185" y="297" fill="#4A5568" font-size="12" text-anchor="middle">infraestrutura, integração, segurança</text>
-
       <rect x="710" y="232" width="290" height="78" rx="6" fill="#EAF1F7" stroke="#1E5A8C"/>
       <text x="855" y="259" fill="#123B63" font-size="14.5" font-weight="700" text-anchor="middle">SECOM e Gabinete</text>
-      <text x="855" y="279" fill="#4A5568" font-size="12" text-anchor="middle">usuários de reputação e pauta</text>
-      <text x="855" y="297" fill="#4A5568" font-size="12" text-anchor="middle">resposta pública a alertas</text>
-
+      <text x="855" y="279" fill="#4A5568" font-size="12" text-anchor="middle">pauta, reputação e boatos</text>
+      <text x="855" y="297" fill="#4A5568" font-size="12" text-anchor="middle">resposta pública com informação correta</text>
       <rect x="40" y="350" width="960" height="62" rx="6" fill="#fff" stroke="#CBD6E2"/>
       <text x="520" y="376" fill="#123B63" font-size="14.5" font-weight="700" text-anchor="middle">Órgãos setoriais e entidades</text>
-      <text x="520" y="397" fill="#4A5568" font-size="12" text-anchor="middle">curador corporativo (titular) e curador de negócio · fornecem dados conforme termo de compartilhamento · respondem a alertas</text>
-
+      <text x="520" y="397" fill="#4A5568" font-size="12" text-anchor="middle">curador corporativo (titular) e curador de negócio · enviam dados conforme o termo de compartilhamento · respondem aos alertas</text>
       <g stroke="#1E5A8C" stroke-width="1.6" fill="none">
         <path d="M520 72 V118"/><path d="M330 153 H375"/><path d="M665 153 H710"/>
         <path d="M520 188 V232"/><path d="M330 271 H375"/><path d="M665 271 H710"/>
@@ -487,19 +551,23 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
     <figcaption>Os papéis de curadoria seguem o art. 5º do Decreto nº 48.902/2026: o titular de cada órgão é o curador corporativo e indica o curador de negócio; a SGDI exerce a curadoria técnica.</figcaption>
   </figure>
 
+  <h3>Comitê de Ética e Governança de IA</h3>
+  <p>Propomos um comitê pequeno, com o encarregado de dados, um representante da CGDF, um da PGDF, um especialista em IA da SGDI e um convidado externo da academia ou da sociedade civil. Ele revisa os modelos de inteligência artificial, verifica vieses (por exemplo, se o sistema entende mal gírias de uma região), aprova a lista de fontes de redes sociais e publica um relatório anual de transparência. O comitê dá segurança à Governadora de que o projeto está dentro dos limites que prometeu.</p>
+
   <h3>Matriz de responsabilidades</h3>
   <div class="table-wrap">
   <table>
     <caption>R = executa · A = responde · C = é consultado · I = é informado</caption>
-    <thead><tr><th scope="col">Atividade</th><th scope="col">Casa Civil (titular)</th><th scope="col">Núcleo de Dados</th><th scope="col">SGDI</th><th scope="col">Órgãos</th><th scope="col">Encarregado</th></tr></thead>
+    <thead><tr><th scope="col">Atividade</th><th scope="col">Casa Civil (titular)</th><th scope="col">Núcleo de Dados</th><th scope="col">SGDI</th><th scope="col">Órgãos</th><th scope="col">Encarregado e comitê</th></tr></thead>
     <tbody>
-      <tr><td>Priorizar temas e painéis do Gabinete</td><td>A</td><td>R</td><td>I</td><td>C</td><td>I</td></tr>
-      <tr><td>Firmar termos de compartilhamento</td><td>A</td><td>R</td><td>C</td><td>R</td><td>C</td></tr>
+      <tr><td>Escolher temas e painéis do Gabinete</td><td>A</td><td>R</td><td>I</td><td>C</td><td>I</td></tr>
+      <tr><td>Assinar termos de compartilhamento</td><td>A</td><td>R</td><td>C</td><td>R</td><td>C</td></tr>
       <tr><td>Operar infraestrutura e integrações</td><td>I</td><td>C</td><td>A/R</td><td>C</td><td>I</td></tr>
-      <tr><td>Qualidade e metadados de cada fonte</td><td>I</td><td>C</td><td>C</td><td>A/R</td><td>I</td></tr>
-      <tr><td>Modelos de IA e índices</td><td>I</td><td>A/R</td><td>C</td><td>C</td><td>C</td></tr>
-      <tr><td>RIPD e conformidade LGPD</td><td>A</td><td>R</td><td>C</td><td>C</td><td>R</td></tr>
-      <tr><td>Responder a alertas</td><td>I</td><td>R (emite)</td><td>I</td><td>A/R</td><td>I</td></tr>
+      <tr><td>Garantir a qualidade de cada fonte</td><td>I</td><td>C</td><td>C</td><td>A/R</td><td>I</td></tr>
+      <tr><td>Manter índices e modelos de IA</td><td>I</td><td>A/R</td><td>C</td><td>C</td><td>C</td></tr>
+      <tr><td>Aprovar fontes de redes sociais</td><td>A</td><td>R</td><td>I</td><td>I</td><td>R</td></tr>
+      <tr><td>Relatório de impacto e conformidade com a LGPD</td><td>A</td><td>R</td><td>C</td><td>C</td><td>R</td></tr>
+      <tr><td>Responder aos alertas</td><td>I</td><td>R (emite)</td><td>I</td><td>A/R</td><td>I</td></tr>
     </tbody>
   </table>
   </div>
@@ -507,181 +575,258 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
 
 <!-- ================= 5 SENSORES ================= -->
 <section class="part" id="sensores" aria-labelledby="h-sens">
-  <div class="part-head"><span class="part-num" aria-hidden="true">5</span><h2 id="h-sens">Rede de sensores do cidadão</h2></div>
-  <p class="lede">Um sensor, aqui, é qualquer fonte contínua que revela uma necessidade da população: quem reclama, onde o serviço trava, o que o ambiente indica e o que se fala em público. A rede combina seis camadas.</p>
+  <div class="part-head"><span class="part-num" aria-hidden="true">6</span><h2 id="h-sens">Como vamos escutar o cidadão</h2></div>
+  <p class="lede">Chamamos de sensor toda fonte que, de forma contínua, revela uma necessidade da população: alguém que reclama, um serviço que trava, um sinal do clima, uma conversa pública. Organizamos esses sensores em seis camadas.</p>
 
   <div class="sensors">
     <article class="sensor">
-      <h4>Voz direta do cidadão</h4>
-      <p>O cidadão diz o que precisa, pelos canais oficiais.</p>
-      <ul><li>Ouvidoria e Central 162 (Participa DF / OUV-DF)</li><li>Pedidos de acesso à informação (SIC)</li><li>Avaliações do Na Hora e dos apps do GDF</li><li>Pesquisas rápidas de satisfação por SMS ou WhatsApp oficial</li><li>Escuta das Administrações Regionais e dos conselhos</li></ul>
-      <div class="freq">Atualização: diária, quase em tempo real no 162</div>
+      <h4>A voz direta do cidadão</h4>
+      <p>O que a população diz pelos canais oficiais.</p>
+      <ul><li>Ouvidoria e Central 162 (Participa DF)</li><li>Pedidos de acesso à informação</li><li>Relatórios de ouvidoria de cada órgão</li><li>Pesquisas de satisfação do Na Hora e de outros atendimentos</li><li>Escuta das Administrações Regionais e dos conselhos</li></ul>
     </article>
     <article class="sensor">
-      <h4>Operação dos serviços</h4>
+      <h4>O funcionamento dos serviços</h4>
       <p>Os sistemas dos órgãos mostram onde o serviço está travando.</p>
-      <ul><li>Filas e regulação da saúde, ocupação de UPAs e leitos</li><li>Vagas e matrículas na educação</li><li>Ocorrências 190/193 e SAMU, agregadas por RA</li><li>Ônibus em tempo real (GTFS-RT) e bilhetagem agregada</li><li>Tempo de tramitação de processos (metadados do SEI)</li></ul>
-      <div class="freq">Atualização: horária a diária</div>
+      <ul><li>Filas, leitos e UPAs da saúde</li><li>Vagas e matrículas na educação</li><li>Ocorrências de segurança e emergências, sempre agregadas por região</li><li>Ônibus e metrô em tempo real</li><li>Tempo de tramitação de processos no SEI (só informações sobre o processo, não o conteúdo)</li><li>Andamento das obras públicas</li></ul>
     </article>
     <article class="sensor">
-      <h4>Infraestrutura urbana e IoT</h4>
-      <p>Medidores e equipamentos públicos indicam falhas antes da reclamação.</p>
-      <ul><li>Telemetria de pressão e vazão de água (CAESB)</li><li>Interrupções de energia (distribuidora)</li><li>Pluviômetros e alertas da Defesa Civil</li><li>Iluminação pública telegerenciada</li><li>Sensores de qualidade do ar e ruído</li></ul>
-      <div class="freq">Atualização: minutos a horas</div>
+      <h4>A infraestrutura da cidade</h4>
+      <p>Equipamentos que avisam antes de a reclamação chegar.</p>
+      <ul><li>Pressão e vazão da rede de água</li><li>Interrupções de energia</li><li>Pluviômetros e alertas da Defesa Civil</li><li>Iluminação pública com gestão remota</li><li>Sensores de qualidade do ar</li></ul>
     </article>
     <article class="sensor">
       <h4>Ambiente e território</h4>
-      <p>Satélite, clima e mapas dão contexto e antecipam riscos.</p>
-      <ul><li>Previsão e alertas do INMET</li><li>Focos de queimada (INPE)</li><li>Imagens de satélite para ocupação irregular e ilhas de calor</li><li>Waze for Cities: alagamentos, bloqueios, acidentes</li><li>Geoportal e IDE-DF para as camadas de referência</li></ul>
-      <div class="freq">Atualização: horária a diária</div>
+      <p>Clima, satélite e mapas para entender o contexto e prever riscos.</p>
+      <ul><li>Previsões e alertas do INMET</li><li>Focos de queimada do INPE</li><li>Imagens de satélite para ocupações e ilhas de calor</li><li>Alagamentos e bloqueios informados no Waze</li><li>Mapas oficiais do Geoportal, regularização fundiária e Terracap</li></ul>
     </article>
     <article class="sensor">
-      <h4>Conversa pública</h4>
-      <p>O que circula em público, sempre agregado por tema e por território.</p>
-      <ul><li>Social listening licenciado (redes abertas)</li><li>Comentários nos perfis oficiais do GDF</li><li>Imprensa local e nacional</li><li>Buscas no Google Trends para o DF</li><li>Boatos checados por agências de verificação</li></ul>
-      <div class="freq">Atualização: contínua</div>
+      <h4>A conversa pública</h4>
+      <p>O que se fala em público sobre os serviços, sempre de forma agregada.</p>
+      <ul><li>Comentários nos perfis oficiais do GDF</li><li>Imprensa local e nacional</li><li>Buscas no Google sobre problemas no DF</li><li>Reclame Aqui, avaliações no Google Maps e nas lojas de aplicativos</li><li>YouTube e canais públicos de Telegram</li><li>Escuta de redes sociais por serviço contratado</li><li>Boatos verificados por agências de checagem</li></ul>
     </article>
     <article class="sensor">
       <h4>Controle e agenda institucional</h4>
-      <p>Pautas que viram pressão política ou jurídica.</p>
-      <ul><li>Atos do DODF</li><li>Proposições e requerimentos da CLDF</li><li>Auditorias do TCDF</li><li>Ações e recomendações do MPDFT</li><li>Pedidos LAI por tema</li></ul>
-      <div class="freq">Atualização: diária</div>
+      <p>Temas que viram pressão política ou jurídica.</p>
+      <ul><li>Atos publicados no Diário Oficial</li><li>Proposições e requerimentos da Câmara Legislativa</li><li>Auditorias do Tribunal de Contas</li><li>Recomendações do Ministério Público</li><li>Pedidos de acesso à informação por tema</li></ul>
     </article>
   </div>
-  <div class="callout green"><p>Todo sensor entra com a mesma ficha: finalidade, base legal, curador responsável, periodicidade, nível de agregação e prazo de retenção. Sensores com dado pessoal passam por pseudonimização antes de chegar à camada analítica.</p></div>
+  <div class="callout green"><p>Todo sensor entra com a mesma ficha: para que serve, qual a base legal, quem é o responsável, com que frequência chega, em que nível de detalhe e por quanto tempo fica guardado. Se houver dado pessoal, ele é protegido antes de chegar a qualquer análise.</p></div>
 </section>
 
 <!-- ================= 6 FONTES ================= -->
 <section class="part" id="fontes" aria-labelledby="h-fontes">
-  <div class="part-head"><span class="part-num" aria-hidden="true">6</span><h2 id="h-fontes">Fontes de dados</h2></div>
-  <p class="lede">Três famílias de fontes: dados internos e institucionais do GDF, bases de governo aberto (distritais e federais) e fontes abertas da internet.</p>
-  <div class="legend"><span><span class="chip ok">conectar</span> acesso público ou já disponível</span><span><span class="chip new">termo</span> depende de termo de compartilhamento</span><span><span class="chip risk">sensível</span> exige RIPD e cuidado adicional</span></div>
+  <div class="part-head"><span class="part-num" aria-hidden="true">7</span><h2 id="h-fontes">De onde vêm os dados</h2></div>
+  <p class="lede">Três famílias de fontes: os dados do próprio governo, as bases públicas de governo aberto e as fontes abertas da internet. Para usá-las com segurança, seguimos uma regra de prioridade.</p>
 
-  <h3>6.1 Internas e institucionais do GDF</h3>
+  <h3>7.1 A regra de ouro: em que ordem buscar a informação</h3>
+  <p>Sempre que a mesma pergunta puder ser respondida por mais de uma fonte, usamos a mais segura primeiro. Só descemos um degrau quando o anterior não basta.</p>
+  <ol class="ladder">
+    <li><div><h4>Canais próprios do governo</h4><p>Ouvidoria, 162, comentários e mensagens recebidas nos perfis oficiais, aplicativos do GDF. É a fonte mais segura do ponto de vista jurídico, porque o cidadão escolheu falar com o governo.</p></div></li>
+    <li><div><h4>Dados públicos e sem informação pessoal</h4><p>Imprensa, buscas no Google, Waze, clima, satélite e bases de governo aberto. Não envolvem dados de pessoas e mostram problemas com rapidez.</p></div></li>
+    <li><div><h4>Avaliações públicas de serviços</h4><p>Reclame Aqui, Google Maps, lojas de aplicativos e vídeos públicos. Lidos de forma agregada, por serviço e por local.</p></div></li>
+    <li><div><h4>Redes sociais abertas</h4><p>Somente por meio de APIs oficiais ou de fornecedor contratado, depois do relatório de impacto aprovado, sem contas falsas e sem coleta que desrespeite as regras das plataformas.</p></div></li>
+  </ol>
+  <div class="legend"><span><span class="chip ok">conectar</span> acesso público ou já disponível</span><span><span class="chip new">termo</span> depende de termo de compartilhamento ou contrato</span><span><span class="chip risk">sensível</span> exige relatório de impacto e cuidado adicional</span></div>
+
+  <h3>7.2 Dados do próprio governo</h3>
   <div class="table-wrap">
   <table>
     <thead><tr><th scope="col">Fonte</th><th scope="col">Responsável</th><th scope="col">O que revela</th><th scope="col">Acesso</th></tr></thead>
     <tbody>
-      <tr><td>OUV-DF / Participa DF, Central 162</td><td>CGDF</td><td>Manifestações por tema, órgão, RA, prazo e situação</td><td><span class="chip new">termo</span></td></tr>
-      <tr><td>SIC (pedidos de acesso à informação)</td><td>CGDF</td><td>Temas que viram pauta de imprensa e controle</td><td><span class="chip new">termo</span></td></tr>
-      <tr><td>SEI-GDF (somente metadados)</td><td>SGDI / Economia</td><td>Gargalos de tramitação entre órgãos</td><td><span class="chip new">termo</span></td></tr>
-      <tr><td>Execução orçamentária e financeira</td><td>Secretaria de Economia</td><td>Execução por programa e ação, restos a pagar</td><td><span class="chip new">termo</span></td></tr>
-      <tr><td>Regulação, filas, leitos, UPAs</td><td>SES-DF</td><td>Pressão sobre a rede de saúde, arboviroses</td><td><span class="chip risk">sensível</span></td></tr>
-      <tr><td>Matrículas, vagas, frequência</td><td>SEEDF</td><td>Demanda por vagas e evasão</td><td><span class="chip new">termo</span></td></tr>
-      <tr><td>Ocorrências e chamados 190/193 (agregados)</td><td>SSP, PMDF, PCDF, CBMDF</td><td>Criminalidade e emergências por RA</td><td><span class="chip risk">sensível</span></td></tr>
-      <tr><td>Ônibus, metrô, bilhetagem, trânsito</td><td>SEMOB, Metrô-DF, DER-DF, DETRAN-DF</td><td>Atrasos, lotação, acidentes</td><td><span class="chip new">termo</span></td></tr>
-      <tr><td>Água, esgoto, energia, coleta, iluminação</td><td>CAESB, distribuidora, SLU, NOVACAP</td><td>Interrupções e reincidências por região</td><td><span class="chip new">termo</span></td></tr>
-      <tr><td>Fiscalização, Procon, DF Legal</td><td>Órgãos de fiscalização</td><td>Irregularidades e reclamações de consumo</td><td><span class="chip new">termo</span></td></tr>
-      <tr><td>Agenda, atos e projetos prioritários</td><td>Casa Civil e Gabinete</td><td>Entregas, obras e metas do governo</td><td><span class="chip ok">conectar</span></td></tr>
+      <tr><td>Ouvidoria e Central 162 (Participa DF / OUV-DF)</td><td>CGDF</td><td>Reclamações por tema, órgão, região e situação</td><td><span class="chip new">termo</span></td></tr>
+      <tr><td>Relatórios de ouvidoria dos órgãos</td><td>Cada órgão</td><td>Histórico de demandas por secretaria</td><td><span class="chip ok">conectar</span></td></tr>
+      <tr><td>Pedidos de acesso à informação</td><td>CGDF</td><td>Temas que tendem a virar pauta de imprensa e de controle</td><td><span class="chip new">termo</span></td></tr>
+      <tr><td>SEI-GDF (somente informações sobre o processo)</td><td>SGDI e Economia</td><td>Onde os processos param entre órgãos</td><td><span class="chip new">termo</span></td></tr>
+      <tr><td>Execução orçamentária e financeira</td><td>Secretaria de Economia</td><td>Quanto foi gasto em cada programa e ação</td><td><span class="chip new">termo</span></td></tr>
+      <tr><td>Obras públicas (SODF e NOVACAP)</td><td>Secretaria de Obras</td><td>Obras atrasadas ou paradas</td><td><span class="chip new">termo</span></td></tr>
+      <tr><td>Saúde: regulação, filas, leitos, UPAs</td><td>SES-DF</td><td>Pressão sobre a rede, dengue e outras arboviroses</td><td><span class="chip risk">sensível</span></td></tr>
+      <tr><td>Educação: matrículas, vagas, frequência</td><td>SEEDF</td><td>Falta de vagas e abandono escolar</td><td><span class="chip new">termo</span></td></tr>
+      <tr><td>Segurança e emergências (agregadas)</td><td>SSP, PMDF, PCDF, CBMDF</td><td>Criminalidade e ocorrências por região</td><td><span class="chip risk">sensível</span></td></tr>
+      <tr><td>Mobilidade e trânsito</td><td>SEMOB, Metrô-DF, DER-DF, DETRAN-DF</td><td>Atrasos, lotação, acidentes</td><td><span class="chip new">termo</span></td></tr>
+      <tr><td>Água, energia, limpeza urbana e iluminação</td><td>CAESB, distribuidora, SLU, NOVACAP</td><td>Interrupções e problemas que se repetem</td><td><span class="chip new">termo</span></td></tr>
+      <tr><td>Território, habitação e regularização</td><td>SEDUH, Terracap</td><td>Ocupações, regularização e uso do solo</td><td><span class="chip new">termo</span></td></tr>
+      <tr><td>Fiscalização e defesa do consumidor</td><td>DF Legal, Procon-DF</td><td>Irregularidades e reclamações de consumo</td><td><span class="chip new">termo</span></td></tr>
+      <tr><td>Agenda e projetos prioritários</td><td>Casa Civil e Gabinete</td><td>Entregas e metas do governo</td><td><span class="chip ok">conectar</span></td></tr>
     </tbody>
   </table>
   </div>
 
-  <h3>6.2 Governo aberto do Distrito Federal</h3>
+  <h3>7.3 Governo aberto do Distrito Federal</h3>
   <div class="table-wrap">
   <table>
     <thead><tr><th scope="col">Fonte</th><th scope="col">Conteúdo</th><th scope="col">Acesso</th></tr></thead>
     <tbody>
       <tr><td>Portal de Dados Abertos do GDF</td><td>Catálogo oficial dos órgãos distritais</td><td><span class="chip ok">conectar</span></td></tr>
-      <tr><td>Painel de Ouvidoria (painel.ouv.df.gov.br)</td><td>Manifestações agregadas, assuntos e unidades</td><td><span class="chip ok">conectar</span></td></tr>
+      <tr><td>Painel de Ouvidoria</td><td>Manifestações agregadas por assunto e unidade</td><td><span class="chip ok">conectar</span></td></tr>
       <tr><td>Portal da Transparência do DF</td><td>Despesas, contratos, convênios, servidores</td><td><span class="chip ok">conectar</span></td></tr>
-      <tr><td>IPEDF (antiga Codeplan): PDAD e estudos</td><td>Perfil socioeconômico por Região Administrativa</td><td><span class="chip ok">conectar</span></td></tr>
-      <tr><td>Geoportal / IDE-DF</td><td>Limites de RAs, lotes, equipamentos públicos, uso do solo</td><td><span class="chip ok">conectar</span></td></tr>
-      <tr><td>SINJ-DF e DODF</td><td>Normas e atos oficiais</td><td><span class="chip ok">conectar</span></td></tr>
-      <tr><td>CLDF, TCDF, MPDFT, TJDFT</td><td>Proposições, auditorias, recomendações, decisões públicas</td><td><span class="chip ok">conectar</span></td></tr>
+      <tr><td>IPEDF (antiga Codeplan) e a PDAD</td><td>Perfil socioeconômico de cada Região Administrativa</td><td><span class="chip ok">conectar</span></td></tr>
+      <tr><td>Geoportal e IDE-DF</td><td>Limites das regiões, lotes, equipamentos públicos, uso do solo</td><td><span class="chip ok">conectar</span></td></tr>
+      <tr><td>SINJ-DF e Diário Oficial</td><td>Normas e atos oficiais</td><td><span class="chip ok">conectar</span></td></tr>
+      <tr><td>Câmara Legislativa, Tribunal de Contas, Ministério Público e Tribunal de Justiça</td><td>Proposições, auditorias, recomendações e decisões públicas</td><td><span class="chip ok">conectar</span></td></tr>
     </tbody>
   </table>
   </div>
 
-  <h3>6.3 Governo aberto federal e repositórios nacionais</h3>
+  <h3>7.4 Governo aberto federal e bases nacionais</h3>
   <div class="table-wrap">
   <table>
     <thead><tr><th scope="col">Fonte</th><th scope="col">Uso para o DF</th><th scope="col">Acesso</th></tr></thead>
     <tbody>
-      <tr><td>dados.gov.br e Catálogo de APIs gov.br</td><td>Catálogo federal de dados e APIs</td><td><span class="chip ok">conectar</span></td></tr>
-      <tr><td>IBGE (SIDRA, Censo 2022, PNAD, malhas)</td><td>Demografia, renda, trabalho, malhas territoriais</td><td><span class="chip ok">conectar</span></td></tr>
-      <tr><td>OpenDataSUS, DataSUS, CNES, InfoDengue</td><td>Saúde, capacidade instalada, arboviroses</td><td><span class="chip ok">conectar</span></td></tr>
+      <tr><td>dados.gov.br e Catálogo de APIs do gov.br</td><td>Catálogo federal de dados e serviços</td><td><span class="chip ok">conectar</span></td></tr>
+      <tr><td>IBGE (Censo, PNAD, malhas)</td><td>População, renda, trabalho e mapas</td><td><span class="chip ok">conectar</span></td></tr>
+      <tr><td>DataSUS, CNES e InfoDengue</td><td>Saúde, estrutura da rede e arboviroses</td><td><span class="chip ok">conectar</span></td></tr>
       <tr><td>INEP (Censo Escolar, IDEB)</td><td>Educação básica</td><td><span class="chip ok">conectar</span></td></tr>
-      <tr><td>Portal da Transparência da União (API), Transferegov</td><td>Transferências federais ao DF e convênios</td><td><span class="chip ok">conectar</span></td></tr>
-      <tr><td>PNCP e Compras.gov.br</td><td>Contratos e preços de referência (Lei 14.133)</td><td><span class="chip ok">conectar</span></td></tr>
-      <tr><td>Tesouro (SICONFI), Banco Central (SGS)</td><td>Finanças públicas comparadas e indicadores econômicos</td><td><span class="chip ok">conectar</span></td></tr>
+      <tr><td>Portal da Transparência da União e Transferegov</td><td>Recursos federais para o DF</td><td><span class="chip ok">conectar</span></td></tr>
+      <tr><td>PNCP e Compras.gov.br</td><td>Contratos e preços de referência</td><td><span class="chip ok">conectar</span></td></tr>
+      <tr><td>Tesouro (SICONFI) e Banco Central</td><td>Finanças públicas e indicadores econômicos</td><td><span class="chip ok">conectar</span></td></tr>
       <tr><td>CAGED e RAIS</td><td>Emprego formal</td><td><span class="chip ok">conectar</span></td></tr>
-      <tr><td>INMET, INPE (Queimadas, TerraBrasilis)</td><td>Clima, focos de incêndio, desmatamento</td><td><span class="chip ok">conectar</span></td></tr>
-      <tr><td>Anatel, ANEEL, ANAC, ANTT, consumidor.gov.br</td><td>Reclamações setoriais com recorte DF</td><td><span class="chip ok">conectar</span></td></tr>
-      <tr><td>Fala.BR e painéis da CGU</td><td>Referência nacional de ouvidoria</td><td><span class="chip ok">conectar</span></td></tr>
-      <tr><td>Base dos Dados</td><td>Tabelas públicas já tratadas, extraídas para a infraestrutura da SGDI</td><td><span class="chip ok">conectar</span></td></tr>
-      <tr><td>Querido Diário (OKBR)</td><td>Diários oficiais municipais do Entorno</td><td><span class="chip ok">conectar</span></td></tr>
+      <tr><td>INMET e INPE</td><td>Clima, queimadas e desmatamento</td><td><span class="chip ok">conectar</span></td></tr>
+      <tr><td>Anatel, ANEEL, ANAC, ANTT e consumidor.gov.br</td><td>Reclamações sobre serviços regulados no DF</td><td><span class="chip ok">conectar</span></td></tr>
+      <tr><td>Fala.BR e painéis da CGU</td><td>Comparação com ouvidorias de outros entes</td><td><span class="chip ok">conectar</span></td></tr>
+      <tr><td>TSE: eleitorado por zona eleitoral, em números agregados</td><td>Somente como dado demográfico do território. É proibido cruzar com opiniões ou usar para qualquer finalidade eleitoral ou partidária</td><td><span class="chip risk">sensível</span></td></tr>
+      <tr><td>Base dos Dados</td><td>Tabelas públicas já organizadas, copiadas para a infraestrutura da SGDI</td><td><span class="chip ok">conectar</span></td></tr>
+      <tr><td>Querido Diário</td><td>Diários oficiais dos municípios do Entorno</td><td><span class="chip ok">conectar</span></td></tr>
     </tbody>
   </table>
   </div>
 
-  <h3>6.4 Fontes abertas da internet</h3>
+  <h3>7.5 Fontes abertas da internet</h3>
   <div class="table-wrap">
   <table>
-    <thead><tr><th scope="col">Fonte</th><th scope="col">O que coletar</th><th scope="col">Condição</th></tr></thead>
+    <thead><tr><th scope="col">Fonte</th><th scope="col">O que se observa</th><th scope="col">Condição de uso</th></tr></thead>
     <tbody>
-      <tr><td>Social listening licenciado</td><td>Volume, temas e sentimento agregados sobre serviços do DF</td><td><span class="chip risk">sensível</span> RIPD aprovado antes da primeira coleta</td></tr>
-      <tr><td>Perfis oficiais do GDF</td><td>Comentários e mensagens recebidas nos canais próprios</td><td><span class="chip ok">conectar</span> via API das plataformas</td></tr>
-      <tr><td>Imprensa (RSS, sitemaps), GDELT</td><td>Cobertura por órgão e tema, picos de menção</td><td><span class="chip ok">conectar</span> título, trecho e link</td></tr>
-      <tr><td>Google Trends</td><td>Buscas que antecipam problemas ("falta de água", "fila UPA")</td><td><span class="chip ok">conectar</span></td></tr>
-      <tr><td>Waze for Cities</td><td>Incidentes viários e alagamentos</td><td><span class="chip new">termo</span> programa gratuito para governos</td></tr>
-      <tr><td>OpenStreetMap, Copernicus/Sentinel, NASA FIRMS</td><td>Mapas, imagens de satélite, focos de calor</td><td><span class="chip ok">conectar</span></td></tr>
-      <tr><td>Agências de checagem</td><td>Boatos verificados sobre o DF</td><td><span class="chip ok">conectar</span></td></tr>
+      <tr><td>Perfis oficiais do GDF</td><td>Comentários e mensagens recebidas nos canais do governo</td><td><span class="chip ok">conectar</span> pelas ferramentas oficiais das plataformas</td></tr>
+      <tr><td>Imprensa e GDELT</td><td>Cobertura por órgão e tema, picos de menção</td><td><span class="chip ok">conectar</span> título, trecho e link</td></tr>
+      <tr><td>Google Trends</td><td>Buscas que antecipam problemas, como "falta de água" ou "fila UPA"</td><td><span class="chip ok">conectar</span></td></tr>
+      <tr><td>Waze for Cities</td><td>Alagamentos, bloqueios e acidentes</td><td><span class="chip new">termo</span> programa gratuito para governos</td></tr>
+      <tr><td>Reclame Aqui</td><td>Reclamações sobre serviços e concessionárias</td><td><span class="chip new">termo</span> agregado por serviço</td></tr>
+      <tr><td>Avaliações no Google Maps</td><td>Notas e comentários sobre hospitais, escolas, postos do Na Hora</td><td><span class="chip new">termo</span> agregado por equipamento público</td></tr>
+      <tr><td>Lojas de aplicativos</td><td>Avaliações dos aplicativos do GDF</td><td><span class="chip ok">conectar</span></td></tr>
+      <tr><td>YouTube</td><td>Comentários nos canais oficiais e vídeos públicos sobre serviços</td><td><span class="chip ok">conectar</span> pela API oficial</td></tr>
+      <tr><td>Canais públicos de Telegram</td><td>Boatos de grande alcance sobre serviços do DF</td><td><span class="chip risk">sensível</span> só canais públicos, em lista aprovada pelo comitê; nunca grupos fechados</td></tr>
+      <tr><td>Escuta de redes sociais (serviço contratado)</td><td>Volume, temas e tom da conversa sobre serviços do DF</td><td><span class="chip risk">sensível</span> relatório de impacto aprovado antes da primeira coleta</td></tr>
+      <tr><td>OpenStreetMap, Copernicus e NASA FIRMS</td><td>Mapas, imagens de satélite e focos de calor</td><td><span class="chip ok">conectar</span></td></tr>
+      <tr><td>Agências de checagem</td><td>Boatos já verificados sobre o DF</td><td><span class="chip ok">conectar</span></td></tr>
     </tbody>
   </table>
   </div>
 </section>
 
-<!-- ================= 7 ARQUITETURA ================= -->
+<!-- ================= 7 INTELIGÊNCIA ================= -->
+<section class="part" id="inteligencia" aria-labelledby="h-intel">
+  <div class="part-head"><span class="part-num" aria-hidden="true">8</span><h2 id="h-intel">Como o dado vira inteligência</h2></div>
+  <p class="lede">Dados soltos não ajudam quem decide. A Casa de Dados os transforma em poucos números fáceis de ler, com regras públicas, para que qualquer pessoa entenda por que um alerta foi disparado.</p>
+
+  <h3>8.1 Percebendo o que é fora do normal</h3>
+  <p>Todo serviço tem um ritmo. Uma UPA recebe mais reclamações às segundas-feiras; a falta de água aumenta na seca. O sistema aprende esse ritmo de cada tema em cada região e compara o dia de hoje com as semanas anteriores. Quando o volume foge muito do esperado, ele sinaliza. Usamos um método estatístico resistente a picos isolados (o chamado z-score robusto), para não confundir um dia atípico com um problema real.</p>
+
+  <h3>8.2 Os dois índices do painel</h3>
+  <div class="index-card">
+    <h4>Índice de Pressão de Serviço (IPS)</h4>
+    <p class="q">Quanto um serviço está sendo cobrado pela população, neste lugar, agora?</p>
+    <div class="formula">IPS = <b>0,5</b> × volume fora do normal + <b>0,3</b> × atraso nas respostas + <b>0,2</b> × reincidência</div>
+    <div class="terms">
+      <div><b>Volume fora do normal</b>O quanto as reclamações de hoje passam do que é comum para aquele tema e aquela região.</div>
+      <div><b>Atraso nas respostas</b>A parcela das manifestações já vencidas e sem resposta.</div>
+      <div><b>Reincidência</b>A parcela de reclamações que voltam ao mesmo problema, no mesmo lugar.</div>
+    </div>
+    <p>Cada parte vai de 0 a 1, e o índice também. Um alerta é emitido quando há volume fora do normal e o IPS passa de 0,5.</p>
+    <div class="scale"><span class="s1">Abaixo de 0,5: acompanhamento</span><span class="s2">De 0,5 a 0,8: alerta médio</span><span class="s3">A partir de 0,8: alerta alto</span></div>
+  </div>
+
+  <div class="index-card">
+    <h4>Índice de Risco Reputacional (IRR)</h4>
+    <p class="q">Este problema está ganhando repercussão pública a ponto de virar crise?</p>
+    <div class="formula">IRR = <b>0,35</b> × menções fora do normal + <b>0,25</b> × tom negativo + <b>0,25</b> × alcance + <b>0,15</b> × gravidade do tema</div>
+    <div class="terms">
+      <div><b>Menções fora do normal</b>O quanto o tema aparece mais do que o comum na imprensa, nas buscas e nas redes.</div>
+      <div><b>Tom negativo</b>A parcela da conversa pública com tom de queixa ou insatisfação.</div>
+      <div><b>Alcance</b>Quanto essas menções estão sendo vistas e compartilhadas, em números agregados.</div>
+      <div><b>Gravidade do tema</b>Peso fixo por assunto: saúde, água, segurança e crianças pesam mais.</div>
+    </div>
+    <p>O IRR mede o tema, nunca as pessoas que falam dele. Os pesos são uma proposta inicial: serão ajustados com os casos reais e publicados, junto com a metodologia, no Plano de Dados Abertos.</p>
+    <div class="scale"><span class="s1">Abaixo de 0,5: tema em observação</span><span class="s2">De 0,5 a 0,8: atenção da SECOM</span><span class="s3">A partir de 0,8: comunicação ao Gabinete</span></div>
+  </div>
+
+  <div class="callout"><p><strong>Os dois índices andam juntos.</strong> Um IPS alto com IRR baixo indica um problema real que ainda não chegou ao debate público: é a melhor hora de resolver. Um IRR alto com IPS baixo pode indicar um boato, e por isso aciona a triagem de desinformação descrita a seguir.</p></div>
+
+  <h3>8.3 Temas e tom da conversa</h3>
+  <p>Modelos de linguagem treinados em português do Brasil leem os textos e os classificam por tema (por exemplo, "falta de água" ou "fila em UPA") e por tom (positivo, neutro ou negativo). Servidores revisam amostras com frequência para corrigir erros com ironia, gírias e expressões regionais. A meta de acerto é publicada, e nenhum modelo é usado sem passar pelo comitê de ética e IA.</p>
+
+  <h3>8.4 Triagem de desinformação para a SECOM</h3>
+  <p>Quando um boato sobre um serviço do GDF começa a circular muito, por exemplo, "a vacina acabou nos postos" ou "a água está contaminada", o sistema sinaliza a narrativa para a SECOM, compara com o que as agências de checagem já verificaram e mostra o dado oficial sobre o assunto.</p>
+  <div class="cols">
+    <div><h4>O que a triagem faz</h4><ul><li>Identifica narrativas, não pessoas.</li><li>Mostra o volume e onde o boato circula, em números agregados.</li><li>Junta o dado oficial que esclarece o tema.</li><li>Apoia a resposta pública com informação correta, pelos canais oficiais.</li></ul></div>
+    <div><h4>O que a triagem nunca faz</h4><ul><li>Pedir remoção de conteúdo.</li><li>Denunciar ou identificar quem publicou.</li><li>Tratar crítica legítima como desinformação.</li><li>Agir sem revisão de um servidor.</li></ul></div>
+  </div>
+</section>
+
+<!-- ================= 8 CUIDADOS ================= -->
+<section class="part" id="cuidados" aria-labelledby="h-cuidados">
+  <div class="part-head"><span class="part-num" aria-hidden="true">9</span><h2 id="h-cuidados">Cuidados com dados pessoais</h2></div>
+  <p class="lede">Escutar o cidadão exige cuidado redobrado. O que as pessoas dizem sobre o governo pode revelar sua opinião política, e a lei trata isso com o máximo rigor.</p>
+
+  <div class="callout red">
+    <p><strong>Opinião política é dado pessoal sensível.</strong> A LGPD (art. 5º, II, e art. 11) dá à opinião política a mesma proteção que dá a dados de saúde ou religião. Uma crítica ao governo, ligada a um perfil identificável, pode revelar a posição política de quem escreveu. Por isso, a Casa de Dados não guarda quem disse o quê: guarda apenas o que está sendo dito, sobre qual serviço e em qual região.</p>
+  </div>
+
+  <h3>Como protegemos as pessoas na prática</h3>
+  <div class="cols">
+    <div><h4>Proteger logo na entrada</h4><p>CPF, CNPJ, telefone, e-mail e endereço são apagados ou substituídos por códigos antes de o dado ser guardado. A análise nunca vê o dado original.</p></div>
+    <div><h4>Guardar por pouco tempo</h4><p>O texto bruto vindo das redes fica guardado só pelo tempo necessário para gerar os números agregados e depois é descartado. O tempo exato é definido com o encarregado no relatório de impacto.</p></div>
+    <div><h4>Não guardar perfis pessoais</h4><p>Só são registrados os nomes de contas institucionais, veículos de imprensa e páginas públicas de interesse jornalístico, numa lista aprovada pelo comitê.</p></div>
+    <div><h4>Mostrar só o agregado</h4><p>Os painéis apresentam totais e percentuais por tema e região. Não há tela que mostre a manifestação de uma pessoa ligada ao seu nome.</p></div>
+    <div><h4>Dar transparência</h4><p>O relatório de impacto, o aviso de privacidade, a lista de fontes e a metodologia dos índices ficam disponíveis ao público.</p></div>
+    <div><h4>Contratar com salvaguardas</h4><p>O serviço de escuta de redes é contratado separadamente, com fornecedor substituível, teto de gasto anual e cláusulas de proteção de dados.</p></div>
+  </div>
+</section>
+
+<!-- ================= 9 ARQUITETURA ================= -->
 <section class="part" id="arquitetura" aria-labelledby="h-arq">
-  <div class="part-head"><span class="part-num" aria-hidden="true">7</span><h2 id="h-arq">Arquitetura do data lake</h2></div>
-  <p class="lede">Um data lake em camadas, hospedado na SGDI, com software livre nas camadas centrais e custos previsíveis. A Casa Civil é dona dos produtos; a SGDI, da infraestrutura.</p>
+  <div class="part-head"><span class="part-num" aria-hidden="true">10</span><h2 id="h-arq">A estrutura técnica</h2></div>
+  <p class="lede">Por trás dos painéis há um caminho simples: os dados entram, são limpos e protegidos, viram indicadores e chegam a quem decide. Tudo isso roda na infraestrutura da SGDI, com software livre nas partes centrais.</p>
 
   <figure>
     <svg viewBox="0 0 1040 470" role="img" aria-labelledby="arq-t arq-d" style="width:100%;height:auto">
       <title id="arq-t">Fluxo de dados da Casa de Dados</title>
-      <desc id="arq-d">Fontes internas, abertas e da internet entram pela ingestão com proteção de dados pessoais. O data lake na SGDI tem camadas bronze, prata e ouro. A camada de inteligência aplica IA e índices. Os produtos são o painel da Governadora, a Sala de Situação, alertas e dados abertos. Governança e segurança atravessam todas as camadas.</desc>
+      <desc id="arq-d">Fontes do governo, de governo aberto, sensores e internet entram por uma etapa de entrada que protege dados pessoais. O repositório na SGDI guarda o dado original, o dado tratado e os indicadores. A camada de inteligência calcula temas, alertas, previsões e resumos. Os produtos são o painel da Governadora, a Sala de Situação, os alertas e os dados abertos. Segurança e governança atravessam tudo.</desc>
       <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1E5A8C"/></marker></defs>
       <rect x="0" y="20" width="190" height="370" rx="6" fill="#EAF1F7"/>
       <text x="95" y="48" text-anchor="middle" font-size="14" font-weight="700" fill="#123B63">Fontes</text>
       <g font-size="12" fill="#172133">
-        <rect x="14" y="64" width="162" height="62" rx="5" fill="#fff" stroke="#CBD6E2"/><text x="95" y="90" text-anchor="middle">Internas do GDF</text><text x="95" y="108" text-anchor="middle" fill="#4A5568" font-size="11">Ouvidoria, SES, SSP…</text>
+        <rect x="14" y="64" width="162" height="62" rx="5" fill="#fff" stroke="#CBD6E2"/><text x="95" y="90" text-anchor="middle">Dados do governo</text><text x="95" y="108" text-anchor="middle" fill="#4A5568" font-size="11">Ouvidoria, saúde, obras…</text>
         <rect x="14" y="138" width="162" height="62" rx="5" fill="#fff" stroke="#CBD6E2"/><text x="95" y="164" text-anchor="middle">Governo aberto</text><text x="95" y="182" text-anchor="middle" fill="#4A5568" font-size="11">DF e federal</text>
-        <rect x="14" y="212" width="162" height="62" rx="5" fill="#fff" stroke="#CBD6E2"/><text x="95" y="238" text-anchor="middle">Sensores e IoT</text><text x="95" y="256" text-anchor="middle" fill="#4A5568" font-size="11">CAESB, clima, Waze</text>
-        <rect x="14" y="286" width="162" height="62" rx="5" fill="#fff" stroke="#CBD6E2"/><text x="95" y="312" text-anchor="middle">Internet aberta</text><text x="95" y="330" text-anchor="middle" fill="#4A5568" font-size="11">imprensa, redes</text>
+        <rect x="14" y="212" width="162" height="62" rx="5" fill="#fff" stroke="#CBD6E2"/><text x="95" y="238" text-anchor="middle">Sensores</text><text x="95" y="256" text-anchor="middle" fill="#4A5568" font-size="11">água, clima, Waze</text>
+        <rect x="14" y="286" width="162" height="62" rx="5" fill="#fff" stroke="#CBD6E2"/><text x="95" y="312" text-anchor="middle">Internet aberta</text><text x="95" y="330" text-anchor="middle" fill="#4A5568" font-size="11">imprensa, avaliações, redes</text>
       </g>
-
       <rect x="222" y="20" width="160" height="370" rx="6" fill="#fff" stroke="#1E5A8C"/>
-      <text x="302" y="48" text-anchor="middle" font-size="14" font-weight="700" fill="#123B63">Ingestão</text>
+      <text x="302" y="48" text-anchor="middle" font-size="14" font-weight="700" fill="#123B63">Entrada</text>
       <g font-size="11.5" fill="#172133" text-anchor="middle">
-        <text x="302" y="92">APIs, arquivos,</text><text x="302" y="108">captura de mudanças</text>
-        <text x="302" y="160">Orquestração</text><text x="302" y="176">agendada</text>
+        <text x="302" y="92">conexões automáticas</text><text x="302" y="108">com cada fonte</text>
+        <text x="302" y="160">agendamento e</text><text x="302" y="176">monitoramento</text>
         <rect x="236" y="214" width="132" height="70" rx="5" fill="#FFF4D1" stroke="#E9A800"/>
-        <text x="302" y="240" font-weight="700">Redação de dados</text><text x="302" y="256" font-weight="700">pessoais</text><text x="302" y="273" fill="#4A5568">antes de gravar</text>
-        <text x="302" y="330">Fila de eventos</text><text x="302" y="346">(tempo real)</text>
+        <text x="302" y="240" font-weight="700">Proteção de dados</text><text x="302" y="256" font-weight="700">pessoais</text><text x="302" y="273" fill="#4A5568">antes de guardar</text>
+        <text x="302" y="330">eventos em</text><text x="302" y="346">tempo real</text>
       </g>
-
       <rect x="414" y="20" width="260" height="370" rx="6" fill="#123B63"/>
-      <text x="544" y="48" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Data lake · SGDI</text>
+      <text x="544" y="48" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Repositório de dados · SGDI</text>
       <g font-size="12" text-anchor="middle">
         <rect x="430" y="66" width="228" height="86" rx="5" fill="#1E5A8C"/>
-        <text x="544" y="92" fill="#fff" font-weight="700">Bronze · dado bruto</text><text x="544" y="111" fill="#E6EEF6" font-size="11">armazenamento de objetos e</text><text x="544" y="127" fill="#E6EEF6" font-size="11">banco de documentos (MongoDB)</text><text x="544" y="143" fill="#E6EEF6" font-size="11">retenção por prazo definido</text>
+        <text x="544" y="92" fill="#fff" font-weight="700">Dado original</text><text x="544" y="111" fill="#E6EEF6" font-size="11">guardado como chegou,</text><text x="544" y="127" fill="#E6EEF6" font-size="11">por tempo limitado</text><text x="544" y="143" fill="#E6EEF6" font-size="11">(camada bronze)</text>
         <rect x="430" y="164" width="228" height="86" rx="5" fill="#1E5A8C"/>
-        <text x="544" y="190" fill="#fff" font-weight="700">Prata · dado tratado</text><text x="544" y="209" fill="#E6EEF6" font-size="11">padronizado, geocodificado por RA,</text><text x="544" y="225" fill="#E6EEF6" font-size="11">pseudonimizado (PostgreSQL/PostGIS)</text><text x="544" y="241" fill="#E6EEF6" font-size="11">catálogo e qualidade</text>
+        <text x="544" y="190" fill="#fff" font-weight="700">Dado tratado</text><text x="544" y="209" fill="#E6EEF6" font-size="11">padronizado, localizado por região,</text><text x="544" y="225" fill="#E6EEF6" font-size="11">sem identificação pessoal</text><text x="544" y="241" fill="#E6EEF6" font-size="11">(camada prata)</text>
         <rect x="430" y="262" width="228" height="112" rx="5" fill="#E9A800"/>
-        <text x="544" y="288" fill="#1D1600" font-weight="700">Ouro · produtos de dados</text><text x="544" y="307" fill="#1D1600" font-size="11">indicadores por tema e RA,</text><text x="544" y="323" fill="#1D1600" font-size="11">índices de pressão e de risco,</text><text x="544" y="339" fill="#1D1600" font-size="11">séries históricas e alertas</text><text x="544" y="355" fill="#1D1600" font-size="11">prontos para o painel</text>
+        <text x="544" y="288" fill="#1D1600" font-weight="700">Indicadores prontos</text><text x="544" y="307" fill="#1D1600" font-size="11">IPS e IRR por tema e região,</text><text x="544" y="323" fill="#1D1600" font-size="11">séries históricas e alertas</text><text x="544" y="339" fill="#1D1600" font-size="11">prontos para o painel</text><text x="544" y="355" fill="#1D1600" font-size="11">(camada ouro)</text>
       </g>
-
       <rect x="706" y="20" width="150" height="370" rx="6" fill="#fff" stroke="#1E5A8C"/>
       <text x="781" y="48" text-anchor="middle" font-size="14" font-weight="700" fill="#123B63">Inteligência</text>
       <g font-size="11.5" fill="#172133" text-anchor="middle">
-        <text x="781" y="92">Temas e sentimento</text><text x="781" y="108">em português</text>
-        <text x="781" y="160">Detecção de</text><text x="781" y="176">anomalias</text>
-        <text x="781" y="228">Previsão de</text><text x="781" y="244">demanda</text>
-        <text x="781" y="296">Resumo assistido</text><text x="781" y="312">por IA local</text>
-        <text x="781" y="358" fill="#4A5568">risco classificado</text><text x="781" y="374" fill="#4A5568">pela PGIA/DF</text>
+        <text x="781" y="92">temas e tom</text><text x="781" y="108">em português</text>
+        <text x="781" y="160">sinais fora</text><text x="781" y="176">do normal</text>
+        <text x="781" y="228">triagem de</text><text x="781" y="244">desinformação</text>
+        <text x="781" y="296">previsão e resumos</text><text x="781" y="312">por IA local</text>
+        <text x="781" y="358" fill="#4A5568">revisada pelo</text><text x="781" y="374" fill="#4A5568">comitê de ética</text>
       </g>
-
       <rect x="888" y="20" width="152" height="370" rx="6" fill="#EAF1F7"/>
       <text x="964" y="48" text-anchor="middle" font-size="14" font-weight="700" fill="#123B63">Produtos</text>
       <g font-size="12" fill="#172133" text-anchor="middle">
@@ -690,58 +835,49 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
         <rect x="900" y="212" width="128" height="62" rx="5" fill="#fff" stroke="#CBD6E2"/><text x="964" y="238">Alertas aos</text><text x="964" y="254">órgãos</text>
         <rect x="900" y="286" width="128" height="62" rx="5" fill="#fff" stroke="#CBD6E2"/><text x="964" y="312">Dados abertos</text><text x="964" y="328">de retorno</text>
       </g>
-
       <g stroke="#1E5A8C" stroke-width="2" fill="none" marker-end="url(#ar)">
         <path d="M190 205 H220"/><path d="M382 205 H412"/><path d="M674 205 H704"/><path d="M856 205 H886"/>
       </g>
       <rect x="0" y="408" width="1040" height="52" rx="6" fill="#fff" stroke="#CBD6E2"/>
-      <text x="520" y="430" text-anchor="middle" font-size="12.5" font-weight="700" fill="#123B63">Governança transversal</text>
-      <text x="520" y="449" text-anchor="middle" font-size="11.5" fill="#4A5568">login gov.br/GDF e perfis por órgão · criptografia · trilha de auditoria · catálogo e linhagem · RIPD · política de retenção · GDFNet</text>
+      <text x="520" y="430" text-anchor="middle" font-size="12.5" font-weight="700" fill="#123B63">Segurança e governança em todas as etapas</text>
+      <text x="520" y="449" text-anchor="middle" font-size="11.5" fill="#4A5568">login gov.br/GDF com perfis por órgão · criptografia · registro de acessos · catálogo de dados · relatório de impacto · regras de descarte</text>
     </svg>
-    <figcaption>Desenho alinhado à arquitetura v0.2 do projeto (MongoDB para documentos, PostgreSQL/PostGIS para análise e território). As escolhas finais de ferramenta seguem os padrões que a SGDI definir para o Ecossistema de Dados.</figcaption>
+    <figcaption>O desenho segue a arquitetura técnica do projeto (MongoDB para documentos, PostgreSQL com PostGIS para análises e mapas) e respeita os padrões que a SGDI definir para o Ecossistema de Dados. A ficha técnica completa está no Anexo C.</figcaption>
   </figure>
 
-  <h3>Componentes recomendados</h3>
-  <div class="table-wrap">
-  <table>
-    <thead><tr><th scope="col">Camada</th><th scope="col">Escolha</th><th scope="col">Por quê</th></tr></thead>
-    <tbody>
-      <tr><td>Infraestrutura</td><td>Datacenter e rede corporativos da SGDI (GDFNet)</td><td>Exigência dos Decretos nº 48.900 e 48.902/2026; soberania e segurança</td></tr>
-      <tr><td>Orquestração e ingestão</td><td>Dagster ou Airflow, conectores em Python, fila de eventos leve (Redpanda ou NATS)</td><td>Software livre, testável, sem licença</td></tr>
-      <tr><td>Armazenamento</td><td>Objetos (S3 compatível), MongoDB para documentos, PostgreSQL com PostGIS para análise e mapas</td><td>Cada banco no que faz melhor; custo previsível</td></tr>
-      <tr><td>Inteligência</td><td>Modelos de linguagem em português rodando em CPU; modelo aberto local para resumos</td><td>Dado do cidadão não sai do GDF</td></tr>
-      <tr><td>Visualização</td><td>Painel executivo próprio (web e celular) e Superset ou Metabase para análises</td><td>Experiência sob medida para o Gabinete, sem licença por usuário</td></tr>
-      <tr><td>Segurança</td><td>Login único gov.br/GDF, perfis por órgão, cofre de segredos, auditoria</td><td>Política de Segurança da Informação do DF (POSIC)</td></tr>
-      <tr><td>Acessibilidade</td><td>eMAG e WCAG 2.1 AA em todos os painéis</td><td>Obrigação legal e uso pelo celular</td></tr>
-    </tbody>
-  </table>
+  <h3>Escolhas que importam para o Gabinete</h3>
+  <div class="cols">
+    <div><h4>Os dados não saem do governo</h4><p>Tudo fica na infraestrutura da SGDI. A inteligência artificial roda em servidores do próprio governo, e nenhum dado do cidadão é enviado a serviços comerciais.</p></div>
+    <div><h4>Sem pagar por usuário</h4><p>As peças centrais usam software livre. Ampliar o acesso a mais secretários não aumenta o custo de licenças.</p></div>
+    <div><h4>Funciona no celular, como aplicativo</h4><p>O painel é um aplicativo web instalável no celular (PWA): abre como aplicativo, avisa sobre alertas e não depende das lojas. Se um dia for preciso, pode virar aplicativo nativo.</p></div>
+    <div><h4>Acessível a todos</h4><p>Segue o padrão eMAG e as diretrizes WCAG 2.1 AA, com testes em leitores de tela, alto contraste e Libras nos conteúdos principais.</p></div>
   </div>
 </section>
 
-<!-- ================= 8 PAINÉIS ================= -->
+<!-- ================= 10 PAINÉIS ================= -->
 <section class="part" id="paineis" aria-labelledby="h-pain">
-  <div class="part-head"><span class="part-num" aria-hidden="true">8</span><h2 id="h-pain">Painéis e produtos</h2></div>
-  <p class="lede">Oito produtos, pensados para quem decide. Cada painel responde a uma pergunta que o Gabinete faz hoje e não consegue responder sem pedir relatório.</p>
+  <div class="part-head"><span class="part-num" aria-hidden="true">11</span><h2 id="h-pain">O que o Gabinete vai ver</h2></div>
+  <p class="lede">Oito produtos, cada um respondendo a uma pergunta que o Gabinete faz hoje e que ainda depende de pedir relatório.</p>
 
   <div class="mock">
-    <div class="screen" role="img" aria-label="Exemplo ilustrativo do Painel da Governadora na versão para computador, com indicadores, alertas e ranking de regiões">
+    <div class="screen" role="img" aria-label="Exemplo ilustrativo do Painel da Governadora no computador, com indicadores, alertas e regiões com maior pressão de serviço">
       <div class="bar"><b>Painel da Governadora</b><span>atualizado às 07h12 · dados fictícios</span></div>
       <div class="kpis">
         <div class="kpi hot"><span>Alertas ativos</span><b>3</b></div>
-        <div class="kpi"><span>Manifestações 24h</span><b>1.284</b></div>
-        <div class="kpi"><span>Respondidas no prazo</span><b>87%</b></div>
-        <div class="kpi"><span>Tom da conversa pública</span><b>−0,12</b></div>
+        <div class="kpi"><span>Manifestações nas últimas 24h</span><b>1.284</b></div>
+        <div class="kpi"><span>Respondidas a tempo</span><b>87%</b></div>
+        <div class="kpi"><span>Maior IRR do dia</span><b>0,62</b></div>
       </div>
       <div class="panes">
         <div class="pane">
-          <h5>Alertas do dia</h5>
-          <div class="alert-row"><span class="dot h"></span><span>Falta de água · Sol Nascente</span><span>+240%</span></div>
-          <div class="alert-row"><span class="dot m"></span><span>Fila de UPA · Ceilândia</span><span>+85%</span></div>
-          <div class="alert-row"><span class="dot m"></span><span>Linha 0.110 atrasada · Gama</span><span>+60%</span></div>
-          <div class="alert-row"><span class="dot l"></span><span>Iluminação · Samambaia</span><span>+30%</span></div>
+          <h5>Alertas do dia (IPS)</h5>
+          <div class="alert-row"><span class="dot h"></span><span>Falta de água · Sol Nascente</span><span>0,86</span></div>
+          <div class="alert-row"><span class="dot m"></span><span>Fila de UPA · Ceilândia</span><span>0,71</span></div>
+          <div class="alert-row"><span class="dot m"></span><span>Linha de ônibus atrasada · Gama</span><span>0,58</span></div>
+          <div class="alert-row"><span class="dot l"></span><span>Iluminação · Samambaia</span><span>0,41</span></div>
         </div>
         <div class="pane">
-          <h5>Pressão de serviço por RA</h5>
+          <h5>Pressão de serviço por região</h5>
           <svg viewBox="0 0 200 110" width="100%" aria-hidden="true">
             <g font-size="8.5" fill="#CFE0F0">
               <text x="0" y="12">Sol Nascente</text><rect x="70" y="4" width="120" height="10" rx="2" fill="#F26B4F"/>
@@ -754,229 +890,208 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
         </div>
       </div>
     </div>
-    <div class="phone" role="img" aria-label="Exemplo ilustrativo do briefing diário no celular">
+    <div class="phone" role="img" aria-label="Exemplo ilustrativo do resumo diário no celular">
       <h5>Bom dia, Governadora</h5>
-      <div class="card"><b>1 alerta alto</b><br>Falta de água no Sol Nascente desde ontem às 18h. CAESB acionada às 19h10.</div>
-      <div class="card"><b>Na imprensa</b><br>3 matérias sobre filas em UPAs. Tom negativo em alta.</div>
-      <div class="card"><b>Entregas da semana</b><br>2 obras no prazo, 1 com risco de atraso.</div>
-      <div class="card"><b>CLDF</b><br>Requerimento de informação sobre transporte em pauta hoje.</div>
+      <div class="card"><b>1 alerta alto</b><br>Falta de água no Sol Nascente desde ontem à noite. A CAESB já foi acionada.</div>
+      <div class="card"><b>Boato em circulação</b><br>Mensagem falsa sobre falta de vacinas. SECOM já tem o dado oficial para responder.</div>
+      <div class="card"><b>Na imprensa</b><br>Três matérias sobre filas em UPAs, com tom negativo em alta.</div>
+      <div class="card"><b>Obras</b><br>Duas obras em dia, uma com risco de atraso.</div>
     </div>
   </div>
-  <p class="note">Telas ilustrativas, com números fictícios. O desenho final será validado com o Gabinete em sessões de teste.</p>
+  <p class="note">Telas ilustrativas, com números fictícios. O desenho final será validado com o Gabinete.</p>
 
   <div class="table-wrap">
   <table>
     <thead><tr><th scope="col">Produto</th><th scope="col">Pergunta que responde</th><th scope="col">Quem usa</th><th scope="col">Formato</th></tr></thead>
     <tbody>
-      <tr><td><strong>Painel da Governadora</strong></td><td>O que exige minha atenção hoje?</td><td>Governadora</td><td>Celular, uma tela</td></tr>
+      <tr><td><strong>Painel da Governadora</strong></td><td>O que exige minha atenção hoje?</td><td>Governadora</td><td>Aplicativo no celular, uma tela</td></tr>
       <tr><td><strong>Painel da Casa Civil</strong></td><td>Quais órgãos estão travando e por quê?</td><td>Titular e assessores da Casa Civil</td><td>Web</td></tr>
       <tr><td><strong>Sala de Situação</strong></td><td>Como está a crise agora e quem está agindo?</td><td>Gabinete e secretários convocados</td><td>Telão e web</td></tr>
       <tr><td><strong>Radar do Cidadão</strong></td><td>O que a população está pedindo, onde e com que urgência?</td><td>Casa Civil, órgãos, CGDF</td><td>Web</td></tr>
-      <tr><td><strong>Radar de Pauta e Reputação</strong></td><td>Que tema pode virar crise nas próximas 48 horas?</td><td>Gabinete, SECOM</td><td>Web e alertas</td></tr>
-      <tr><td><strong>Monitor de Entregas</strong></td><td>As prioridades do governo estão no prazo?</td><td>Governadora, Casa Civil</td><td>Web</td></tr>
-      <tr><td><strong>Mapa das Regiões Administrativas</strong></td><td>Como está cada RA em serviços, demandas e indicadores?</td><td>Gabinete, administradores regionais</td><td>Mapa interativo</td></tr>
-      <tr><td><strong>Monitor Legislativo e de Controle</strong></td><td>O que CLDF, TCDF e MPDFT estão cobrando?</td><td>Casa Civil, assessoria parlamentar</td><td>Web e alertas</td></tr>
+      <tr><td><strong>Radar de Pauta, Reputação e Boatos</strong></td><td>Que tema pode virar crise, e há algum boato a esclarecer?</td><td>Gabinete, SECOM</td><td>Web e alertas</td></tr>
+      <tr><td><strong>Monitor de Entregas e Obras</strong></td><td>As prioridades do governo estão andando como previsto?</td><td>Governadora, Casa Civil</td><td>Web</td></tr>
+      <tr><td><strong>Mapa das Regiões Administrativas</strong></td><td>Como está cada região em serviços e demandas?</td><td>Gabinete, administradores regionais</td><td>Mapa interativo</td></tr>
+      <tr><td><strong>Monitor Legislativo e de Controle</strong></td><td>O que Câmara Legislativa, Tribunal de Contas e Ministério Público estão cobrando?</td><td>Casa Civil, assessoria parlamentar</td><td>Web e alertas</td></tr>
     </tbody>
   </table>
   </div>
 </section>
 
-<!-- ================= 9 RITO ================= -->
+<!-- ================= 11 RITO ================= -->
 <section class="part" id="rito" aria-labelledby="h-rito">
-  <div class="part-head"><span class="part-num" aria-hidden="true">9</span><h2 id="h-rito">O rito de dados no Gabinete</h2></div>
-  <p class="lede">Painel que ninguém abre não muda o governo. A institucionalização acontece quando consultar dados vira compromisso de agenda, com hora marcada, responsável e registro de decisão.</p>
+  <div class="part-head"><span class="part-num" aria-hidden="true">12</span><h2 id="h-rito">A rotina de dados no Gabinete</h2></div>
+  <p class="lede">Um painel que ninguém abre não muda nada. Os dados passam a fazer parte da cultura do Gabinete quando consultá-los vira compromisso de agenda, com hora marcada, responsável e registro do que foi decidido.</p>
 
   <div class="rito">
-    <div><div class="when">Todo dia, 7h30</div><div class="who">Governadora</div><p>Briefing no celular: alertas, entregas, pauta de imprensa e da CLDF. Leitura de cinco minutos.</p></div>
-    <div><div class="when">Todo dia, 8h30</div><div class="who">Titular da Casa Civil e assessores</div><p>Reunião de 15 minutos sobre os alertas: quem foi acionado, quem respondeu, o que escalar.</p></div>
-    <div><div class="when">Segunda-feira</div><div class="who">Gabinete e secretários convocados</div><p>Sala de Situação sobre os dois temas mais críticos da semana, sempre a partir do painel.</p></div>
-    <div><div class="when">Mensal</div><div class="who">Governadora e secretariado</div><p>Reunião de resultados: tendências, entregas, comparação entre RAs, decisões registradas.</p></div>
-    <div><div class="when">Trimestral</div><div class="who">Casa Civil e CGTIC</div><p>Revisão de indicadores, das fontes e da qualidade; publicação de dados abertos agregados.</p></div>
+    <div><div class="when">Todas as manhãs, 7h30</div><div class="who">Governadora</div><p>Resumo no celular com alertas, boatos, entregas e a pauta da imprensa e da Câmara Legislativa. Cinco minutos de leitura.</p></div>
+    <div><div class="when">Todas as manhãs, 8h30</div><div class="who">Titular da Casa Civil e assessores</div><p>Conversa rápida sobre os alertas: quem foi acionado, quem respondeu e o que precisa subir ao Gabinete.</p></div>
+    <div><div class="when">Toda semana</div><div class="who">Gabinete e secretários convocados</div><p>Sala de Situação sobre os temas mais sensíveis da semana, sempre a partir do painel.</p></div>
+    <div><div class="when">Todo mês</div><div class="who">Governadora e secretariado</div><p>Reunião de resultados: tendências, entregas, comparação entre regiões e decisões registradas.</p></div>
+    <div><div class="when">Periodicamente</div><div class="who">Casa Civil, CGTIC e comitê de ética</div><p>Revisão dos índices, das fontes e da qualidade dos dados, e publicação de dados abertos.</p></div>
   </div>
 
-  <h3>Protocolo de alerta</h3>
+  <h3>O que acontece quando um alerta dispara</h3>
   <div class="table-wrap">
   <table>
-    <thead><tr><th scope="col">Nível</th><th scope="col">Quando dispara</th><th scope="col">Quem é acionado</th><th scope="col">Prazo de resposta</th></tr></thead>
+    <thead><tr><th scope="col">Nível</th><th scope="col">Quando acontece</th><th scope="col">Quem é avisado</th><th scope="col">O que se espera</th></tr></thead>
     <tbody>
-      <tr><td><span class="chip risk">alto</span></td><td>Pico anômalo com tema grave (saúde, água, segurança) ou repercussão pública em alta</td><td>Titular do órgão, Casa Civil e Gabinete</td><td class="num">primeiro retorno em 2 h</td></tr>
-      <tr><td><span class="chip new">médio</span></td><td>Pico anômalo sem repercussão pública</td><td>Curador de negócio e gestor do serviço</td><td class="num">24 h</td></tr>
-      <tr><td><span class="chip info">observação</span></td><td>Tendência de alta em três dias seguidos</td><td>Núcleo de Dados, para análise</td><td class="num">relatório semanal</td></tr>
+      <tr><td><span class="chip risk">alto</span></td><td>IPS ou IRR a partir de 0,8, ou tema grave (saúde, água, segurança) com repercussão pública</td><td>Titular do órgão, Casa Civil e Gabinete</td><td>Resposta com prioridade máxima e acompanhamento direto da Casa Civil</td></tr>
+      <tr><td><span class="chip new">médio</span></td><td>IPS ou IRR entre 0,5 e 0,8</td><td>Curador de negócio e gestor do serviço</td><td>Resposta prioritária do órgão, registrada no painel</td></tr>
+      <tr><td><span class="chip info">observação</span></td><td>Tendência de alta que se repete por vários dias</td><td>Núcleo de Dados</td><td>Análise e registro no relatório semanal</td></tr>
     </tbody>
   </table>
   </div>
-  <p class="note">Prazos propostos para a minuta de decreto (Anexo A, art. 7º); devem ser validados com os órgãos prioritários.</p>
+  <p class="note">A urgência de cada nível será definida em portaria da Casa Civil, depois de conversa com os órgãos prioritários.</p>
 </section>
 
-<!-- ================= 10 PASSOS ================= -->
+<!-- ================= 12 PASSOS ================= -->
 <section class="part" id="passos" aria-labelledby="h-passos">
-  <div class="part-head"><span class="part-num" aria-hidden="true">10</span><h2 id="h-passos">Passo a passo de implantação</h2></div>
-  <p class="lede">Sete etapas em doze meses. Cada uma termina com um ato publicado, um produto em uso ou uma fonte conectada, para que o avanço seja visível ao Gabinete.</p>
-
-  <figure>
-    <svg viewBox="0 0 1040 330" role="img" aria-labelledby="gantt-t gantt-d" style="width:100%;height:auto">
-      <title id="gantt-t">Cronograma das etapas de implantação</title>
-      <desc id="gantt-d">Etapa 0 no mês 1; etapa 1 nos meses 1 a 3; etapa 2 nos meses 2 a 4; etapa 3 nos meses 3 a 6; etapa 4 nos meses 6 a 9; etapa 5 nos meses 9 a 12; etapa 6 contínua a partir do mês 12.</desc>
-      <g font-size="11.5" fill="#4A5568" text-anchor="middle">
-        <text x="290" y="18">jan</text><text x="350" y="18">fev</text><text x="410" y="18">mar</text><text x="470" y="18">abr</text><text x="530" y="18">mai</text><text x="590" y="18">jun</text><text x="650" y="18">jul</text><text x="710" y="18">ago</text><text x="770" y="18">set</text><text x="830" y="18">out</text><text x="890" y="18">nov</text><text x="950" y="18">dez</text><text x="1010" y="18">2028</text>
-      </g>
-      <g stroke="#E2E8F0">
-        <path d="M260 28 V318"/><path d="M380 28 V318"/><path d="M500 28 V318"/><path d="M620 28 V318"/><path d="M740 28 V318"/><path d="M860 28 V318"/><path d="M980 28 V318"/>
-      </g>
-      <g font-size="12.5" fill="#172133">
-        <text x="0" y="52">0 · Patrocínio e mandato</text>
-        <text x="0" y="94">1 · Base normativa</text>
-        <text x="0" y="136">2 · Fundação técnica</text>
-        <text x="0" y="178">3 · Primeiras fontes e piloto</text>
-        <text x="0" y="220">4 · Rede de sensores ampliada</text>
-        <text x="0" y="262">5 · Institucionalização</text>
-        <text x="0" y="304">6 · Escala e IA</text>
-      </g>
-      <rect x="260" y="38" width="60" height="20" rx="3" fill="#123B63"/>
-      <rect x="260" y="80" width="180" height="20" rx="3" fill="#123B63"/>
-      <rect x="320" y="122" width="180" height="20" rx="3" fill="#1E5A8C"/>
-      <rect x="380" y="164" width="240" height="20" rx="3" fill="#1E5A8C"/>
-      <rect x="620" y="206" width="180" height="20" rx="3" fill="#1E5A8C"/>
-      <rect x="800" y="248" width="180" height="20" rx="3" fill="#E9A800"/>
-      <rect x="980" y="290" width="60" height="20" rx="3" fill="#E9A800" opacity=".55"/>
-      <g fill="#E9A800"><path d="M440 76 l6 -8 l6 8 l-6 8z"/><path d="M620 160 l6 -8 l6 8 l-6 8z"/><path d="M980 244 l6 -8 l6 8 l-6 8z"/></g>
-    </svg>
-    <figcaption>Losangos marcam os marcos de decisão: base normativa publicada (mês 3), piloto do painel em uso diário (mês 6) e decreto publicado com rito consolidado (mês 12).</figcaption>
-  </figure>
+  <div class="part-head"><span class="part-num" aria-hidden="true">13</span><h2 id="h-passos">O caminho de implantação</h2></div>
+  <p class="lede">A implantação segue uma sequência lógica. Cada etapa termina com algo visível para o Gabinete: um ato publicado, uma fonte conectada ou um painel em uso.</p>
 
   <ol class="steps">
     <li class="step"><div class="n">0</div><div>
-      <h3>Patrocínio e mandato</h3><div class="when">Mês 1</div>
-      <p>Garantir que o projeto nasce no topo e com dono.</p>
+      <h3>Patrocínio e mandato</h3>
+      <p>Garantir que o projeto nasce no topo e com responsável.</p>
       <div class="deliv">
-        <div><b>Ações</b><ul><li>Apresentar este projeto à Governadora e obter o patrocínio formal.</li><li>Designar o curador de negócio da Casa Civil e o líder do Núcleo de Dados.</li><li>Levar a proposta à pauta do CGTIC.</li></ul></div>
-        <div><b>Entregas</b><ul><li>Despacho de patrocínio da Governadora.</li><li>Portaria da Casa Civil publicada (Anexo B).</li></ul></div>
+        <div><b>O que fazer</b><ul><li>Apresentar o projeto à Governadora e obter o patrocínio.</li><li>Designar o curador de dados da Casa Civil e o líder do Núcleo de Dados.</li><li>Levar a proposta ao CGTIC.</li></ul></div>
+        <div><b>O que fica pronto</b><ul><li>Despacho de patrocínio da Governadora.</li><li>Portaria da Casa Civil publicada (Anexo B).</li></ul></div>
       </div></div></li>
     <li class="step"><div class="n">1</div><div>
-      <h3>Base normativa</h3><div class="when">Meses 1 a 3</div>
+      <h3>Base normativa</h3>
       <p>Dar segurança jurídica para os dados começarem a chegar.</p>
       <div class="deliv">
-        <div><b>Ações</b><ul><li>Incluir a Casa de Dados no PDTIC da Casa Civil.</li><li>Aprovar resolução no CGTIC e portaria conjunta com a SGDI.</li><li>Elaborar o RIPD e classificar os modelos de IA (PGIA/DF).</li><li>Enviar a minuta de decreto à AJL e à PGDF.</li></ul></div>
-        <div><b>Entregas</b><ul><li>PDTIC atualizado, resolução e portaria conjunta publicadas.</li><li>RIPD v1 assinado com o encarregado.</li></ul></div>
+        <div><b>O que fazer</b><ul><li>Incluir a Casa de Dados no PDTIC da Casa Civil.</li><li>Aprovar a resolução no CGTIC e a portaria conjunta com a SGDI.</li><li>Instalar o Comitê de Ética e Governança de IA.</li><li>Elaborar o relatório de impacto e classificar os modelos de IA.</li><li>Enviar a minuta de decreto à AJL e à PGDF.</li></ul></div>
+        <div><b>O que fica pronto</b><ul><li>PDTIC atualizado, resolução e portaria conjunta publicadas.</li><li>Relatório de impacto assinado com o encarregado.</li></ul></div>
       </div></div></li>
     <li class="step"><div class="n">2</div><div>
-      <h3>Fundação técnica na SGDI</h3><div class="when">Meses 2 a 4</div>
-      <p>Montar o data lake dentro da infraestrutura corporativa.</p>
+      <h3>Fundação técnica na SGDI</h3>
+      <p>Montar o repositório de dados dentro da infraestrutura corporativa.</p>
       <div class="deliv">
-        <div><b>Ações</b><ul><li>Provisionar ambiente com a SGDI, com login único e perfis por órgão.</li><li>Implantar catálogo, controles de qualidade e redação de dados pessoais.</li><li>Fazer teste de carga e de segurança.</li></ul></div>
-        <div><b>Entregas</b><ul><li>Ambiente de produção homologado pela SGDI.</li><li>Catálogo com as primeiras fichas de fonte.</li></ul></div>
+        <div><b>O que fazer</b><ul><li>Preparar o ambiente com a SGDI, com login único e perfis por órgão.</li><li>Implantar o catálogo, os controles de qualidade e a proteção de dados pessoais.</li><li>Testar desempenho e segurança.</li></ul></div>
+        <div><b>O que fica pronto</b><ul><li>Ambiente aprovado pela SGDI.</li><li>Catálogo com as primeiras fichas de fonte.</li></ul></div>
       </div></div></li>
     <li class="step"><div class="n">3</div><div>
-      <h3>Primeiras fontes e piloto do painel</h3><div class="when">Meses 3 a 6</div>
-      <p>Mostrar valor cedo, com o que já está disponível.</p>
+      <h3>Primeiras fontes e piloto do painel</h3>
+      <p>Mostrar resultado cedo, com o que já está disponível.</p>
       <div class="deliv">
-        <div><b>Ações</b><ul><li>Conectar Ouvidoria, dados abertos do DF, IBGE e IPEDF.</li><li>Publicar o Painel da Governadora e o Radar do Cidadão em piloto.</li><li>Iniciar o briefing diário e a reunião das 8h30.</li></ul></div>
-        <div><b>Entregas</b><ul><li>Painel em uso diário pelo Gabinete.</li><li>Primeiros alertas emitidos e respondidos.</li></ul></div>
+        <div><b>O que fazer</b><ul><li>Conectar Ouvidoria, relatórios de ouvidoria, dados abertos do DF, IBGE e IPEDF.</li><li>Colocar em teste o Painel da Governadora e o Radar do Cidadão, já com o IPS.</li><li>Iniciar o resumo da manhã e a conversa das 8h30.</li></ul></div>
+        <div><b>O que fica pronto</b><ul><li>Painel em uso diário pelo Gabinete.</li><li>Primeiros alertas emitidos e respondidos.</li></ul></div>
       </div></div></li>
     <li class="step"><div class="n">4</div><div>
-      <h3>Rede de sensores ampliada</h3><div class="when">Meses 6 a 9</div>
-      <p>Trazer os órgãos prioritários e a conversa pública.</p>
+      <h3>Rede de sensores ampliada</h3>
+      <p>Trazer os órgãos prioritários e a conversa pública, seguindo a regra de ouro.</p>
       <div class="deliv">
-        <div><b>Ações</b><ul><li>Firmar termos com SES, SSP, SEEDF, SEMOB, CAESB e Economia.</li><li>Contratar o social listening e conectar imprensa, Trends e Waze.</li><li>Abrir a Sala de Situação semanal.</li></ul></div>
-        <div><b>Entregas</b><ul><li>Dez órgãos conectados.</li><li>Radar de Pauta e Reputação em operação.</li></ul></div>
+        <div><b>O que fazer</b><ul><li>Assinar termos com SES, SSP, SEEDF, SEMOB, CAESB, Obras, Terracap e Economia.</li><li>Conectar imprensa, buscas, Waze, avaliações públicas e YouTube.</li><li>Contratar a escuta de redes sociais, com relatório de impacto aprovado.</li><li>Abrir a Sala de Situação e a triagem de desinformação com a SECOM.</li></ul></div>
+        <div><b>O que fica pronto</b><ul><li>Órgãos prioritários conectados.</li><li>IRR e Radar de Pauta, Reputação e Boatos em funcionamento.</li></ul></div>
       </div></div></li>
     <li class="step"><div class="n">5</div><div>
-      <h3>Institucionalização</h3><div class="when">Meses 9 a 12</div>
-      <p>Tornar o uso permanente, independente de pessoas.</p>
+      <h3>Institucionalização</h3>
+      <p>Tornar o uso permanente, para que não dependa de pessoas específicas.</p>
       <div class="deliv">
-        <div><b>Ações</b><ul><li>Publicar o decreto do Sistema Casa de Dados.</li><li>Formar servidores com a Escola de Governo (EGOV).</li><li>Publicar o Plano de Dados Abertos da Casa Civil.</li></ul></div>
-        <div><b>Entregas</b><ul><li>Decreto publicado e rito consolidado.</li><li>Primeiro relatório anual de resultados.</li></ul></div>
+        <div><b>O que fazer</b><ul><li>Publicar o decreto do Sistema Casa de Dados.</li><li>Formar servidores com a Escola de Governo (EGOV).</li><li>Publicar o Plano de Dados Abertos e a metodologia dos índices.</li></ul></div>
+        <div><b>O que fica pronto</b><ul><li>Decreto publicado e rotina consolidada.</li><li>Primeiro relatório de transparência do comitê.</li></ul></div>
       </div></div></li>
     <li class="step"><div class="n">6</div><div>
-      <h3>Escala e inteligência artificial</h3><div class="when">A partir do mês 12</div>
-      <p>Passar de ver o que aconteceu para prever o que vai acontecer.</p>
+      <h3>Escala e inteligência artificial</h3>
+      <p>Passar de ver o que aconteceu para antecipar o que vai acontecer.</p>
       <div class="deliv">
-        <div><b>Ações</b><ul><li>Modelos de previsão de demanda por RA.</li><li>Assistente de consulta em linguagem natural para o Gabinete.</li><li>Provas de conceito com o Centro de Inteligência Artificial mantido pela FAPDF.</li></ul></div>
-        <div><b>Entregas</b><ul><li>Previsões em uso nas reuniões mensais.</li><li>Avaliação de impacto dos modelos de IA.</li></ul></div>
+        <div><b>O que fazer</b><ul><li>Previsão de demanda por região.</li><li>Consulta aos dados em linguagem natural para o Gabinete.</li><li>Experiências com o Centro de Inteligência Artificial mantido pela FAPDF.</li></ul></div>
+        <div><b>O que fica pronto</b><ul><li>Previsões em uso nas reuniões de resultados.</li><li>Avaliação de impacto dos modelos de IA.</li></ul></div>
       </div></div></li>
   </ol>
 </section>
 
-<!-- ================= 11 PESSOAS ================= -->
+<!-- ================= 13 PESSOAS ================= -->
 <section class="part" id="pessoas" aria-labelledby="h-pessoas">
-  <div class="part-head"><span class="part-num" aria-hidden="true">11</span><h2 id="h-pessoas">Pessoas e cultura</h2></div>
-  <p class="lede">Tecnologia resolve a metade mais fácil. A outra metade é gente: quem produz o dado, quem o interpreta e quem decide com ele.</p>
+  <div class="part-head"><span class="part-num" aria-hidden="true">14</span><h2 id="h-pessoas">Pessoas e cultura</h2></div>
+  <p class="lede">A tecnologia resolve a parte mais fácil. A outra parte depende de gente: quem produz o dado, quem o interpreta e quem decide com ele.</p>
   <div class="cols">
-    <div><h4>Núcleo de Inteligência de Dados</h4><p>Equipe enxuta na SUTEC: líder de dados, dois cientistas de dados, dois engenheiros de dados, um analista de visualização, um especialista em privacidade (com o encarregado) e um analista de negócio por eixo temático.</p></div>
-    <div><h4>Rede de curadores</h4><p>Um curador de negócio em cada órgão prioritário, conforme a PGDI/DF, responsável pela qualidade e pelo envio dos dados.</p></div>
-    <div><h4>Formação</h4><p>Trilhas com a Escola de Governo (EGOV): leitura de painéis para gestores, governança de dados para curadores e LGPD aplicada para todos.</p></div>
-    <div><h4>Embaixadores no Gabinete</h4><p>Um assessor de cada gabinete com formação aprofundada, que prepara as reuniões a partir dos painéis.</p></div>
+    <div><h4>Núcleo de Inteligência de Dados</h4><p>Uma equipe enxuta na SUTEC: um líder de dados, cientistas e engenheiros de dados, um especialista em visualização, um especialista em privacidade trabalhando com o encarregado e analistas que conhecem cada área de governo.</p></div>
+    <div><h4>Rede de curadores</h4><p>Em cada órgão prioritário, um curador responsável pela qualidade e pelo envio dos dados, como prevê a política distrital de dados.</p></div>
+    <div><h4>Formação</h4><p>Cursos com a Escola de Governo: leitura de painéis para gestores, governança de dados para curadores e LGPD na prática para todos.</p></div>
+    <div><h4>Parcerias</h4><p>Cooperação com IPEDF, UnB, IFB e CGDF para ciência de dados, sem custo de licença e com formação de quadros.</p></div>
+    <div><h4>Embaixadores no Gabinete</h4><p>Um assessor de cada gabinete com formação mais aprofundada, que prepara as reuniões a partir dos painéis.</p></div>
   </div>
 </section>
 
-<!-- ================= 12 CONTRATAÇÃO ================= -->
+<!-- ================= 14 CONTRATAÇÃO ================= -->
 <section class="part" id="contratacao" aria-labelledby="h-contr">
-  <div class="part-head"><span class="part-num" aria-hidden="true">12</span><h2 id="h-contr">Contratação e custos</h2></div>
-  <p class="lede">O modelo privilegia infraestrutura corporativa já existente, software livre e equipe própria. Gastos externos ficam concentrados em serviços especializados e no social listening.</p>
+  <div class="part-head"><span class="part-num" aria-hidden="true">15</span><h2 id="h-contr">Contratação e custos</h2></div>
+  <p class="lede">O projeto aproveita a infraestrutura que o governo já tem, usa software livre e conta com equipe própria. Os gastos externos ficam concentrados em serviços especializados e na escuta de redes sociais.</p>
   <div class="table-wrap">
   <table>
-    <thead><tr><th scope="col">Item</th><th scope="col">Caminho de contratação</th><th scope="col">Observação</th></tr></thead>
+    <thead><tr><th scope="col">Item</th><th scope="col">Como contratar</th><th scope="col">Observação</th></tr></thead>
     <tbody>
-      <tr><td>Infraestrutura (processamento, armazenamento, rede)</td><td>Serviço corporativo da SGDI</td><td>Sem aquisição própria de servidores (Dec. 48.900/2026, art. 13)</td></tr>
-      <tr><td>Desenvolvimento e sustentação dos painéis e pipelines</td><td>Equipe própria e, se necessário, serviços de TI por pregão (Lei 14.133)</td><td>Previsto no PDTIC; instrução submetida à SGDI</td></tr>
-      <tr><td>Social listening</td><td>Item próprio, com fornecedor substituível e teto anual</td><td>RIPD antes da contratação; dados agregados</td></tr>
-      <tr><td>Capacitação</td><td>EGOV e parcerias com universidades</td><td>Custo baixo, efeito alto na adoção</td></tr>
-      <tr><td>Provas de conceito de IA</td><td>Cooperação com o Centro de IA da FAPDF</td><td>Seguir o Guia de Contratações de IA da SGDI (PGIA/DF)</td></tr>
+      <tr><td>Infraestrutura (processamento, armazenamento, rede)</td><td>Serviço corporativo da SGDI</td><td>Sem compra própria de servidores (Decreto nº 48.900/2026)</td></tr>
+      <tr><td>Desenvolvimento e manutenção dos painéis</td><td>Equipe própria e, se necessário, serviços de TI por pregão (Lei 14.133)</td><td>Previsto no PDTIC; processo submetido à SGDI</td></tr>
+      <tr><td>Escuta de redes sociais</td><td>Contratação separada, com fornecedor substituível e teto anual</td><td>Relatório de impacto antes da contratação; só dados agregados</td></tr>
+      <tr><td>Licença do MongoDB, se adotado</td><td>Parecer jurídico sobre a licença SSPL; alternativas compatíveis em software livre</td><td>Evita dependência de fornecedor</td></tr>
+      <tr><td>Formação</td><td>EGOV e parcerias com universidades</td><td>Custo baixo e grande efeito na adoção</td></tr>
+      <tr><td>Experiências com IA</td><td>Cooperação com o Centro de IA da FAPDF</td><td>Segue o Guia de Contratações de IA da SGDI</td></tr>
     </tbody>
   </table>
   </div>
-  <p>Os valores serão estimados no Estudo Técnico Preliminar, a partir das tabelas de serviço da SGDI e de pesquisa de preços no PNCP. Este documento não apresenta valores para não antecipar números sem base.</p>
+  <p>Os valores serão estimados no Estudo Técnico Preliminar, a partir dos preços de serviço da SGDI e de pesquisa no PNCP. Preferimos não apresentar números antes de ter essa base.</p>
 </section>
 
-<!-- ================= 13 RISCOS ================= -->
+<!-- ================= 15 RISCOS ================= -->
 <section class="part" id="riscos" aria-labelledby="h-riscos">
-  <div class="part-head"><span class="part-num" aria-hidden="true">13</span><h2 id="h-riscos">Riscos</h2></div>
+  <div class="part-head"><span class="part-num" aria-hidden="true">16</span><h2 id="h-riscos">Riscos e como evitá-los</h2></div>
   <div class="table-wrap">
   <table>
-    <thead><tr><th scope="col">Risco</th><th scope="col">Probabilidade</th><th scope="col">Impacto</th><th scope="col">Mitigação</th></tr></thead>
+    <thead><tr><th scope="col">Risco</th><th scope="col">Chance</th><th scope="col">Impacto</th><th scope="col">Como evitar</th></tr></thead>
     <tbody>
-      <tr><td>Percepção de vigilância sobre a população ou sobre críticos</td><td><span class="chip new">média</span></td><td><span class="chip risk">alto</span></td><td>Linhas vermelhas no decreto, dados agregados, RIPD público, relatório anual de transparência</td></tr>
-      <tr><td>Órgãos atrasarem ou não enviarem dados</td><td><span class="chip risk">alta</span></td><td><span class="chip risk">alto</span></td><td>Patrocínio da Governadora, dever no decreto, termos com prazo, começar por dados já públicos</td></tr>
-      <tr><td>Conflito de papéis com a SGDI</td><td><span class="chip new">média</span></td><td><span class="chip new">médio</span></td><td>Portaria conjunta com papéis claros: infraestrutura na SGDI, uso e produtos na Casa Civil</td></tr>
-      <tr><td>Painel bonito e pouco usado</td><td><span class="chip new">média</span></td><td><span class="chip risk">alto</span></td><td>Rito com hora marcada, indicadores de uso, desenho validado com o Gabinete</td></tr>
-      <tr><td>Erros de leitura da IA (ironia, gírias, regionalismos)</td><td><span class="chip new">média</span></td><td><span class="chip new">médio</span></td><td>Rotulagem local, revisão humana dos alertas, métricas de acerto publicadas</td></tr>
-      <tr><td>Incidente de segurança ou vazamento</td><td><span class="chip ok">baixa</span></td><td><span class="chip risk">alto</span></td><td>Infraestrutura da SGDI, criptografia, menor privilégio, auditoria, plano de resposta a incidentes</td></tr>
-      <tr><td>Descontinuidade na troca de gestão</td><td><span class="chip new">média</span></td><td><span class="chip risk">alto</span></td><td>Decreto, equipe de carreira no núcleo, documentação e dados abertos de retorno</td></tr>
+      <tr><td>A sociedade enxergar o projeto como vigilância</td><td><span class="chip new">média</span></td><td><span class="chip risk">alto</span></td><td>Linhas vermelhas no decreto, dados agregados, relatório de impacto público, comitê com membro externo e relatório de transparência</td></tr>
+      <tr><td>Uso eleitoral ou partidário dos dados</td><td><span class="chip ok">baixa</span></td><td><span class="chip risk">alto</span></td><td>Vedação expressa no decreto, perfis de acesso restritos, registro de todos os acessos e auditoria da CGDF</td></tr>
+      <tr><td>Órgãos não enviarem dados</td><td><span class="chip risk">alta</span></td><td><span class="chip risk">alto</span></td><td>Patrocínio da Governadora, dever previsto no decreto, termos de compartilhamento e início pelos dados já públicos</td></tr>
+      <tr><td>Confusão de papéis com a SGDI</td><td><span class="chip new">média</span></td><td><span class="chip new">médio</span></td><td>Portaria conjunta: infraestrutura com a SGDI; uso e produtos com a Casa Civil</td></tr>
+      <tr><td>Painel bonito, mas pouco usado</td><td><span class="chip new">média</span></td><td><span class="chip risk">alto</span></td><td>Rotina com hora marcada, medição de uso e desenho validado com o Gabinete</td></tr>
+      <tr><td>A IA interpretar mal ironias, gírias e regionalismos</td><td><span class="chip new">média</span></td><td><span class="chip new">médio</span></td><td>Revisão humana dos alertas, treinamento com exemplos locais e taxa de acerto publicada</td></tr>
+      <tr><td>Tratar crítica legítima como boato</td><td><span class="chip new">média</span></td><td><span class="chip risk">alto</span></td><td>Triagem só com checagem independente, revisão de servidor e regra de nunca pedir remoção</td></tr>
+      <tr><td>Custo das ferramentas de redes sociais crescer</td><td><span class="chip new">média</span></td><td><span class="chip new">médio</span></td><td>Prioridade para canais próprios e fontes gratuitas, teto de gasto e fornecedor substituível</td></tr>
+      <tr><td>Vazamento ou incidente de segurança</td><td><span class="chip ok">baixa</span></td><td><span class="chip risk">alto</span></td><td>Infraestrutura da SGDI, criptografia, acesso mínimo necessário, auditoria e plano de resposta a incidentes</td></tr>
+      <tr><td>Descontinuidade numa troca de gestão</td><td><span class="chip new">média</span></td><td><span class="chip risk">alto</span></td><td>Decreto, equipe de carreira no núcleo, documentação e dados abertos de retorno</td></tr>
     </tbody>
   </table>
   </div>
 </section>
 
-<!-- ================= 14 INDICADORES ================= -->
+<!-- ================= 16 INDICADORES ================= -->
 <section class="part" id="indicadores" aria-labelledby="h-ind">
-  <div class="part-head"><span class="part-num" aria-hidden="true">14</span><h2 id="h-ind">Indicadores de sucesso</h2></div>
-  <p class="lede">Medimos a institucionalização pelo uso e pelo efeito, não pela quantidade de painéis.</p>
+  <div class="part-head"><span class="part-num" aria-hidden="true">17</span><h2 id="h-ind">Como saberemos que deu certo</h2></div>
+  <p class="lede">O sucesso não se mede pela quantidade de painéis, mas pelo uso que o Gabinete faz deles e pelo efeito nos serviços.</p>
   <div class="table-wrap">
   <table>
-    <thead><tr><th scope="col">Indicador</th><th scope="col">Como se mede</th><th scope="col">Meta em 12 meses</th></tr></thead>
+    <thead><tr><th scope="col">O que medimos</th><th scope="col">Como</th><th scope="col">Meta</th></tr></thead>
     <tbody>
-      <tr><td>Uso pelo Gabinete</td><td>Dias úteis com briefing aberto pela Governadora</td><td class="num">≥ 80%</td></tr>
-      <tr><td>Reuniões orientadas por dados</td><td>Reuniões do Gabinete iniciadas pelo painel</td><td class="num">≥ 70%</td></tr>
-      <tr><td>Velocidade de resposta</td><td>Tempo mediano entre alerta alto e primeiro retorno do órgão</td><td class="num">≤ 2 h</td></tr>
-      <tr><td>Antecipação</td><td>Crises detectadas pela plataforma antes da imprensa</td><td class="num">≥ 60%</td></tr>
-      <tr><td>Cobertura</td><td>Órgãos prioritários com dados atualizados no prazo</td><td class="num">≥ 20 fontes</td></tr>
-      <tr><td>Qualidade</td><td>Fontes com ficha completa e testes de qualidade aprovados</td><td class="num">≥ 90%</td></tr>
-      <tr><td>Efeito no serviço</td><td>Manifestações respondidas no prazo nos temas alertados</td><td class="num">+15 p.p.</td></tr>
-      <tr><td>Transparência</td><td>Conjuntos agregados publicados como dados abertos</td><td class="num">≥ 10</td></tr>
+      <tr><td>Uso pelo Gabinete</td><td>Dias úteis em que a Governadora abriu o resumo da manhã</td><td>Pelo menos 80%</td></tr>
+      <tr><td>Reuniões guiadas por dados</td><td>Reuniões do Gabinete que começam pelo painel</td><td>Pelo menos 70%</td></tr>
+      <tr><td>Agilidade</td><td>Tempo entre um alerta alto e a primeira resposta do órgão</td><td>Redução contínua</td></tr>
+      <tr><td>Antecipação</td><td>Crises percebidas pela plataforma antes da imprensa</td><td>A maioria delas</td></tr>
+      <tr><td>Cobertura</td><td>Fontes atualizadas com regularidade</td><td>Todos os órgãos prioritários</td></tr>
+      <tr><td>Qualidade</td><td>Fontes com ficha completa e testes de qualidade aprovados</td><td>Pelo menos 90%</td></tr>
+      <tr><td>Efeito no serviço</td><td>Manifestações respondidas a tempo nos temas que geraram alerta</td><td>Aumento consistente</td></tr>
+      <tr><td>Confiança</td><td>Acertos dos modelos de tema e tom, verificados por servidores</td><td>Pelo menos 80% por categoria</td></tr>
+      <tr><td>Transparência</td><td>Conjuntos agregados publicados como dados abertos</td><td>Pelo menos 10</td></tr>
     </tbody>
   </table>
   </div>
-  <p class="note">Metas iniciais propostas; a linha de base será medida nos três primeiros meses.</p>
+  <p class="note">Metas iniciais, a ajustar depois da primeira medição.</p>
 </section>
 
-<!-- ================= 15 90 DIAS ================= -->
-<section class="part" id="noventa" aria-labelledby="h-90">
-  <div class="part-head"><span class="part-num" aria-hidden="true">15</span><h2 id="h-90">Próximos 90 dias</h2></div>
-  <div class="cols">
-    <div><h4>Até 30 dias</h4><ul class="check"><li>Apresentar o projeto à Governadora e obter o patrocínio.</li><li>Publicar a portaria da Casa Civil (Anexo B).</li><li>Designar líder do Núcleo de Dados e curador de negócio.</li><li>Incluir o projeto no PDTIC da Casa Civil.</li></ul></div>
-    <div><h4>Até 60 dias</h4><ul class="check"><li>Aprovar resolução no CGTIC e portaria conjunta com a SGDI.</li><li>Concluir o RIPD v1 com o encarregado.</li><li>Firmar o termo com a CGDF para os dados da Ouvidoria.</li><li>Provisionar o ambiente na SGDI.</li></ul></div>
-    <div><h4>Até 90 dias</h4><ul class="check"><li>Ingerir Ouvidoria, dados abertos do DF, IBGE e IPEDF.</li><li>Colocar o Painel da Governadora em piloto.</li><li>Iniciar o briefing diário e a reunião das 8h30.</li><li>Enviar a minuta de decreto à AJL e à PGDF.</li></ul></div>
-  </div>
+<!-- ================= 17 DECISÕES ================= -->
+<section class="part" id="decisoes" aria-labelledby="h-dec">
+  <div class="part-head"><span class="part-num" aria-hidden="true">18</span><h2 id="h-dec">Decisões que dependem do Gabinete</h2></div>
+  <p class="lede">Algumas escolhas não são técnicas e precisam da palavra da Governadora ou do titular da Casa Civil.</p>
+  <ul class="check">
+    <li>Patrocinar o projeto e adotar o resumo da manhã como rotina do Gabinete.</li>
+    <li>Indicar formalmente o encarregado de dados responsável pela Casa de Dados.</li>
+    <li>Aprovar a composição do Comitê de Ética e Governança de IA, incluindo o membro externo.</li>
+    <li>Definir o teto anual de gasto com a escuta de redes sociais.</li>
+    <li>Escolher os órgãos prioritários que serão convidados primeiro.</li>
+    <li>Autorizar o envio da minuta de decreto à AJL e à PGDF.</li>
+  </ul>
 </section>
 
 <!-- ================= ANEXO A ================= -->
@@ -984,75 +1099,103 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   <div class="part-head"><span class="part-num" aria-hidden="true">A</span><h2 id="h-aa">Minuta de decreto</h2></div>
   <p class="note">Proposta técnica para análise da Assessoria Jurídico-Legislativa e da Procuradoria-Geral do DF. Não tramitar sem parecer jurídico.</p>
   <div class="minuta">
-    <p class="titulo">DECRETO Nº ____, DE ____ DE __________ DE 2027</p>
+    <p class="titulo">DECRETO Nº ____, DE ____ DE __________ DE ____</p>
     <p class="ementa">Institui o Sistema de Inteligência Governamental do Distrito Federal – Casa de Dados, no âmbito da Casa Civil, e dá outras providências.</p>
     <p>A GOVERNADORA DO DISTRITO FEDERAL, no uso das atribuições que lhe confere o artigo 100, incisos VII, X e XXVI, da Lei Orgânica do Distrito Federal, e tendo em vista o disposto nos Decretos nº 48.900, nº 48.901 e nº 48.902, de 3 de julho de 2026, DECRETA:</p>
 
     <p class="cap">CAPÍTULO I – DISPOSIÇÕES GERAIS</p>
     <p><strong>Art. 1º</strong> Fica instituído o Sistema de Inteligência Governamental do Distrito Federal – Casa de Dados, coordenado pela Casa Civil, destinado a subsidiar a tomada de decisão estratégica do Governo do Distrito Federal por meio da integração, análise e visualização de dados.</p>
-    <p>Parágrafo único. A Casa de Dados constitui solução corporativa integrada ao Ecossistema de Dados da SGDI, nos termos do art. 14 do Decreto nº 48.900, de 2026, e observa a Política de Governança de Dados e Informação do Distrito Federal – PGDI/DF.</p>
+    <p>Parágrafo único. A Casa de Dados constitui solução corporativa integrada ao Ecossistema de Dados de que trata o art. 14 do Decreto nº 48.900, de 2026, mantido pela Secretaria de Estado de Governança Digital e Integração, e observa a Política de Governança de Dados e Informação do Distrito Federal – PGDI/DF.</p>
     <p><strong>Art. 2º</strong> São finalidades da Casa de Dados:</p>
     <p class="inc">I – identificar demandas e necessidades da população por tema e por Região Administrativa;</p>
     <p class="inc">II – detectar precocemente falhas na prestação de serviços públicos e situações com potencial de crise;</p>
     <p class="inc">III – monitorar a execução das prioridades de governo;</p>
-    <p class="inc">IV – apoiar a articulação entre órgãos e entidades na resposta às demandas identificadas; e</p>
-    <p class="inc">V – promover a transparência mediante a publicação de dados agregados em formato aberto.</p>
+    <p class="inc">IV – apoiar a articulação entre órgãos e entidades na resposta às demandas identificadas;</p>
+    <p class="inc">V – apoiar a comunicação pública com informação oficial diante de conteúdos falsos sobre serviços públicos; e</p>
+    <p class="inc">VI – promover a transparência mediante a publicação de dados agregados em formato aberto.</p>
     <p><strong>Art. 3º</strong> No âmbito da Casa de Dados, é vedado:</p>
     <p class="inc">I – o perfilamento de pessoas naturais ou a associação de opiniões, críticas ou manifestações a indivíduos identificados ou identificáveis;</p>
     <p class="inc">II – o monitoramento individualizado de cidadãos, jornalistas, agentes políticos ou organizações da sociedade civil;</p>
-    <p class="inc">III – o uso de reconhecimento facial ou de outros dados biométricos;</p>
-    <p class="inc">IV – a coleta de conteúdo de comunicações privadas ou o uso de perfis falsos; e</p>
-    <p class="inc">V – a adoção de decisão com efeito sobre pessoa natural baseada exclusivamente em tratamento automatizado.</p>
+    <p class="inc">III – o tratamento de dados com finalidade eleitoral ou partidária;</p>
+    <p class="inc">IV – o uso de reconhecimento facial ou de outros dados biométricos;</p>
+    <p class="inc">V – a coleta de conteúdo de comunicações privadas ou de grupos fechados, e o uso de perfis falsos;</p>
+    <p class="inc">VI – a solicitação de remoção de conteúdo ou a identificação de autores a partir da triagem de desinformação; e</p>
+    <p class="inc">VII – a adoção de decisão com efeito sobre pessoa natural baseada exclusivamente em tratamento automatizado.</p>
+    <p>Parágrafo único. Os dados que possam revelar opinião política serão tratados como dados pessoais sensíveis, nos termos do art. 11 da Lei nº 13.709, de 14 de agosto de 2018, e utilizados exclusivamente de forma agregada.</p>
 
     <p class="cap">CAPÍTULO II – DA DISPONIBILIZAÇÃO DE DADOS</p>
-    <p><strong>Art. 4º</strong> Os órgãos e entidades da administração direta, autárquica e fundacional disponibilizarão à Casa Civil, por meio do Ecossistema de Dados da SGDI, os conjuntos de dados constantes do Catálogo Mínimo de Dados, a ser aprovado por portaria da Casa Civil, ouvida a Comissão de Curadores de Dados.</p>
-    <p>§ 1º A disponibilização observará a finalidade definida no art. 2º, as hipóteses dos arts. 7º, inciso III, 23 e 26 da Lei nº 13.709, de 14 de agosto de 2018, e os princípios de necessidade e minimização.</p>
-    <p>§ 2º Cada conjunto de dados será objeto de termo de compartilhamento, que indicará finalidade, base legal, periodicidade, nível de agregação, curadores responsáveis e prazo de retenção.</p>
+    <p><strong>Art. 4º</strong> Os órgãos e entidades da administração direta, autárquica e fundacional disponibilizarão à Casa Civil, por meio do Ecossistema de Dados, os conjuntos de dados constantes do Catálogo Mínimo de Dados, a ser aprovado por portaria da Casa Civil, ouvida a Comissão de Curadores de Dados.</p>
+    <p>§ 1º A disponibilização observará as finalidades do art. 2º, as hipóteses dos arts. 7º, inciso III, 23 e 26 da Lei nº 13.709, de 2018, e os princípios de necessidade e minimização.</p>
+    <p>§ 2º Cada conjunto de dados será objeto de termo de compartilhamento, que indicará finalidade, base legal, periodicidade, nível de agregação, curadores responsáveis e tempo de guarda.</p>
     <p>§ 3º As empresas públicas e sociedades de economia mista poderão aderir à Casa de Dados mediante acordo de cooperação técnica.</p>
-    <p><strong>Art. 5º</strong> Os dados pessoais recebidos serão pseudonimizados antes de sua utilização analítica, e os painéis executivos apresentarão exclusivamente informações agregadas.</p>
+    <p><strong>Art. 5º</strong> Os dados pessoais recebidos serão pseudonimizados antes de sua utilização analítica, o conteúdo bruto obtido em fontes abertas da internet será descartado após a geração dos indicadores agregados, e os painéis apresentarão exclusivamente informações agregadas.</p>
 
     <p class="cap">CAPÍTULO III – DA GOVERNANÇA</p>
     <p><strong>Art. 6º</strong> Compete:</p>
     <p class="inc">I – à Casa Civil, coordenar a Casa de Dados, definir seus produtos e regras de uso e exercer a curadoria de dados de negócio do sistema;</p>
     <p class="inc">II – à Secretaria de Estado de Governança Digital e Integração, exercer a curadoria técnica e operacional, prover a infraestrutura e viabilizar as integrações; e</p>
-    <p class="inc">III – aos órgãos e entidades, assegurar a qualidade, a tempestividade e os metadados dos dados disponibilizados, por meio de seus curadores.</p>
-    <p><strong>Art. 7º</strong> Os alertas emitidos pela Casa de Dados serão encaminhados ao órgão responsável, que apresentará primeiro retorno no prazo de duas horas, para alertas de nível alto, e de vinte e quatro horas, para alertas de nível médio.</p>
-    <p><strong>Art. 8º</strong> A Casa Civil manterá rito periódico de informação ao Gabinete da Governadora, com painel diário, sala de situação e reunião mensal de resultados, na forma de portaria.</p>
+    <p class="inc">III – aos órgãos e entidades, assegurar a qualidade, a tempestividade e a descrição dos dados disponibilizados, por meio de seus curadores.</p>
+    <p><strong>Art. 7º</strong> Fica instituído o Comitê de Ética e Governança de Inteligência Artificial da Casa de Dados, com a atribuição de revisar os modelos utilizados, aprovar a lista de fontes abertas da internet e publicar relatório periódico de transparência, na forma de portaria da Casa Civil.</p>
+    <p><strong>Art. 8º</strong> Os alertas emitidos pela Casa de Dados serão encaminhados ao órgão responsável, que os atenderá com a urgência correspondente ao nível do alerta, conforme portaria da Casa Civil.</p>
+    <p><strong>Art. 9º</strong> A Casa Civil manterá rotina de informação ao Gabinete da Governadora, com resumo diário, sala de situação e reunião de resultados, na forma de portaria.</p>
 
     <p class="cap">CAPÍTULO IV – DA TRANSPARÊNCIA, DA INTELIGÊNCIA ARTIFICIAL E DA SEGURANÇA</p>
-    <p><strong>Art. 9º</strong> A Casa Civil publicará, em formato aberto, indicadores agregados e a metodologia dos índices utilizados, nos termos do Decreto nº 38.354, de 24 de julho de 2017.</p>
-    <p><strong>Art. 10.</strong> Os sistemas de inteligência artificial utilizados na Casa de Dados serão classificados quanto ao risco e submetidos à supervisão humana, nos termos do Decreto nº 48.901, de 2026.</p>
-    <p><strong>Art. 11.</strong> O tratamento de dados no âmbito da Casa de Dados será precedido de relatório de impacto à proteção de dados pessoais e observará a política de segurança da informação do Distrito Federal.</p>
+    <p><strong>Art. 10.</strong> A Casa Civil publicará, em formato aberto, indicadores agregados, a lista de fontes e a metodologia dos índices utilizados, nos termos do Decreto nº 38.354, de 24 de julho de 2017.</p>
+    <p><strong>Art. 11.</strong> Os sistemas de inteligência artificial utilizados na Casa de Dados serão classificados quanto ao risco e submetidos à supervisão humana, nos termos do Decreto nº 48.901, de 2026.</p>
+    <p><strong>Art. 12.</strong> O tratamento de dados no âmbito da Casa de Dados será precedido de relatório de impacto à proteção de dados pessoais e observará a política de segurança da informação do Distrito Federal.</p>
 
     <p class="cap">CAPÍTULO V – DISPOSIÇÕES FINAIS</p>
-    <p><strong>Art. 12.</strong> A Casa Civil poderá expedir normas complementares para a execução deste Decreto.</p>
-    <p><strong>Art. 13.</strong> Este Decreto entra em vigor na data de sua publicação.</p>
+    <p><strong>Art. 13.</strong> A Casa Civil poderá expedir normas complementares para a execução deste Decreto.</p>
+    <p><strong>Art. 14.</strong> Este Decreto entra em vigor na data de sua publicação.</p>
   </div>
 </section>
 
 <!-- ================= ANEXO B ================= -->
 <section class="part" id="anexo-b" aria-labelledby="h-ab">
   <div class="part-head"><span class="part-num" aria-hidden="true">B</span><h2 id="h-ab">Minuta de portaria da Casa Civil</h2></div>
-  <p class="note">Ato de competência do titular da Casa Civil, que permite iniciar o projeto antes do decreto.</p>
+  <p class="note">Ato de competência do titular da Casa Civil, que permite começar o trabalho antes do decreto.</p>
   <div class="minuta">
-    <p class="titulo">PORTARIA Nº ____, DE ____ DE __________ DE 2027</p>
-    <p class="ementa">Institui o Núcleo de Inteligência de Dados e o rito de dados no âmbito da Casa Civil do Distrito Federal.</p>
+    <p class="titulo">PORTARIA Nº ____, DE ____ DE __________ DE ____</p>
+    <p class="ementa">Institui o Núcleo de Inteligência de Dados e a rotina de dados no âmbito da Casa Civil do Distrito Federal.</p>
     <p>O(A) TITULAR DA CASA CIVIL DO DISTRITO FEDERAL, no uso de suas atribuições, e considerando o disposto no Decreto nº 48.902, de 3 de julho de 2026, RESOLVE:</p>
     <p><strong>Art. 1º</strong> Fica instituído o Núcleo de Inteligência de Dados, vinculado à Subsecretaria de Tecnologia da Informação, com a finalidade de planejar, desenvolver e operar os produtos de dados da Casa Civil.</p>
     <p><strong>Art. 2º</strong> Fica designado(a) ______________________ como Curador(a) de Dados de Negócio da Casa Civil, nos termos do art. 5º, § 3º, do Decreto nº 48.902, de 2026.</p>
-    <p><strong>Art. 3º</strong> Fica instituído o rito de dados da Casa Civil, composto por:</p>
-    <p class="inc">I – briefing diário ao Gabinete da Governadora;</p>
+    <p><strong>Art. 3º</strong> Fica instituída a rotina de dados da Casa Civil, composta por:</p>
+    <p class="inc">I – resumo diário ao Gabinete da Governadora;</p>
     <p class="inc">II – reunião diária de acompanhamento de alertas;</p>
     <p class="inc">III – sala de situação semanal; e</p>
     <p class="inc">IV – reunião mensal de resultados.</p>
-    <p><strong>Art. 4º</strong> O Núcleo de Inteligência de Dados elaborará, em sessenta dias, a proposta de Catálogo Mínimo de Dados e o relatório de impacto à proteção de dados pessoais, em conjunto com o encarregado.</p>
+    <p><strong>Art. 4º</strong> O Núcleo de Inteligência de Dados elaborará, em conjunto com o encarregado pelo tratamento de dados pessoais, a proposta de Catálogo Mínimo de Dados, o relatório de impacto à proteção de dados pessoais e a metodologia dos índices de pressão de serviço e de risco reputacional.</p>
     <p><strong>Art. 5º</strong> Esta Portaria entra em vigor na data de sua publicação.</p>
   </div>
 </section>
 
 <!-- ================= ANEXO C ================= -->
 <section class="part" id="anexo-c" aria-labelledby="h-ac">
-  <div class="part-head"><span class="part-num" aria-hidden="true">C</span><h2 id="h-ac">Referências normativas</h2></div>
+  <div class="part-head"><span class="part-num" aria-hidden="true">C</span><h2 id="h-ac">Ficha técnica</h2></div>
+  <p>Para as equipes técnicas da Casa Civil e da SGDI. As escolhas seguem os padrões que a SGDI definir para o Ecossistema de Dados.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">Camada</th><th scope="col">Componentes propostos</th><th scope="col">Por quê</th></tr></thead>
+    <tbody>
+      <tr><td>Infraestrutura</td><td>Datacenter e rede corporativos da SGDI (GDFNet), Kubernetes</td><td>Exigência dos Decretos nº 48.900 e 48.902/2026; soberania e segurança</td></tr>
+      <tr><td>Orquestração e entrada de dados</td><td>Dagster ou Airflow, conectores em Python, fila de eventos leve (Redpanda ou NATS)</td><td>Software livre e testável</td></tr>
+      <tr><td>Armazenamento</td><td>Armazenamento de objetos (compatível com S3), MongoDB para documentos (com FerretDB ou Percona como alternativas), PostgreSQL com PostGIS para análises e mapas, Valkey como cache</td><td>Cada banco no que faz melhor; custo previsível</td></tr>
+      <tr><td>Busca</td><td>OpenSearch para texto e pgvector para busca por significado</td><td>Encontrar manifestações parecidas rapidamente</td></tr>
+      <tr><td>Proteção de dados pessoais</td><td>Microsoft Presidio adaptado ao português (CPF, CNPJ, telefone, e-mail, endereço) e regras próprias</td><td>Apagar dados pessoais na entrada</td></tr>
+      <tr><td>Inteligência artificial</td><td>Modelos BERTimbau e XLM-R para tema e tom, BERTopic, modelo aberto local para resumos, MLflow para controle de versões dos modelos</td><td>Dado do cidadão não sai do governo</td></tr>
+      <tr><td>Qualidade e catálogo</td><td>dbt, testes de qualidade, OpenMetadata</td><td>Saber de onde veio cada número</td></tr>
+      <tr><td>Visualização</td><td>Painel executivo próprio em PWA (React e MapLibre) e Superset ou Metabase para análises</td><td>Experiência feita para o Gabinete, sem licença por usuário</td></tr>
+      <tr><td>Identidade e segurança</td><td>Keycloak com login gov.br/GDF, perfis por órgão, autenticação em dois fatores, Vault para segredos, registro de acessos</td><td>Política de Segurança da Informação do DF</td></tr>
+      <tr><td>Acessibilidade</td><td>eMAG e WCAG 2.1 AA, testes com leitores de tela, alto contraste, Libras</td><td>Obrigação legal e uso no celular</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<!-- ================= ANEXO D ================= -->
+<section class="part" id="anexo-d" aria-labelledby="h-ad">
+  <div class="part-head"><span class="part-num" aria-hidden="true">D</span><h2 id="h-ad">Referências normativas</h2></div>
   <ul>
     <li><a href="https://www.sinj.df.gov.br/sinj/Norma/0d0a2557a4934129a2c04b54b424ce4b/Decreto_48900_03_07_2026.html">Decreto nº 48.900, de 3 de julho de 2026</a>: Política de Governança de TIC, CGTIC, PDTIC, datacenter oficial e GDFNet.</li>
     <li><a href="https://www.sinj.df.gov.br/sinj/Norma/2c3aea13e3b14bf6bc81721d8278a586/Decreto_48901_03_07_2026.html">Decreto nº 48.901, de 3 de julho de 2026</a>: Política de Governança de Inteligência Artificial (PGIA/DF).</li>
@@ -1061,12 +1204,12 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
     <li><a href="https://www.sinj.df.gov.br/sinj/Norma/2a90db6875624a65936a47e18e1c337b/Decreto_38354_24_07_2017.html">Decreto nº 38.354, de 24 de julho de 2017</a>: Política de Dados Abertos do DF.</li>
     <li>Decreto nº 45.771, de 8 de maio de 2024: aplicação da LGPD no Distrito Federal.</li>
     <li>Lei distrital nº 4.990/2012 e Decreto nº 34.276/2013: acesso à informação no DF.</li>
-    <li>Lei distrital nº 4.896/2012, Decretos nº 36.462/2015 e nº 39.723/2019: Sistema de Gestão de Ouvidoria.</li>
+    <li>Lei distrital nº 4.896/2012 e Decretos nº 36.462/2015 e nº 39.723/2019: Sistema de Gestão de Ouvidoria.</li>
     <li>Decreto nº 39.736/2019: Política de Governança Pública e Compliance.</li>
-    <li>Leis federais nº 13.709/2018 (LGPD), 12.527/2011 (LAI), 12.965/2014 (Marco Civil), 14.133/2021 (Licitações) e 14.129/2021 (Governo Digital).</li>
+    <li>Leis federais nº 13.709/2018 (LGPD), 12.527/2011 (LAI), 12.965/2014 (Marco Civil), 9.504/1997 (Eleições), 14.133/2021 (Licitações) e 14.129/2021 (Governo Digital).</li>
   </ul>
   <footer class="doc">
-    <p>Casa de Dados · Projeto executivo · versão para validação interna, dezembro de 2026. Elaborado pela Subsecretaria de Tecnologia da Informação da Casa Civil. Documento de trabalho: não substitui atos publicados no DODF.</p>
+    <p>Casa de Dados · Projeto executivo · versão para validação interna. Elaborado pela Subsecretaria de Tecnologia da Informação da Casa Civil. Documento de trabalho: não substitui atos publicados no DODF.</p>
   </footer>
 </section>
 
