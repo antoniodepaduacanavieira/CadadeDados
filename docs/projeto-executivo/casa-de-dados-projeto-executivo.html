@@ -209,6 +209,80 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
 @media (max-width:760px){.chain{grid-template-columns:1fr}.chain li:first-child{border-radius:6px 6px 0 0}.chain li:last-child{border-radius:0 0 6px 6px}}
 @media print{.chain li{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 
+
+/* ---------- Capa: fluxo animado ---------- */
+.cover-flow{margin:1.4rem 0 0;max-width:62rem}
+.cover-flow svg{width:100%;height:auto;display:block}
+.cover-flow .m{display:none}
+.cover-flow figcaption{font-family:var(--sans);font-size:.85rem;color:#BFD3E8;margin-top:.6rem;max-width:none}
+.flow{stroke-dasharray:6 8;animation:flow 1.4s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-28}}
+.ping{transform-box:fill-box;transform-origin:center;animation:ping 2.2s ease-out infinite}
+@keyframes ping{0%{transform:scale(1);opacity:.9}100%{transform:scale(3.2);opacity:0}}
+.grow{transform-box:fill-box;transform-origin:50% 100%;animation:grow 2.8s ease-in-out infinite alternate}
+@keyframes grow{from{transform:scaleY(.5)}to{transform:scaleY(1)}}
+@media (prefers-reduced-motion:reduce){.flow,.ping,.grow{animation:none}.flow{stroke-dasharray:none}.ping{display:none}}
+@media (max-width:640px){.cover-flow .d{display:none}.cover-flow .m{display:block;max-width:24rem}}
+
+/* ---------- Infográficos ---------- */
+.ico{width:1.4rem;height:1.4rem;flex:0 0 auto;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.gains{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1.1rem;margin:1.2rem 0;max-width:var(--wide)}
+.gain{border-top:3px solid var(--planalto);padding:1rem 0 0}
+.gain .ic{width:3rem;height:3rem;border-radius:50%;background:var(--ceu);color:var(--planalto);display:grid;place-items:center;margin-bottom:.7rem}
+.gain:nth-child(2){border-color:var(--planalto-2)}.gain:nth-child(3){border-color:var(--cerrado)}.gain:nth-child(3) .ic{background:var(--cerrado-soft);color:var(--cerrado)}
+.gain:nth-child(4){border-color:var(--ipe)}.gain:nth-child(4) .ic{background:var(--ipe-soft);color:#7A5600}
+.gain .ic .ico{width:1.6rem;height:1.6rem}
+.gain h4{margin:0 0 .3rem}.gain p{font-size:.95rem;margin:0}
+.ba{max-width:var(--wide);margin:1.2rem 0 1.6rem;border:1px solid var(--line);border-radius:8px;overflow:hidden;font-family:var(--sans);font-size:.92rem;line-height:1.42}
+.ba-row{display:grid;grid-template-columns:12rem minmax(0,1fr) minmax(0,1fr);border-top:1px solid var(--line)}
+.ba-row:first-child{border-top:0}
+.ba-row > div{padding:.85rem 1rem;display:flex;gap:.7rem;align-items:flex-start}
+.ba-head > div{font-weight:700;font-size:.86rem;padding:.6rem 1rem}
+.ba-head .b{color:var(--ink-2)}.ba-head .a{color:var(--cerrado)}
+.ba .t{font-weight:700;color:var(--planalto);background:var(--ceu);font-stretch:108%}
+.ba .b{background:#F5F6F8;color:var(--ink-2)}
+.ba .b .ico{color:#8A96A8}.ba .a .ico{color:var(--cerrado)}
+.tbar{max-width:var(--wide);margin:1rem 0 .4rem;font-family:var(--sans);font-size:.86rem;display:grid;gap:.9rem}
+.tb-row{display:grid;grid-template-columns:10rem minmax(0,1fr);gap:.4rem 1rem;align-items:center}
+.tb-l{font-weight:700;color:var(--planalto)}
+.tb-track{display:flex;gap:3px;align-items:stretch}
+.tb-track span{flex:1 1 0;padding:.55rem .6rem;background:#D8DEE6;color:var(--ink-2);line-height:1.25}
+.tb-track span:nth-child(even){background:#C7D0DB}
+.tb-track span:first-child{border-radius:4px 0 0 4px}
+.tb-track .end{flex:0 0 auto;background:none!important;color:var(--alerta);font-weight:700;align-self:center}
+.tb-track.fast span:first-child{flex:0 0 auto;background:var(--ipe);color:#1D1600;font-weight:650;border-radius:4px}
+.tb-track.fast .end{color:var(--cerrado)}
+.fig-scroll{overflow-x:auto;max-width:var(--wide);-webkit-overflow-scrolling:touch}
+.fig-scroll svg{min-width:640px;width:100%;height:auto;display:block}
+.xalerts{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.2rem;margin:1.2rem 0;max-width:var(--wide)}
+.xa{background:var(--ceu);border-radius:8px;padding:1.1rem 1.1rem 1rem}
+.xa-eq{display:flex;align-items:center;gap:.45rem;margin-bottom:.8rem;font-family:var(--sans);font-weight:800;color:var(--planalto-2);font-size:1.2rem}
+.xa-eq .xi{width:2.7rem;height:2.7rem;border-radius:50%;background:#fff;color:var(--planalto);display:grid;place-items:center}
+.xa-eq .xi.hot{background:var(--alerta);color:#fff}
+.xa h4{margin:0 0 .4rem}.xa p{font-size:.93rem;margin:0 0 .45rem}
+.exit{font-family:var(--sans);font-size:.88rem;margin:.9rem 0 0;padding:.55rem .8rem;background:var(--cerrado-soft);border-radius:4px;max-width:none}
+.exit b{color:var(--cerrado)}
+@media (max-width:640px){
+  .ba-row{grid-template-columns:1fr}
+  .ba-head{display:none}
+  .ba .t{padding-bottom:.5rem}
+  .tb-row{grid-template-columns:1fr}
+  .tb-track{flex-wrap:wrap}
+  .tb-track span{flex:1 1 40%}
+  .ba .sr{position:static;width:auto;height:auto;clip:auto;white-space:normal;font-weight:700}
+}
+@media print{
+  .ba .t,.ba .b,.tb-track span,.xa,.xa-eq .xi,.gain .ic,.exit,.cover-flow{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .flow,.ping,.grow{animation:none}.ping{display:none}
+  .fig-scroll{overflow:visible}.fig-scroll svg{min-width:0}
+  .ba,.xa,.gain,.tbar{break-inside:avoid}
+  .cover h1{font-size:54pt}
+  .cover-inner{gap:1rem;padding-top:14mm;padding-bottom:6mm}
+  .cover .sub{font-size:14pt}
+  .tiles{height:30mm}
+}
+
 /* ---------- Responsivo ---------- */
 @media (max-width:1000px){
   .layout{grid-template-columns:1fr}
@@ -266,6 +340,29 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   </defs>
 </svg>
 
+
+<!-- Ícones dos infográficos -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/></symbol>
+  <symbol id="i-team" viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="2.8"/><circle cx="5" cy="17" r="2.5"/><circle cx="19" cy="17" r="2.5"/><path d="M12 9.5v3.5M12 13l-5 2.2M12 13l5 2.2"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3.4 8.2-7 10-3.6-1.8-7-5-7-10V6z"/><path d="M8.6 12l2.4 2.4 4.4-4.8"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></symbol>
+  <symbol id="i-dash" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M7.5 13.5v-3M11 13.5V8M14.5 13.5v-5M9 21h6M12 17v4"/></symbol>
+  <symbol id="i-three" viewBox="0 0 24 24"><rect x="2.5" y="7" width="5.5" height="10" rx="1"/><rect x="9.25" y="5" width="5.5" height="14" rx="1"/><rect x="16" y="8.5" width="5.5" height="8" rx="1"/></symbol>
+  <symbol id="i-one" viewBox="0 0 24 24"><rect x="5" y="3.5" width="14" height="17" rx="2"/><path d="M10 9l2.2-1.6V16.5M9.5 16.5h5"/></symbol>
+  <symbol id="i-news" viewBox="0 0 24 24"><rect x="3" y="5" width="14.5" height="14" rx="1.5"/><path d="M17.5 9H21v8a2 2 0 0 1-2 2H5"/><path d="M6 9h8.5M6 12h8.5M6 15h5"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></symbol>
+  <symbol id="i-talk" viewBox="0 0 24 24"><path d="M4 5h16v10H10l-5 4v-4H4z"/></symbol>
+  <symbol id="i-map" viewBox="0 0 24 24"><path d="M12 21s-6-5.4-6-11a6 6 0 0 1 12 0c0 5.6-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/></symbol>
+  <symbol id="i-avg" viewBox="0 0 24 24"><path d="M3 13h18"/><path d="M3 19l4.5-8 4 4 5-9 4.5 6" opacity=".4"/></symbol>
+  <symbol id="i-rain" viewBox="0 0 24 24"><path d="M7 15a4 4 0 0 1 .4-8A5.5 5.5 0 0 1 18 8.2 3.4 3.4 0 0 1 17.5 15z"/><path d="M8.5 18l-1 2.5M12.5 18l-1 2.5M16.5 18l-1 2.5"/></symbol>
+  <symbol id="i-health" viewBox="0 0 24 24"><path d="M9 3.5h6v5.5h5.5v6H15v5.5H9V15H3.5V9H9z"/></symbol>
+  <symbol id="i-queue" viewBox="0 0 24 24"><circle cx="5" cy="8" r="2"/><circle cx="12" cy="8" r="2"/><circle cx="19" cy="8" r="2"/><path d="M2.5 17c0-3.3 5-3.3 5 0M9.5 17c0-3.3 5-3.3 5 0M16.5 17c0-3.3 5-3.3 5 0"/></symbol>
+  <symbol id="i-bus" viewBox="0 0 24 24"><rect x="4.5" y="3" width="15" height="14" rx="2"/><path d="M4.5 11h15M8 17v3M16 17v3"/><circle cx="8" cy="14" r=".9" fill="currentColor"/><circle cx="16" cy="14" r=".9" fill="currentColor"/></symbol>
+  <symbol id="i-school" viewBox="0 0 24 24"><path d="M2 9.5l10-5 10 5-10 5z"/><path d="M6 11.5v4.8c3.2 2.2 8.8 2.2 12 0v-4.8M22 9.5v5"/></symbol>
+</svg>
+
 <header class="cover" id="topo">
   <div class="cover-inner">
     <span class="status-flag">Minuta para validação interna</span>
@@ -277,6 +374,92 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
       <div><b>Para quem</b>Gabinete da Governadora e Gabinete da Casa Civil</div>
       <div><b>Base normativa</b>Decretos distritais nº 48.900, 48.901 e 48.902/2026</div>
     </div>
+
+    <figure class="cover-flow">
+      <svg class="d" viewBox="0 0 1000 350" role="img" aria-labelledby="cf-t cf-d" font-family="Archivo, Helvetica Neue, Arial, sans-serif">
+        <title id="cf-t">Como o dado chega a quem decide</title>
+        <desc id="cf-d">Dados do governo, dados abertos e sensores passam por uma entrada protegida, são guardados nas camadas bruta, tratada e pronta, viram painéis e alertas e chegam ao Gabinete da Governadora e ao Gabinete da Casa Civil.</desc>
+        <defs><marker id="cfa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#E6EEF6"/></marker></defs>
+        <g font-size="13" font-weight="600" fill="#BFD3E8"><text x="20" y="26">Fontes</text><text x="344" y="26">Casa de Dados</text><text x="794" y="26">Quem decide</text></g>
+        <rect x="20" y="48" width="200" height="76" rx="10" fill="#1E5A8C" stroke="#5E86AD"/>
+        <text x="38" y="80" font-size="16" font-weight="700" fill="#fff">Dados do governo</text><text x="38" y="102" font-size="12.5" fill="#E6EEF6">Ouvidoria, saúde, obras</text>
+        <rect x="20" y="140" width="200" height="76" rx="10" fill="#4F6F2F"/>
+        <text x="38" y="172" font-size="16" font-weight="700" fill="#fff">Dados abertos</text><text x="38" y="194" font-size="12.5" fill="#EEF4E4">IBGE, DataSUS, IPEDF, INMET</text>
+        <rect x="20" y="232" width="200" height="76" rx="10" fill="#E9A800"/>
+        <text x="38" y="264" font-size="16" font-weight="700" fill="#1D1600">Sensores e escuta</text><text x="38" y="286" font-size="12.5" fill="#3D2C00">Clima, água, filas, imprensa</text>
+        <g fill="none" stroke-width="3" stroke-linecap="round">
+          <path class="flow" d="M220 86 C246 86 236 186 258 186" stroke="#8FB3D9"/>
+          <path class="flow" d="M220 178 C236 178 242 186 258 186" stroke="#A9C77F"/>
+          <path class="flow" d="M220 270 C246 270 236 186 258 186" stroke="#E9A800"/>
+          <path class="flow" d="M318 186 H340" stroke="#E6EEF6" marker-end="url(#cfa)"/>
+          <path class="flow" d="M552 186 H596" stroke="#E6EEF6" marker-end="url(#cfa)"/>
+          <path class="flow" d="M742 176 C768 176 764 110 790 110" stroke="#E9A800" marker-end="url(#cfa)"/>
+          <path class="flow" d="M742 196 C768 196 764 250 790 250" stroke="#E9A800" marker-end="url(#cfa)"/>
+        </g>
+        <path d="M288 150 L316 161 L316 188 C316 206 302 218 288 224 C274 218 260 206 260 188 L260 161 Z" fill="#fff"/>
+        <path d="M276 187 L285 196 L301 177" fill="none" stroke="#123B63" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="288" y="248" text-anchor="middle" font-size="12.5" font-weight="600" fill="#fff">Entrada</text><text x="288" y="264" text-anchor="middle" font-size="12.5" font-weight="600" fill="#fff">protegida</text>
+        <rect x="344" y="89" width="206" height="58" rx="8" fill="#2B5482"/>
+        <text x="360" y="114" font-size="15" font-weight="700" fill="#fff">Bruta</text><text x="360" y="133" font-size="12" fill="#D5E2EF">guardada como chegou</text>
+        <rect x="344" y="157" width="206" height="58" rx="8" fill="#1E5A8C" stroke="#5E86AD"/>
+        <text x="360" y="182" font-size="15" font-weight="700" fill="#fff">Tratada</text><text x="360" y="201" font-size="12" fill="#D5E2EF">padronizada e sem identificação</text>
+        <rect x="344" y="225" width="206" height="58" rx="8" fill="#fff"/>
+        <text x="360" y="250" font-size="15" font-weight="700" fill="#123B63">Pronta</text><text x="360" y="269" font-size="12" fill="#4A5568">indicadores para o painel</text>
+        <rect x="600" y="132" width="142" height="94" rx="8" fill="#0C2A48" stroke="#BFD3E8" stroke-width="2"/>
+        <g fill="#5E86AD">
+          <rect class="grow" x="616" y="184" width="14" height="28" rx="2"/>
+          <rect class="grow" x="638" y="168" width="14" height="44" rx="2" style="animation-delay:.5s"/>
+          <rect class="grow" x="660" y="190" width="14" height="22" rx="2" style="animation-delay:1s"/>
+          <rect class="grow" x="682" y="160" width="14" height="52" rx="2" style="animation-delay:.25s"/>
+          <rect class="grow" x="704" y="176" width="14" height="36" rx="2" fill="#E9A800" style="animation-delay:.75s"/>
+        </g>
+        <circle class="ping" cx="726" cy="146" r="6" fill="#F26B4F"/><circle cx="726" cy="146" r="6" fill="#F26B4F"/>
+        <rect x="661" y="226" width="20" height="13" fill="#BFD3E8"/><rect x="644" y="239" width="54" height="5" rx="2" fill="#BFD3E8"/>
+        <text x="671" y="270" text-anchor="middle" font-size="12.5" font-weight="600" fill="#fff">Painéis e alertas</text>
+        <rect x="794" y="70" width="190" height="80" rx="10" fill="#E9A800"/>
+        <text x="812" y="104" font-size="16" font-weight="700" fill="#1D1600">Gabinete da</text><text x="812" y="126" font-size="16" font-weight="700" fill="#1D1600">Governadora</text>
+        <rect x="794" y="210" width="190" height="80" rx="10" fill="#E9A800"/>
+        <text x="812" y="244" font-size="16" font-weight="700" fill="#1D1600">Gabinete da</text><text x="812" y="266" font-size="16" font-weight="700" fill="#1D1600">Casa Civil</text>
+        <path d="M20 322 H984" stroke="#2B5482" stroke-width="1"/>
+        <text x="502" y="342" text-anchor="middle" font-size="12.5" fill="#BFD3E8">Proteção de dados pessoais, registro de acessos e regras de uso em todas as etapas</text>
+      </svg>
+      <svg class="m" viewBox="0 0 360 700" role="img" aria-labelledby="cfm-t" font-family="Archivo, Helvetica Neue, Arial, sans-serif">
+        <title id="cfm-t">Como o dado chega a quem decide: fontes, entrada protegida, camadas bruta, tratada e pronta, painéis e alertas, Gabinetes</title>
+        <defs><marker id="cfam" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#E6EEF6"/></marker></defs>
+        <rect x="0" y="20" width="110" height="72" rx="9" fill="#1E5A8C" stroke="#5E86AD"/><text x="55" y="51" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Dados do</text><text x="55" y="69" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">governo</text>
+        <rect x="125" y="20" width="110" height="72" rx="9" fill="#4F6F2F"/><text x="180" y="51" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Dados</text><text x="180" y="69" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">abertos</text>
+        <rect x="250" y="20" width="110" height="72" rx="9" fill="#E9A800"/><text x="305" y="51" text-anchor="middle" font-size="14" font-weight="700" fill="#1D1600">Sensores</text><text x="305" y="69" text-anchor="middle" font-size="14" font-weight="700" fill="#1D1600">e escuta</text>
+        <g fill="none" stroke-width="3" stroke-linecap="round">
+          <path class="flow" d="M55 92 C55 120 180 112 180 136" stroke="#8FB3D9"/>
+          <path class="flow" d="M180 92 V136" stroke="#A9C77F"/>
+          <path class="flow" d="M305 92 C305 120 180 112 180 136" stroke="#E9A800"/>
+          <path class="flow" d="M180 206 V228" stroke="#E6EEF6" marker-end="url(#cfam)"/>
+          <path class="flow" d="M180 412 V432" stroke="#E6EEF6" marker-end="url(#cfam)"/>
+          <path class="flow" d="M180 572 C180 594 88 590 88 610" stroke="#E9A800" marker-end="url(#cfam)"/>
+          <path class="flow" d="M180 572 C180 594 272 590 272 610" stroke="#E9A800" marker-end="url(#cfam)"/>
+        </g>
+        <path d="M180 138 L206 148 L206 172 C206 189 193 199 180 205 C167 199 154 189 154 172 L154 148 Z" fill="#fff"/>
+        <path d="M169 171 L177 179 L192 162" fill="none" stroke="#123B63" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="218" y="168" font-size="13" font-weight="600" fill="#fff">Entrada</text><text x="218" y="184" font-size="13" font-weight="600" fill="#fff">protegida</text>
+        <rect x="40" y="234" width="280" height="52" rx="8" fill="#2B5482"/><text x="58" y="265" font-size="14" fill="#fff"><tspan font-weight="700">Bruta</tspan>: guardada como chegou</text>
+        <rect x="40" y="296" width="280" height="52" rx="8" fill="#1E5A8C" stroke="#5E86AD"/><text x="58" y="327" font-size="14" fill="#fff"><tspan font-weight="700">Tratada</tspan>: sem identificação</text>
+        <rect x="40" y="358" width="280" height="52" rx="8" fill="#fff"/><text x="58" y="389" font-size="14" fill="#123B63"><tspan font-weight="700">Pronta</tspan>: indicadores</text>
+        <rect x="110" y="438" width="140" height="90" rx="8" fill="#0C2A48" stroke="#BFD3E8" stroke-width="2"/>
+        <g fill="#5E86AD">
+          <rect class="grow" x="126" y="488" width="14" height="28" rx="2"/>
+          <rect class="grow" x="148" y="472" width="14" height="44" rx="2" style="animation-delay:.5s"/>
+          <rect class="grow" x="170" y="494" width="14" height="22" rx="2" style="animation-delay:1s"/>
+          <rect class="grow" x="192" y="464" width="14" height="52" rx="2" style="animation-delay:.25s"/>
+          <rect class="grow" x="214" y="480" width="14" height="36" rx="2" fill="#E9A800" style="animation-delay:.75s"/>
+        </g>
+        <circle class="ping" cx="236" cy="452" r="6" fill="#F26B4F"/><circle cx="236" cy="452" r="6" fill="#F26B4F"/>
+        <rect x="170" y="528" width="20" height="12" fill="#BFD3E8"/><rect x="153" y="540" width="54" height="5" rx="2" fill="#BFD3E8"/>
+        <text x="180" y="564" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">Painéis e alertas</text>
+        <rect x="0" y="616" width="172" height="70" rx="9" fill="#E9A800"/><text x="86" y="646" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1D1600">Gabinete da</text><text x="86" y="665" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1D1600">Governadora</text>
+        <rect x="188" y="616" width="172" height="70" rx="9" fill="#E9A800"/><text x="274" y="646" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1D1600">Gabinete da</text><text x="274" y="665" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1D1600">Casa Civil</text>
+      </svg>
+      <figcaption>Do sinal à decisão: os dados entram protegidos, viram indicadores e chegam a quem decide.</figcaption>
+    </figure>
   </div>
   <svg class="tiles" role="img" aria-label="Faixa decorativa de azulejos geométricos em azul, branco e amarelo" preserveAspectRatio="none"><rect width="100%" height="100%" fill="url(#azulejo)"/></svg>
 </header>
@@ -287,27 +470,30 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   <ol>
     <li><a href="#sumario"><span>—</span><span>Sumário executivo</span></a></li>
     <li><a href="#antecipar"><span>1</span><span>Saber antes para decidir melhor</span></a></li>
-    <li><a href="#contexto"><span>2</span><span>Por que este projeto</span></a></li>
-    <li><a href="#visao"><span>3</span><span>Aonde queremos chegar e o que não faremos</span></a></li>
-    <li><a href="#marco"><span>4</span><span>Base legal e atos necessários</span></a></li>
-    <li><a href="#governanca"><span>5</span><span>Quem faz o quê</span></a></li>
-    <li><a href="#sensores"><span>6</span><span>Como vamos escutar o cidadão</span></a></li>
-    <li><a href="#fontes"><span>7</span><span>De onde vêm os dados</span></a></li>
-    <li><a href="#inteligencia"><span>8</span><span>Como o dado vira inteligência</span></a></li>
-    <li><a href="#cuidados"><span>9</span><span>Cuidados com dados pessoais</span></a></li>
-    <li><a href="#arquitetura"><span>10</span><span>A estrutura técnica</span></a></li>
-    <li><a href="#paineis"><span>11</span><span>O que o Gabinete vai ver</span></a></li>
-    <li><a href="#rito"><span>12</span><span>A rotina de dados no Gabinete</span></a></li>
-    <li><a href="#passos"><span>13</span><span>O caminho de implantação</span></a></li>
-    <li><a href="#pessoas"><span>14</span><span>Pessoas e cultura</span></a></li>
-    <li><a href="#contratacao"><span>15</span><span>Contratação e custos</span></a></li>
-    <li><a href="#riscos"><span>16</span><span>Riscos e como evitá-los</span></a></li>
-    <li><a href="#indicadores"><span>17</span><span>Como saberemos que deu certo</span></a></li>
-    <li><a href="#decisoes"><span>18</span><span>Decisões sugeridas ao Gabinete</span></a></li>
+    <li><a href="#ganhos"><span>2</span><span>Os ganhos, em imagens</span></a></li>
+    <li><a href="#contexto"><span>3</span><span>Por que este projeto</span></a></li>
+    <li><a href="#visao"><span>4</span><span>Aonde queremos chegar e o que não faremos</span></a></li>
+    <li><a href="#marco"><span>5</span><span>Base legal e atos necessários</span></a></li>
+    <li><a href="#governanca"><span>6</span><span>Quem faz o quê</span></a></li>
+    <li><a href="#sensores"><span>7</span><span>Como vamos escutar o cidadão</span></a></li>
+    <li><a href="#fontes"><span>8</span><span>De onde vêm os dados</span></a></li>
+    <li><a href="#inteligencia"><span>9</span><span>Como o dado vira inteligência</span></a></li>
+    <li><a href="#cuidados"><span>10</span><span>Cuidados com dados pessoais</span></a></li>
+    <li><a href="#arquitetura"><span>11</span><span>A estrutura técnica</span></a></li>
+    <li><a href="#paineis"><span>12</span><span>O que o Gabinete vai ver</span></a></li>
+    <li><a href="#rito"><span>13</span><span>A rotina de dados no Gabinete</span></a></li>
+    <li><a href="#passos"><span>14</span><span>O caminho de implantação</span></a></li>
+    <li><a href="#pessoas"><span>15</span><span>Pessoas e cultura</span></a></li>
+    <li><a href="#contratacao"><span>16</span><span>Contratação e custos</span></a></li>
+    <li><a href="#riscos"><span>17</span><span>Riscos e como evitá-los</span></a></li>
+    <li><a href="#indicadores"><span>18</span><span>Como saberemos que deu certo</span></a></li>
+    <li><a href="#decisoes"><span>19</span><span>Decisões sugeridas ao Gabinete</span></a></li>
     <li><a href="#anexo-a"><span>A</span><span>Minuta de decreto</span></a></li>
     <li><a href="#anexo-b"><span>B</span><span>Minuta de portaria</span></a></li>
     <li><a href="#anexo-c"><span>C</span><span>Ficha técnica</span></a></li>
     <li><a href="#anexo-d"><span>D</span><span>Referências normativas</span></a></li>
+    <li><a href="#anexo-e"><span>E</span><span>Portaria conjunta da saúde</span></a></li>
+    <li><a href="#anexo-f"><span>F</span><span>Termo de compartilhamento</span></a></li>
   </ol>
 </nav>
 
@@ -323,6 +509,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
       <div>
         <h3>O que propomos</h3>
         <p>Criar um <strong>repositório central de dados (data lake)</strong> a serviço da Casa Civil, integrado ao Ecossistema de Dados do governo, e sobre ele construir painéis para a Governadora e para o titular da Casa Civil. Mais importante que a ferramenta: criar o <strong>hábito</strong> de olhar os dados antes de decidir.</p>
+        <p>Sugerimos começar pela <strong>saúde</strong>, em parceria com a Rede de Inteligência em Saúde da Secretaria de Saúde: é a área com mais dados, mais pressão da população e uma estrutura de inteligência pronta para somar.</p>
       </div>
       <div>
         <h3>Por que agora</h3>
@@ -387,11 +574,11 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   </div>
 
   <h3>O que o Gabinete ganha</h3>
-  <div class="cols">
-    <div><h4>Tempo</h4><p>Cada hora de antecedência é uma chance a mais de resolver antes que o problema cresça e fique mais caro.</p></div>
-    <div><h4>Foco</h4><p>Entre centenas de assuntos do dia, o painel mostra os poucos que realmente exigem a atenção da Governadora.</p></div>
-    <div><h4>Coordenação</h4><p>Com o mesmo número na mesa, a conversa com os secretários sai do "acho que" e vai para o "o dado mostra".</p></div>
-    <div><h4>Credibilidade</h4><p>Um governo que chega antes do problema e explica com números conquista a confiança da população.</p></div>
+  <div class="gains">
+    <div class="gain"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg></div><h4>Tempo</h4><p>Cada hora de antecedência é uma chance a mais de resolver antes que o problema cresça e fique mais caro.</p></div>
+    <div class="gain"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-target"/></svg></div><h4>Foco</h4><p>Entre centenas de assuntos do dia, o painel mostra os poucos que realmente exigem a atenção da Governadora.</p></div>
+    <div class="gain"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-team"/></svg></div><h4>Coordenação</h4><p>Com o mesmo número na mesa, a conversa com os secretários sai do "acho que" e vai para o "o dado mostra".</p></div>
+    <div class="gain"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg></div><h4>Credibilidade</h4><p>Um governo que chega antes do problema e explica com números conquista a confiança da população.</p></div>
   </div>
 
   <div class="callout">
@@ -399,9 +586,103 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   </div>
 </section>
 
-<!-- ================= 2 CONTEXTO ================= -->
+<!-- ================= 2 GANHOS EM IMAGENS ================= -->
+<section class="part" id="ganhos" aria-labelledby="h-ganhos">
+  <div class="part-head"><span class="part-num" aria-hidden="true">2</span><h2 id="h-ganhos">Os ganhos, em imagens</h2></div>
+  <p class="lede">Cinco imagens para explicar, sem jargão, o que muda quando o dado vira inteligência no centro do governo.</p>
+
+  <h3>Antes e depois</h3>
+  <div class="ba">
+    <div class="ba-row ba-head" aria-hidden="true"><div></div><div class="b">Antes</div><div class="a">Com a Casa de Dados</div></div>
+    <div class="ba-row"><div class="t"><svg class="ico" aria-hidden="true"><use href="#i-talk"/></svg><span>Uma pergunta da Governadora</span></div><div class="b"><svg class="ico" aria-hidden="true"><use href="#i-doc"/></svg><span><span class="sr">Antes: </span>A resposta chega por ofício, telefone ou planilha, dias depois.</span></div><div class="a"><svg class="ico" aria-hidden="true"><use href="#i-dash"/></svg><span><span class="sr">Com a Casa de Dados: </span>A resposta já está no painel, atualizada.</span></div></div>
+    <div class="ba-row"><div class="t"><svg class="ico" aria-hidden="true"><use href="#i-three"/></svg><span>Os números</span></div><div class="b"><svg class="ico" aria-hidden="true"><use href="#i-three"/></svg><span><span class="sr">Antes: </span>Cada secretaria traz um número diferente para a mesma pergunta.</span></div><div class="a"><svg class="ico" aria-hidden="true"><use href="#i-one"/></svg><span><span class="sr">Com a Casa de Dados: </span>Um só número, com responsável e regra de cálculo conhecida.</span></div></div>
+    <div class="ba-row"><div class="t"><svg class="ico" aria-hidden="true"><use href="#i-bell"/></svg><span>Quando o problema aparece</span></div><div class="b"><svg class="ico" aria-hidden="true"><use href="#i-news"/></svg><span><span class="sr">Antes: </span>Muitas vezes pela imprensa ou pelas redes, quando já virou crise.</span></div><div class="a"><svg class="ico" aria-hidden="true"><use href="#i-bell"/></svg><span><span class="sr">Com a Casa de Dados: </span>Por um alerta, quando ainda dá para agir.</span></div></div>
+    <div class="ba-row"><div class="t"><svg class="ico" aria-hidden="true"><use href="#i-team"/></svg><span>As reuniões</span></div><div class="b"><svg class="ico" aria-hidden="true"><use href="#i-talk"/></svg><span><span class="sr">Antes: </span>Começam por relatos e versões de cada área.</span></div><div class="a"><svg class="ico" aria-hidden="true"><use href="#i-dash"/></svg><span><span class="sr">Com a Casa de Dados: </span>Começam pelo mesmo dado na tela, e terminam com providência e responsável.</span></div></div>
+    <div class="ba-row"><div class="t"><svg class="ico" aria-hidden="true"><use href="#i-map"/></svg><span>O território</span></div><div class="b"><svg class="ico" aria-hidden="true"><use href="#i-avg"/></svg><span><span class="sr">Antes: </span>A decisão olha para a média do Distrito Federal.</span></div><div class="a"><svg class="ico" aria-hidden="true"><use href="#i-map"/></svg><span><span class="sr">Com a Casa de Dados: </span>A decisão olha para cada Região Administrativa.</span></div></div>
+  </div>
+
+  <h3>O caminho de uma resposta</h3>
+  <div class="tbar" role="img" aria-label="Ilustração: hoje, a resposta passa por pedido por ofício, consolidação em cada órgão e conferência dos números, chegando dias depois; com a Casa de Dados, a resposta já está no painel.">
+    <div class="tb-row"><span class="tb-l">Hoje</span><div class="tb-track"><span>pedido por ofício</span><span>cada órgão consolida</span><span>números conferidos e divergentes</span><span class="end">resposta dias depois</span></div></div>
+    <div class="tb-row"><span class="tb-l">Com a Casa de Dados</span><div class="tb-track fast"><span>já está no painel</span><span class="end">resposta na hora</span></div></div>
+  </div>
+  <p class="note">Ilustração do caminho de uma resposta. Indicadores que ainda não estão no catálogo seguem pedido ao Núcleo de Dados, que passa a mantê-los.</p>
+
+  <h3>A janela de antecipação</h3>
+  <p>Quase todo problema dá sinais antes de virar notícia. A diferença entre reagir e se antecipar está no tempo entre o primeiro sinal e a manchete. É nesse intervalo que a Casa de Dados trabalha.</p>
+  <figure>
+    <div class="fig-scroll">
+    <svg viewBox="0 0 960 360" role="img" aria-labelledby="jan-t jan-d" font-family="Archivo, Helvetica Neue, Arial, sans-serif">
+      <title id="jan-t">A janela de antecipação</title>
+      <desc id="jan-d">Gráfico ilustrativo. Um problema cresce com o tempo. Os primeiros sinais aparecem cedo; a Casa de Dados emite o alerta e o governo age, e o problema diminui. Sem esse alerta, o problema continua crescendo até virar manchete e crise. O intervalo entre o alerta e a manchete é o tempo ganho para agir.</desc>
+      <rect x="380" y="34" width="300" height="270" fill="#FFF4D1"/>
+      <text x="530" y="62" text-anchor="middle" font-size="17" font-weight="700" fill="#7A5600">Tempo ganho para agir</text>
+      <path d="M60 300 H940" stroke="#CBD6E2" stroke-width="1.5"/>
+      <path d="M60 300 V30" stroke="#CBD6E2" stroke-width="1.5"/>
+      <text x="940" y="326" text-anchor="end" font-size="14" fill="#4A5568">tempo</text>
+      <text x="44" y="40" text-anchor="end" font-size="14" fill="#4A5568" transform="rotate(-90 44 40)">tamanho do problema</text>
+      <path d="M60 292 C120 292 160 290 200 286 C260 280 320 260 380 232 C460 198 560 150 680 100 C770 64 860 48 940 42" fill="none" stroke="#8A96A8" stroke-width="3.5" stroke-dasharray="9 7"/>
+      <path d="M60 292 C120 292 160 290 200 286 C260 280 320 260 380 232 C430 212 470 214 520 236 C600 268 760 284 940 288" fill="none" stroke="#4F6F2F" stroke-width="4.5"/>
+      <circle cx="200" cy="286" r="8" fill="#1E5A8C"/>
+      <text x="200" y="262" text-anchor="middle" font-size="14.5" font-weight="700" fill="#123B63">Primeiros sinais</text>
+      <circle cx="380" cy="232" r="10" fill="#A63A26"/>
+      <text x="372" y="196" text-anchor="end" font-size="14.5" font-weight="700" fill="#A63A26">Alerta da Casa de Dados</text>
+      <text x="372" y="214" text-anchor="end" font-size="13.5" fill="#4A5568">e o governo age</text>
+      <circle cx="680" cy="100" r="9" fill="#8A96A8"/>
+      <text x="664" y="90" text-anchor="end" font-size="14.5" font-weight="700" fill="#4A5568">Vira manchete</text>
+      <text x="930" y="34" text-anchor="end" font-size="14.5" font-weight="700" fill="#4A5568">Crise</text>
+      <text x="930" y="264" text-anchor="end" font-size="14.5" font-weight="700" fill="#4F6F2F">Problema resolvido cedo</text>
+    </svg>
+    </div>
+    <figcaption>Ilustração. A linha tracejada mostra o que acontece quando o governo só fica sabendo pela imprensa; a linha verde, quando o alerta chega antes.</figcaption>
+  </figure>
+
+  <h3>Sinais que, juntos, viram alerta</h3>
+  <p>Um sinal sozinho pode ser ruído. Dois sinais que apontam para o mesmo lugar merecem atenção. O alerta vai direto para quem pode agir.</p>
+  <div class="xalerts">
+    <article class="xa"><div class="xa-eq" aria-hidden="true"><span class="xi"><svg class="ico" aria-hidden="true"><use href="#i-rain"/></svg></span>+<span class="xi"><svg class="ico" aria-hidden="true"><use href="#i-health"/></svg></span>=<span class="xi hot"><svg class="ico" aria-hidden="true"><use href="#i-bell"/></svg></span></div><h4>Chuva e saúde</h4><p><strong>Sinais:</strong> previsão de chuva forte do INMET e casos de dengue subindo na mesma região.</p><p><strong>Quem age:</strong> Saúde, SLU e Administração Regional reforçam a limpeza e a visita a imóveis.</p></article>
+    <article class="xa"><div class="xa-eq" aria-hidden="true"><span class="xi"><svg class="ico" aria-hidden="true"><use href="#i-queue"/></svg></span>+<span class="xi"><svg class="ico" aria-hidden="true"><use href="#i-talk"/></svg></span>=<span class="xi hot"><svg class="ico" aria-hidden="true"><use href="#i-bell"/></svg></span></div><h4>Fila e reclamação</h4><p><strong>Sinais:</strong> espera na emergência acima do combinado por horas seguidas e aumento de manifestações na Ouvidoria sobre a mesma unidade.</p><p><strong>Quem age:</strong> a central de regulação da Saúde e o Gabinete recebem o aviso.</p></article>
+    <article class="xa"><div class="xa-eq" aria-hidden="true"><span class="xi"><svg class="ico" aria-hidden="true"><use href="#i-bus"/></svg></span>+<span class="xi"><svg class="ico" aria-hidden="true"><use href="#i-school"/></svg></span>=<span class="xi hot"><svg class="ico" aria-hidden="true"><use href="#i-bell"/></svg></span></div><h4>Ônibus e escola</h4><p><strong>Sinais:</strong> viagens não realizadas numa linha que atende escolas e queda de frequência escolar na mesma região.</p><p><strong>Quem age:</strong> o tema entra na Sala de Situação da semana, com Mobilidade e Educação.</p></article>
+  </div>
+  <p class="note">Os limites de cada alerta são combinados com a secretaria responsável, para que o aviso seja útil e não vire ruído.</p>
+
+  <h3>Um número, com dono e regra</h3>
+  <p>Quando cada área traz um número diferente, a reunião vira discussão sobre qual está certo. Com um catálogo de indicadores, cada número tem responsável, regra de cálculo e origem conhecida.</p>
+  <figure>
+    <div class="fig-scroll">
+    <svg viewBox="0 0 940 270" role="img" aria-labelledby="num-t num-d" font-family="Archivo, Helvetica Neue, Arial, sans-serif">
+      <title id="num-t">Um número, com dono e regra</title>
+      <desc id="num-d">Ilustração com números fictícios. Hoje, três levantamentos diferentes trazem três números para a mesma pergunta. Na Casa de Dados, uma regra única de cálculo, validada pelo curador, produz um só número, com responsável, regra publicada e atualização diária.</desc>
+      <text x="20" y="22" font-size="14" font-weight="700" fill="#4A5568">Hoje: três números para a mesma pergunta</text>
+      <g font-size="14.5">
+        <rect x="20" y="38" width="250" height="56" rx="6" fill="#F5F6F8" stroke="#CBD6E2"/><text x="38" y="62" fill="#4A5568">Relatório da secretaria</text><text x="38" y="84" font-weight="700" fill="#172133">12.430</text>
+        <rect x="20" y="108" width="250" height="56" rx="6" fill="#F5F6F8" stroke="#CBD6E2"/><text x="38" y="132" fill="#4A5568">Planilha de outro setor</text><text x="38" y="154" font-weight="700" fill="#172133">11.980</text>
+        <rect x="20" y="178" width="250" height="56" rx="6" fill="#F5F6F8" stroke="#CBD6E2"/><text x="38" y="202" fill="#4A5568">Levantamento avulso</text><text x="38" y="224" font-weight="700" fill="#172133">13.105</text>
+      </g>
+      <g fill="none" stroke="#8A96A8" stroke-width="2.5">
+        <path d="M270 66 C320 66 320 136 360 136"/><path d="M270 136 H360"/><path d="M270 206 C320 206 320 136 360 136"/>
+      </g>
+      <rect x="362" y="86" width="176" height="100" rx="8" fill="#123B63"/>
+      <text x="450" y="120" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Regra única</text>
+      <text x="450" y="140" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">de cálculo</text>
+      <text x="450" y="166" text-anchor="middle" font-size="12.5" fill="#BFD3E8">validada pelo curador</text>
+      <path d="M538 136 H586" stroke="#E9A800" stroke-width="3"/><path d="M584 128 L598 136 L584 144 Z" fill="#E9A800"/>
+      <text x="606" y="22" font-size="14" font-weight="700" fill="#4F6F2F">Com a Casa de Dados: um só número</text>
+      <rect x="606" y="38" width="318" height="196" rx="8" fill="#fff" stroke="#E9A800" stroke-width="2.5"/>
+      <text x="626" y="70" font-size="15" font-weight="700" fill="#123B63">Pessoas aguardando cirurgia</text>
+      <text x="626" y="122" font-size="44" font-weight="800" fill="#123B63">12.430</text>
+      <g font-size="13.5" fill="#4A5568"><text x="626" y="160">Responsável: Secretaria de Saúde</text><text x="626" y="182">Regra de cálculo publicada no catálogo</text><text x="626" y="204">Atualizado todos os dias</text></g>
+    </svg>
+    </div>
+    <figcaption>Ilustração com números fictícios.</figcaption>
+  </figure>
+
+  <div class="callout green"><p><strong>Mostrar valor antes de pedir dados.</strong> Com dados abertos, o primeiro painel pode ser apresentado ao Gabinete antes de qualquer acordo de compartilhamento estar assinado. As secretarias veem o resultado antes de enviar os próprios dados, e isso facilita a adesão.</p></div>
+</section>
+
+<!-- ================= 3 CONTEXTO ================= -->
 <section class="part" id="contexto" aria-labelledby="h-contexto">
-  <div class="part-head"><span class="part-num" aria-hidden="true">2</span><h2 id="h-contexto">Por que este projeto</h2></div>
+  <div class="part-head"><span class="part-num" aria-hidden="true">3</span><h2 id="h-contexto">Por que este projeto</h2></div>
   <p>O governo já produz dados suficientes para perceber quase todo problema antes que ele cresça. Cada reclamação na Ouvidoria, cada fila numa UPA, cada falta de água registrada, cada matéria de jornal e cada comentário público sobre um serviço é um sinal. O problema não é a falta de informação: é que ela chega aos pedaços, tarde e sem ninguém no centro do governo olhando para o conjunto.</p>
 
   <div class="cols">
@@ -427,6 +708,21 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
     </div>
   </div>
 
+  <h3>Por que a Casa Civil conduz</h3>
+  <p>A SGDI cuida dos padrões e da política de dados do governo. A Casa Civil cuida da pergunta que o governo precisa responder e de transformar a resposta em decisão. Os dois papéis se completam.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">Razão</th><th scope="col">Base</th><th scope="col">O que significa na prática</th></tr></thead>
+    <tbody>
+      <tr><td>A Casa Civil existe para informar quem decide</td><td>Regimento Interno da Casa Civil: prover informações estratégicas para o processo decisório</td><td>Usar dados no Gabinete é competência própria, e não atividade emprestada de outra pasta.</td></tr>
+      <tr><td>A Casa Civil integra as ações de governo</td><td>Regimento Interno da Casa Civil</td><td>Só o centro de governo consegue pôr saúde, assistência, mobilidade e segurança na mesma mesa.</td></tr>
+      <tr><td>A coordenação da LGPD está perto</td><td>Decreto nº 45.771/2024</td><td>A interlocução sobre proteção de dados já passa pelo centro de governo; o projeto nasce com a privacidade ao lado.</td></tr>
+      <tr><td>A Casa Civil já acompanha as prioridades</td><td>Sistema Gestão DF</td><td>Os painéis substituem planilhas e relatórios manuais, sem criar sistema paralelo.</td></tr>
+      <tr><td>A Casa Civil tem assento nos comitês de governança</td><td>Decreto nº 48.900/2026 (CGTIC)</td><td>A Casa de Dados é pactuada em comitê, e não negociada órgão a órgão.</td></tr>
+    </tbody>
+  </table>
+  </div>
+
   <div class="callout">
     <p><strong>Uma premissa importante.</strong> Os Decretos nº 48.900/2026 e nº 48.902/2026 pedem que as bases de dados do governo façam parte do Ecossistema de Dados da SGDI. Por isso, a Casa de Dados não é uma estrutura técnica própria da Casa Civil: é a <strong>camada de inteligência e de decisão</strong> da Casa Civil, construída em parceria com a SGDI e integrada a esse ecossistema.</p>
   </div>
@@ -434,7 +730,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
 
 <!-- ================= 2 VISÃO ================= -->
 <section class="part" id="visao" aria-labelledby="h-visao">
-  <div class="part-head"><span class="part-num" aria-hidden="true">3</span><h2 id="h-visao">Aonde queremos chegar e o que não faremos</h2></div>
+  <div class="part-head"><span class="part-num" aria-hidden="true">4</span><h2 id="h-visao">Aonde queremos chegar e o que não faremos</h2></div>
   <p class="lede">Queremos que a Casa Civil seja o centro de inteligência do Governo do Distrito Federal: o lugar onde as decisões mais importantes são tomadas com informação confiável, na hora certa e de forma transparente.</p>
 
   <h3>Os princípios que orientam o projeto</h3>
@@ -459,10 +755,10 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
 
 <!-- ================= 3 MARCO LEGAL ================= -->
 <section class="part" id="marco" aria-labelledby="h-marco">
-  <div class="part-head"><span class="part-num" aria-hidden="true">4</span><h2 id="h-marco">Base legal e atos necessários</h2></div>
+  <div class="part-head"><span class="part-num" aria-hidden="true">5</span><h2 id="h-marco">Base legal e atos necessários</h2></div>
   <p class="lede">O projeto se apoia em normas que já existem e precisa de alguns atos novos. Eles foram ordenados para que o trabalho comece com o que a própria Casa Civil pode assinar, enquanto o decreto segue sua tramitação.</p>
 
-  <h3>4.1 O que já está em vigor</h3>
+  <h3>5.1 O que já está em vigor</h3>
   <div class="table-wrap">
   <table>
     <caption>Normas que sustentam o projeto (conferidas em dezembro de 2026)</caption>
@@ -472,10 +768,12 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
       <tr><td class="num">Decreto nº 48.902/2026</td><td>Política de Governança de Dados e Informação (PGDI/DF). Define a Comissão de Curadores e os curadores corporativo, de negócio e técnico, além das regras de compartilhamento.</td><td>Divisão de papéis e base para pedir dados aos órgãos com finalidade clara.</td></tr>
       <tr><td class="num">Decreto nº 48.901/2026</td><td>Política de Governança de Inteligência Artificial (PGIA/DF): uso ético, classificação de risco e guia de contratações.</td><td>Classificação dos modelos de temas, sentimento e previsão.</td></tr>
       <tr><td class="num">Decreto nº 48.467/2026</td><td>Cria a Secretaria de Estado de Governança Digital e Integração (SGDI).</td><td>SGDI como curadora técnica, responsável pelos padrões e pelas integrações.</td></tr>
+      <tr><td class="num">Decreto nº 48.924/2026</td><td>Rede de Inteligência em Saúde (RIS-DF), que reúne as unidades de inteligência da Secretaria de Saúde, como o CIEGES-DF.</td><td>Parceira da frente de saúde. A Secretaria de Saúde continua dona dos dados e valida o que vai ao Gabinete.</td></tr>
       <tr><td class="num">Lei nº 13.709/2018 (LGPD) e Decreto nº 45.771/2024</td><td>Regras para o poder público tratar dados pessoais e sua aplicação no DF. Opinião política é dado sensível (arts. 5º, II, e 11).</td><td>Base legal, relatório de impacto, encarregado, mínimo de dados e anonimização.</td></tr>
       <tr><td class="num">Lei nº 12.527/2011, Lei distrital nº 4.990/2012 e Decreto nº 34.276/2013</td><td>Acesso à informação no DF.</td><td>Transparência e classificação das informações dos painéis.</td></tr>
       <tr><td class="num">Decreto nº 38.354/2017</td><td>Política de Dados Abertos do DF (em revisão pela CGDF).</td><td>Devolução de dados agregados à sociedade.</td></tr>
       <tr><td class="num">Lei distrital nº 4.896/2012 e Decretos nº 36.462/2015 e 39.723/2019</td><td>Sistema de Gestão de Ouvidoria e uso da participação popular para melhorar serviços.</td><td>Ouvidoria como principal voz do cidadão.</td></tr>
+      <tr><td class="num">Lei nº 13.460/2017</td><td>Direitos de quem usa serviços públicos e papel das ouvidorias.</td><td>Base para usar as manifestações como medida de satisfação com os serviços.</td></tr>
       <tr><td class="num">Decreto nº 39.736/2019</td><td>Política de Governança Pública e Compliance.</td><td>Gestão de riscos e prestação de contas do projeto.</td></tr>
       <tr><td class="num">Lei nº 12.965/2014 (Marco Civil da Internet)</td><td>Direitos de quem usa a internet e guarda de registros.</td><td>Limites para a escuta de redes e guarda de registros de acesso.</td></tr>
       <tr><td class="num">Lei nº 9.504/1997 (Lei das Eleições)</td><td>Proíbe o uso da máquina pública em favor de candidatos e partidos.</td><td>Reforça a vedação de qualquer uso eleitoral dos dados.</td></tr>
@@ -485,7 +783,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   </table>
   </div>
 
-  <h3>4.2 O que precisa ser editado</h3>
+  <h3>5.2 O que precisa ser editado</h3>
   <p>A ordem abaixo é proposital: começa pelo que a Casa Civil assina sozinha e termina no decreto, depois da análise da Assessoria Jurídico-Legislativa e da Procuradoria-Geral do DF.</p>
   <div class="table-wrap">
   <table>
@@ -496,11 +794,12 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
       <tr><td class="num">2</td><td><strong>Inclusão no PDTIC da Casa Civil</strong></td><td>Casa Civil, com aprovação do CGTIC</td><td>Condição para qualquer contratação de tecnologia; inclui o inventário de inteligência artificial.</td></tr>
       <tr><td class="num">3</td><td><strong>Resolução do CGTIC</strong></td><td>CGTIC, por proposta da Casa Civil</td><td>Reconhece a Casa de Dados como solução corporativa de inteligência governamental e indica os órgãos prioritários.</td></tr>
       <tr><td class="num">4</td><td><strong>Portaria Conjunta Casa Civil e SGDI</strong></td><td>Titulares da Casa Civil e da SGDI</td><td>Deixa claro quem faz o quê: a SGDI cuida dos padrões técnicos e das integrações; a Casa Civil, das regras de uso e dos produtos.</td></tr>
-      <tr><td class="num">5</td><td><strong>Termos de compartilhamento de dados</strong></td><td>Casa Civil e cada órgão; acordos de cooperação com empresas públicas e órgãos federais</td><td>Para cada fonte: finalidade, base legal, frequência de envio, nível de detalhe, responsáveis e tempo de guarda.</td></tr>
-      <tr><td class="num">6</td><td><strong>Decreto da Governadora</strong> (Anexo A)</td><td>Governadora</td><td>Institui o Sistema Casa de Dados, o dever de compartilhar um catálogo mínimo de dados, a rotina de informação ao Gabinete e as vedações.</td></tr>
-      <tr><td class="num">7</td><td><strong>Resolução da Comissão de Curadores</strong></td><td>Comissão de Curadores de Dados</td><td>Padrões de descrição e qualidade para os dados enviados à Casa de Dados.</td></tr>
-      <tr><td class="num">8</td><td><strong>Relatório de impacto, aviso de privacidade e classificação de risco da IA</strong></td><td>Casa Civil, com o encarregado e a SGDI</td><td>Exigências da LGPD e da PGIA/DF antes de tratar dados pessoais e antes de qualquer escuta de redes sociais.</td></tr>
-      <tr><td class="num">9</td><td><strong>Plano de Dados Abertos da Casa Civil</strong></td><td>Casa Civil, com a CGDF</td><td>Devolve à sociedade indicadores agregados e a metodologia dos índices.</td></tr>
+      <tr><td class="num">5</td><td><strong>Portaria Conjunta Casa Civil e Secretaria de Saúde</strong> (Anexo E)</td><td>Titulares da Casa Civil e da Saúde</td><td>Define quais dados da saúde chegam à Casa de Dados, em que nível de agregação, com que frequência e quem valida.</td></tr>
+      <tr><td class="num">6</td><td><strong>Termos de compartilhamento de dados</strong> (cláusulas mínimas no Anexo F)</td><td>Casa Civil e cada órgão; acordos de cooperação com empresas públicas e órgãos federais</td><td>Para cada fonte: finalidade, base legal, frequência de envio, nível de detalhe, responsáveis e tempo de guarda.</td></tr>
+      <tr><td class="num">7</td><td><strong>Decreto da Governadora</strong> (Anexo A)</td><td>Governadora</td><td>Institui o Sistema Casa de Dados, o dever de compartilhar um catálogo mínimo de dados, a rotina de informação ao Gabinete e as vedações.</td></tr>
+      <tr><td class="num">8</td><td><strong>Resolução da Comissão de Curadores</strong></td><td>Comissão de Curadores de Dados</td><td>Padrões de descrição e qualidade para os dados enviados à Casa de Dados.</td></tr>
+      <tr><td class="num">9</td><td><strong>Relatório de impacto, aviso de privacidade e classificação de risco da IA</strong></td><td>Casa Civil, com o encarregado e a SGDI</td><td>Exigências da LGPD e da PGIA/DF antes de tratar dados pessoais e antes de qualquer escuta de redes sociais.</td></tr>
+      <tr><td class="num">10</td><td><strong>Plano de Dados Abertos da Casa Civil</strong></td><td>Casa Civil, com a CGDF</td><td>Devolve à sociedade indicadores agregados e a metodologia dos índices.</td></tr>
     </tbody>
   </table>
   </div>
@@ -508,7 +807,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
 
 <!-- ================= 4 GOVERNANÇA ================= -->
 <section class="part" id="governanca" aria-labelledby="h-gov">
-  <div class="part-head"><span class="part-num" aria-hidden="true">5</span><h2 id="h-gov">Quem faz o quê</h2></div>
+  <div class="part-head"><span class="part-num" aria-hidden="true">6</span><h2 id="h-gov">Quem faz o quê</h2></div>
   <p class="lede">A divisão de papéis segue a política distrital de dados. A novidade é o papel da Casa Civil: usar os dados para coordenar o governo.</p>
 
   <figure>
@@ -551,6 +850,10 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
     <figcaption>Os papéis de curadoria seguem o art. 5º do Decreto nº 48.902/2026: o titular de cada órgão é o curador corporativo e indica o curador de negócio; a SGDI exerce a curadoria técnica.</figcaption>
   </figure>
 
+  <h3>Comitê Executivo e pontos focais</h3>
+  <p>Para decidir prioridades sem negociar órgão a órgão, sugerimos um <strong>Comitê Executivo da Casa de Dados</strong>, presidido pela Casa Civil, com a SGDI, a Secretaria de Saúde, a Secretaria de Economia, a CGDF e o encarregado de dados. Ele aprova o catálogo de indicadores, decide a entrada de novas áreas e resolve divergências entre órgãos.</p>
+  <p>Em cada Gabinete, um <strong>ponto focal</strong> traduz a pergunta política em pedido de indicador e leva o painel às reuniões. Na saúde, a Rede de Inteligência em Saúde continua dona dos dados e valida o que vai ao Gabinete: a Casa de Dados não substitui o CIEGES-DF, leva ao centro de governo o que ele já produz e cruza com o que a saúde sozinha não enxerga.</p>
+
   <h3>Comitê de Ética e Governança de IA</h3>
   <p>Propomos um comitê pequeno, com o encarregado de dados, um representante da CGDF, um da PGDF, um especialista em IA da SGDI e um convidado externo da academia ou da sociedade civil. Ele revisa os modelos de inteligência artificial, verifica vieses (por exemplo, se o sistema entende mal gírias de uma região), aprova a lista de fontes de redes sociais e publica um relatório anual de transparência. O comitê dá segurança à Governadora de que o projeto está dentro dos limites que prometeu.</p>
 
@@ -575,14 +878,14 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
 
 <!-- ================= 5 SENSORES ================= -->
 <section class="part" id="sensores" aria-labelledby="h-sens">
-  <div class="part-head"><span class="part-num" aria-hidden="true">6</span><h2 id="h-sens">Como vamos escutar o cidadão</h2></div>
+  <div class="part-head"><span class="part-num" aria-hidden="true">7</span><h2 id="h-sens">Como vamos escutar o cidadão</h2></div>
   <p class="lede">Chamamos de sensor toda fonte que, de forma contínua, revela uma necessidade da população: alguém que reclama, um serviço que trava, um sinal do clima, uma conversa pública. Organizamos esses sensores em seis camadas.</p>
 
   <div class="sensors">
     <article class="sensor">
       <h4>A voz direta do cidadão</h4>
       <p>O que a população diz pelos canais oficiais.</p>
-      <ul><li>Ouvidoria e Central 162 (Participa DF)</li><li>Pedidos de acesso à informação</li><li>Relatórios de ouvidoria de cada órgão</li><li>Pesquisas de satisfação do Na Hora e de outros atendimentos</li><li>Escuta das Administrações Regionais e dos conselhos</li></ul>
+      <ul><li>Ouvidoria e Central 162 (Participa DF)</li><li>Central 156 de atendimento ao cidadão</li><li>Pedidos de acesso à informação</li><li>Relatórios de ouvidoria de cada órgão</li><li>Pesquisas de satisfação do Na Hora e de outros atendimentos</li><li>Escuta das Administrações Regionais e dos conselhos</li></ul>
     </article>
     <article class="sensor">
       <h4>O funcionamento dos serviços</h4>
@@ -615,10 +918,10 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
 
 <!-- ================= 6 FONTES ================= -->
 <section class="part" id="fontes" aria-labelledby="h-fontes">
-  <div class="part-head"><span class="part-num" aria-hidden="true">7</span><h2 id="h-fontes">De onde vêm os dados</h2></div>
+  <div class="part-head"><span class="part-num" aria-hidden="true">8</span><h2 id="h-fontes">De onde vêm os dados</h2></div>
   <p class="lede">Três famílias de fontes: os dados do próprio governo, as bases públicas de governo aberto e as fontes abertas da internet. Para usá-las com segurança, seguimos uma regra de prioridade.</p>
 
-  <h3>7.1 A regra de ouro: em que ordem buscar a informação</h3>
+  <h3>8.1 A regra de ouro: em que ordem buscar a informação</h3>
   <p>Sempre que a mesma pergunta puder ser respondida por mais de uma fonte, usamos a mais segura primeiro. Só descemos um degrau quando o anterior não basta.</p>
   <ol class="ladder">
     <li><div><h4>Canais próprios do governo</h4><p>Ouvidoria, 162, comentários e mensagens recebidas nos perfis oficiais, aplicativos do GDF. É a fonte mais segura do ponto de vista jurídico, porque o cidadão escolheu falar com o governo.</p></div></li>
@@ -628,7 +931,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   </ol>
   <div class="legend"><span><span class="chip ok">conectar</span> acesso público ou já disponível</span><span><span class="chip new">termo</span> depende de termo de compartilhamento ou contrato</span><span><span class="chip risk">sensível</span> exige relatório de impacto e cuidado adicional</span></div>
 
-  <h3>7.2 Dados do próprio governo</h3>
+  <h3>8.2 Dados do próprio governo</h3>
   <div class="table-wrap">
   <table>
     <thead><tr><th scope="col">Fonte</th><th scope="col">Responsável</th><th scope="col">O que revela</th><th scope="col">Acesso</th></tr></thead>
@@ -639,7 +942,8 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
       <tr><td>SEI-GDF (somente informações sobre o processo)</td><td>SGDI e Economia</td><td>Onde os processos param entre órgãos</td><td><span class="chip new">termo</span></td></tr>
       <tr><td>Execução orçamentária e financeira</td><td>Secretaria de Economia</td><td>Quanto foi gasto em cada programa e ação</td><td><span class="chip new">termo</span></td></tr>
       <tr><td>Obras públicas (SODF e NOVACAP)</td><td>Secretaria de Obras</td><td>Obras atrasadas ou paradas</td><td><span class="chip new">termo</span></td></tr>
-      <tr><td>Saúde: regulação, filas, leitos, UPAs</td><td>SES-DF</td><td>Pressão sobre a rede, dengue e outras arboviroses</td><td><span class="chip risk">sensível</span></td></tr>
+      <tr><td>Saúde: regulação, filas, leitos, UPAs, vigilância e absenteísmo</td><td>SES-DF, pela Rede de Inteligência em Saúde</td><td>Tempo de espera por especialidade e Região de Saúde, pressão sobre emergências, dengue e outras arboviroses</td><td><span class="chip risk">sensível</span></td></tr>
+      <tr><td>Assistência social: benefícios, CRAS e CREAS</td><td>SEDES</td><td>Vulnerabilidade social cruzada com o uso dos serviços, por território</td><td><span class="chip new">termo</span></td></tr>
       <tr><td>Educação: matrículas, vagas, frequência</td><td>SEEDF</td><td>Falta de vagas e abandono escolar</td><td><span class="chip new">termo</span></td></tr>
       <tr><td>Segurança e emergências (agregadas)</td><td>SSP, PMDF, PCDF, CBMDF</td><td>Criminalidade e ocorrências por região</td><td><span class="chip risk">sensível</span></td></tr>
       <tr><td>Mobilidade e trânsito</td><td>SEMOB, Metrô-DF, DER-DF, DETRAN-DF</td><td>Atrasos, lotação, acidentes</td><td><span class="chip new">termo</span></td></tr>
@@ -651,7 +955,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   </table>
   </div>
 
-  <h3>7.3 Governo aberto do Distrito Federal</h3>
+  <h3>8.3 Governo aberto do Distrito Federal</h3>
   <div class="table-wrap">
   <table>
     <thead><tr><th scope="col">Fonte</th><th scope="col">Conteúdo</th><th scope="col">Acesso</th></tr></thead>
@@ -667,7 +971,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   </table>
   </div>
 
-  <h3>7.4 Governo aberto federal e bases nacionais</h3>
+  <h3>8.4 Governo aberto federal e bases nacionais</h3>
   <div class="table-wrap">
   <table>
     <thead><tr><th scope="col">Fonte</th><th scope="col">Uso para o DF</th><th scope="col">Acesso</th></tr></thead>
@@ -690,7 +994,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   </table>
   </div>
 
-  <h3>7.5 Fontes abertas da internet</h3>
+  <h3>8.5 Fontes abertas da internet</h3>
   <div class="table-wrap">
   <table>
     <thead><tr><th scope="col">Fonte</th><th scope="col">O que se observa</th><th scope="col">Condição de uso</th></tr></thead>
@@ -714,13 +1018,13 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
 
 <!-- ================= 7 INTELIGÊNCIA ================= -->
 <section class="part" id="inteligencia" aria-labelledby="h-intel">
-  <div class="part-head"><span class="part-num" aria-hidden="true">8</span><h2 id="h-intel">Como o dado vira inteligência</h2></div>
+  <div class="part-head"><span class="part-num" aria-hidden="true">9</span><h2 id="h-intel">Como o dado vira inteligência</h2></div>
   <p class="lede">Dados soltos não ajudam quem decide. A Casa de Dados os transforma em poucos números fáceis de ler, com regras públicas, para que qualquer pessoa entenda por que um alerta foi disparado.</p>
 
-  <h3>8.1 Percebendo o que é fora do normal</h3>
+  <h3>9.1 Percebendo o que é fora do normal</h3>
   <p>Todo serviço tem um ritmo. Uma UPA recebe mais reclamações às segundas-feiras; a falta de água aumenta na seca. O sistema aprende esse ritmo de cada tema em cada região e compara o dia de hoje com as semanas anteriores. Quando o volume foge muito do esperado, ele sinaliza. Usamos um método estatístico resistente a picos isolados (o chamado z-score robusto), para não confundir um dia atípico com um problema real.</p>
 
-  <h3>8.2 Os dois índices do painel</h3>
+  <h3>9.2 Os dois índices do painel</h3>
   <div class="index-card">
     <h4>Índice de Pressão de Serviço (IPS)</h4>
     <p class="q">Quanto um serviço está sendo cobrado pela população, neste lugar, agora?</p>
@@ -750,10 +1054,10 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
 
   <div class="callout"><p><strong>Os dois índices andam juntos.</strong> Um IPS alto com IRR baixo indica um problema real que ainda não chegou ao debate público: é a melhor hora de resolver. Um IRR alto com IPS baixo pode indicar um boato, e por isso aciona a triagem de desinformação descrita a seguir.</p></div>
 
-  <h3>8.3 Temas e tom da conversa</h3>
+  <h3>9.3 Temas e tom da conversa</h3>
   <p>Modelos de linguagem treinados em português do Brasil leem os textos e os classificam por tema (por exemplo, "falta de água" ou "fila em UPA") e por tom (positivo, neutro ou negativo). Servidores revisam amostras com frequência para corrigir erros com ironia, gírias e expressões regionais. A meta de acerto é publicada, e nenhum modelo é usado sem passar pelo comitê de ética e IA.</p>
 
-  <h3>8.4 Triagem de desinformação para a SECOM</h3>
+  <h3>9.4 Triagem de desinformação para a SECOM</h3>
   <p>Quando um boato sobre um serviço do GDF começa a circular muito, por exemplo, "a vacina acabou nos postos" ou "a água está contaminada", o sistema sinaliza a narrativa para a SECOM, compara com o que as agências de checagem já verificaram e mostra o dado oficial sobre o assunto.</p>
   <div class="cols">
     <div><h4>O que a triagem faz</h4><ul><li>Identifica narrativas, não pessoas.</li><li>Mostra o volume e onde o boato circula, em números agregados.</li><li>Junta o dado oficial que esclarece o tema.</li><li>Apoia a resposta pública com informação correta, pelos canais oficiais.</li></ul></div>
@@ -763,7 +1067,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
 
 <!-- ================= 8 CUIDADOS ================= -->
 <section class="part" id="cuidados" aria-labelledby="h-cuidados">
-  <div class="part-head"><span class="part-num" aria-hidden="true">9</span><h2 id="h-cuidados">Cuidados com dados pessoais</h2></div>
+  <div class="part-head"><span class="part-num" aria-hidden="true">10</span><h2 id="h-cuidados">Cuidados com dados pessoais</h2></div>
   <p class="lede">Escutar o cidadão exige cuidado redobrado. O que as pessoas dizem sobre o governo pode revelar sua opinião política, e a lei trata isso com o máximo rigor.</p>
 
   <div class="callout red">
@@ -777,13 +1081,16 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
     <div><h4>Não guardar perfis pessoais</h4><p>Só são registrados os nomes de contas institucionais, veículos de imprensa e páginas públicas de interesse jornalístico, numa lista aprovada pelo comitê.</p></div>
     <div><h4>Mostrar só o agregado</h4><p>Os painéis apresentam totais e percentuais por tema e região. Não há tela que mostre a manifestação de uma pessoa ligada ao seu nome.</p></div>
     <div><h4>Dar transparência</h4><p>O relatório de impacto, o aviso de privacidade, a lista de fontes e a metodologia dos índices ficam disponíveis ao público.</p></div>
+    <div><h4>Relatório de impacto antes, não depois</h4><p>Nenhum fluxo com dado pessoal entra em funcionamento sem relatório de impacto aprovado pelo encarregado.</p></div>
+    <div><h4>Proteger os pequenos números</h4><p>Quando há poucos casos numa região, o indicador é agrupado ou omitido, para que ninguém possa ser reconhecido.</p></div>
+    <div><h4>Incidente tem roteiro</h4><p>Plano de resposta combinado com a SGDI e o encarregado, com comunicação à ANPD e às pessoas afetadas quando couber.</p></div>
     <div><h4>Contratar com salvaguardas</h4><p>O serviço de escuta de redes é contratado separadamente, com fornecedor substituível, teto de gasto anual e cláusulas de proteção de dados.</p></div>
   </div>
 </section>
 
 <!-- ================= 9 ARQUITETURA ================= -->
 <section class="part" id="arquitetura" aria-labelledby="h-arq">
-  <div class="part-head"><span class="part-num" aria-hidden="true">10</span><h2 id="h-arq">A estrutura técnica</h2></div>
+  <div class="part-head"><span class="part-num" aria-hidden="true">11</span><h2 id="h-arq">A estrutura técnica</h2></div>
   <p class="lede">Por trás dos painéis há um caminho simples: os dados entram, são limpos e protegidos, viram indicadores e chegam a quem decide. As partes centrais usam software livre.</p>
 
   <figure>
@@ -852,11 +1159,24 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
     <div><h4>Funciona no celular, como aplicativo</h4><p>O painel é um aplicativo web instalável no celular (PWA): abre como aplicativo, avisa sobre alertas e não depende das lojas. Se um dia for preciso, pode virar aplicativo nativo.</p></div>
     <div><h4>Acessível a todos</h4><p>Segue o padrão eMAG e as diretrizes WCAG 2.1 AA, com testes em leitores de tela, alto contraste e Libras nos conteúdos principais.</p></div>
   </div>
+
+  <h3>O que a solução precisa fazer</h3>
+  <p>A contratação descreve capacidades, sem citar marca, para que mais de um fornecedor possa atender.</p>
+  <ul class="check">
+    <li>Guardar dados em tabelas, arquivos de sistemas e mapas, crescendo conforme a necessidade.</li>
+    <li>Carregar dados em lote e de forma contínua, com reprocessamento e aviso quando algo falhar.</li>
+    <li>Manter o catálogo de dados e de indicadores com responsável, definição, frequência e origem de cada número.</li>
+    <li>Controlar o acesso por perfil e por finalidade, com autenticação forte e registro de toda consulta.</li>
+    <li>Criptografar os dados guardados e em trânsito e separar os ambientes de desenvolvimento, teste e produção.</li>
+    <li>Publicar painéis acessíveis no computador e no celular e exportar dados abertos em formato legível por máquina.</li>
+    <li>Manter um ambiente de ciência de dados com versões dos modelos e registro das avaliações de impacto.</li>
+    <li>Ter plano de continuidade e cópias de segurança testadas.</li>
+  </ul>
 </section>
 
 <!-- ================= 10 PAINÉIS ================= -->
 <section class="part" id="paineis" aria-labelledby="h-pain">
-  <div class="part-head"><span class="part-num" aria-hidden="true">11</span><h2 id="h-pain">O que o Gabinete vai ver</h2></div>
+  <div class="part-head"><span class="part-num" aria-hidden="true">12</span><h2 id="h-pain">O que o Gabinete vai ver</h2></div>
   <p class="lede">Oito produtos, cada um respondendo a uma pergunta que o Gabinete faz hoje e que ainda depende de pedir relatório.</p>
 
   <div class="mock">
@@ -915,11 +1235,26 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
     </tbody>
   </table>
   </div>
+
+  <h3>Painéis da primeira leva, começando pela saúde</h3>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">Painel</th><th scope="col">Pergunta que responde</th><th scope="col">Fontes principais</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Saúde: acesso e espera</strong></td><td>Quantas pessoas esperam, por quanto tempo, em qual especialidade e Região de Saúde?</td><td>Secretaria de Saúde (Rede de Inteligência em Saúde), CNES</td></tr>
+      <tr><td><strong>Saúde: urgência e leitos</strong></td><td>Onde a emergência está sobrecarregada agora e o que esperar para os próximos dias?</td><td>Secretaria de Saúde, INMET</td></tr>
+      <tr><td><strong>Vigilância e clima</strong></td><td>Onde dengue e doenças respiratórias estão subindo e o que o clima indica?</td><td>Secretaria de Saúde, DataSUS, INMET</td></tr>
+      <tr><td><strong>Voz do cidadão</strong></td><td>O que mais gerou reclamação esta semana, em qual região e sobre qual serviço?</td><td>Ouvidoria (Participa DF), Central 156</td></tr>
+      <tr><td><strong>Território</strong></td><td>Como cada região está em saúde, renda, educação e serviços, comparada com as demais?</td><td>IPEDF, IBGE, secretarias</td></tr>
+      <tr><td><strong>Entregas e orçamento</strong></td><td>O que foi prometido, o que foi entregue e quanto foi gasto?</td><td>Agenda de entregas, Secretaria de Economia, Portal da Transparência</td></tr>
+    </tbody>
+  </table>
+  </div>
 </section>
 
 <!-- ================= 11 RITO ================= -->
 <section class="part" id="rito" aria-labelledby="h-rito">
-  <div class="part-head"><span class="part-num" aria-hidden="true">12</span><h2 id="h-rito">A rotina de dados no Gabinete</h2></div>
+  <div class="part-head"><span class="part-num" aria-hidden="true">13</span><h2 id="h-rito">A rotina de dados no Gabinete</h2></div>
   <p class="lede">Um painel que ninguém abre não muda nada. Os dados passam a fazer parte da cultura do Gabinete quando consultá-los vira compromisso de agenda, com hora marcada, responsável e registro do que foi decidido.</p>
 
   <div class="rito">
@@ -929,6 +1264,8 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
     <div><div class="when">Todo mês</div><div class="who">Governadora e secretariado</div><p>Reunião de resultados: tendências, entregas, comparação entre regiões e decisões registradas.</p></div>
     <div><div class="when">Periodicamente</div><div class="who">Casa Civil, CGTIC e comitê de ética</div><p>Revisão dos índices, das fontes e da qualidade dos dados, e publicação de dados abertos.</p></div>
   </div>
+
+  <div class="callout"><p><strong>Uma regra simples.</strong> Nenhum número é apresentado na reunião semanal se não estiver no painel. As secretarias passam a manter seus dados em dia, porque é ali que serão cobradas e também reconhecidas.</p></div>
 
   <h3>O que acontece quando um alerta dispara</h3>
   <div class="table-wrap">
@@ -946,9 +1283,11 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
 
 <!-- ================= 12 PASSOS ================= -->
 <section class="part" id="passos" aria-labelledby="h-passos">
-  <div class="part-head"><span class="part-num" aria-hidden="true">13</span><h2 id="h-passos">O caminho de implantação</h2></div>
+  <div class="part-head"><span class="part-num" aria-hidden="true">14</span><h2 id="h-passos">O caminho de implantação</h2></div>
   <p class="lede">A implantação segue uma sequência lógica. Cada etapa termina com algo visível para o Gabinete: um ato publicado, uma fonte conectada ou um painel em uso.</p>
 
+  <div class="callout green"><p><strong>Por onde começar: a saúde.</strong> É a área com mais dados, mais pressão da população e uma estrutura de inteligência pronta para ser parceira, a Rede de Inteligência em Saúde. Os primeiros painéis cruzam o que a saúde já produz com clima, assistência social e a voz do cidadão nas ouvidorias.</p></div>
+  <p>Cada etapa tem um critério para seguir: só se passa à próxima quando o anterior está cumprido. Algumas podem andar em paralelo.</p>
   <ol class="steps">
     <li class="step"><div class="n">0</div><div>
       <h3>Patrocínio e mandato</h3>
@@ -956,55 +1295,62 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
       <div class="deliv">
         <div><b>O que fazer</b><ul><li>Apresentar o projeto à Governadora e obter o patrocínio.</li><li>Designar o curador de dados da Casa Civil e o líder do Núcleo de Dados.</li><li>Levar a proposta ao CGTIC.</li></ul></div>
         <div><b>O que fica pronto</b><ul><li>Despacho de patrocínio da Governadora.</li><li>Portaria da Casa Civil publicada (Anexo B).</li></ul></div>
-      </div></div></li>
+      </div>
+      <p class="exit"><b>Critério para seguir:</b> Patrocínio formalizado e Núcleo de Dados designado.</p></div></li>
     <li class="step"><div class="n">1</div><div>
       <h3>Base normativa</h3>
       <p>Dar segurança jurídica para os dados começarem a chegar.</p>
       <div class="deliv">
         <div><b>O que fazer</b><ul><li>Incluir a Casa de Dados no PDTIC da Casa Civil.</li><li>Aprovar a resolução no CGTIC e a portaria conjunta com a SGDI.</li><li>Instalar o Comitê de Ética e Governança de IA.</li><li>Elaborar o relatório de impacto e classificar os modelos de IA.</li><li>Enviar a minuta de decreto à AJL e à PGDF.</li></ul></div>
         <div><b>O que fica pronto</b><ul><li>PDTIC atualizado, resolução e portaria conjunta publicadas.</li><li>Relatório de impacto assinado com o encarregado.</li></ul></div>
-      </div></div></li>
+      </div>
+      <p class="exit"><b>Critério para seguir:</b> Atos publicados no DODF e relatório de impacto assinado.</p></div></li>
     <li class="step"><div class="n">2</div><div>
       <h3>Fundação técnica</h3>
       <p>Montar o repositório de dados, integrado ao Ecossistema de Dados.</p>
       <div class="deliv">
         <div><b>O que fazer</b><ul><li>Preparar o ambiente com a SGDI, com login único e perfis por órgão.</li><li>Implantar o catálogo, os controles de qualidade e a proteção de dados pessoais.</li><li>Testar desempenho e segurança.</li></ul></div>
         <div><b>O que fica pronto</b><ul><li>Ambiente aprovado pela SGDI.</li><li>Catálogo com as primeiras fichas de fonte.</li></ul></div>
-      </div></div></li>
+      </div>
+      <p class="exit"><b>Critério para seguir:</b> Ambiente aprovado pela SGDI, com teste de segurança concluído.</p></div></li>
     <li class="step"><div class="n">3</div><div>
       <h3>Primeiras fontes e piloto do painel</h3>
-      <p>Mostrar resultado cedo, com o que já está disponível.</p>
+      <p>Mostrar resultado cedo, com o que já está disponível. O primeiro painel pode ser montado só com dados abertos, em paralelo às etapas anteriores.</p>
       <div class="deliv">
         <div><b>O que fazer</b><ul><li>Conectar Ouvidoria, relatórios de ouvidoria, dados abertos do DF, IBGE e IPEDF.</li><li>Colocar em teste o Painel da Governadora e o Radar do Cidadão, já com o IPS.</li><li>Iniciar o resumo da manhã e a conversa das 8h30.</li></ul></div>
         <div><b>O que fica pronto</b><ul><li>Painel em uso diário pelo Gabinete.</li><li>Primeiros alertas emitidos e respondidos.</li></ul></div>
-      </div></div></li>
+      </div>
+      <p class="exit"><b>Critério para seguir:</b> Gabinete usando o painel em pelo menos uma reunião por semana.</p></div></li>
     <li class="step"><div class="n">4</div><div>
       <h3>Rede de sensores ampliada</h3>
       <p>Trazer os órgãos prioritários e a conversa pública, seguindo a regra de ouro.</p>
       <div class="deliv">
-        <div><b>O que fazer</b><ul><li>Assinar termos com SES, SSP, SEEDF, SEMOB, CAESB, Obras, Terracap e Economia.</li><li>Conectar imprensa, buscas, Waze, avaliações públicas e YouTube.</li><li>Contratar a escuta de redes sociais, com relatório de impacto aprovado.</li><li>Abrir a Sala de Situação e a triagem de desinformação com a SECOM.</li></ul></div>
+        <div><b>O que fazer</b><ul><li>Integrar a saúde pela Rede de Inteligência em Saúde, com a portaria conjunta (Anexo E): acesso e espera, urgência e leitos, vigilância e clima.</li><li>Assinar termos com SSP, SEDES, SEEDF, SEMOB, CAESB, Obras, Terracap e Economia.</li><li>Conectar imprensa, buscas, Waze, avaliações públicas e YouTube.</li><li>Contratar a escuta de redes sociais, com relatório de impacto aprovado.</li><li>Abrir a Sala de Situação e a triagem de desinformação com a SECOM.</li></ul></div>
         <div><b>O que fica pronto</b><ul><li>Órgãos prioritários conectados.</li><li>IRR e Radar de Pauta, Reputação e Boatos em funcionamento.</li></ul></div>
-      </div></div></li>
+      </div>
+      <p class="exit"><b>Critério para seguir:</b> Painéis de saúde validados pela Secretaria de Saúde e usados na rotina semanal.</p></div></li>
     <li class="step"><div class="n">5</div><div>
       <h3>Institucionalização</h3>
       <p>Tornar o uso permanente, para que não dependa de pessoas específicas.</p>
       <div class="deliv">
         <div><b>O que fazer</b><ul><li>Publicar o decreto do Sistema Casa de Dados.</li><li>Formar servidores com a Escola de Governo (EGOV).</li><li>Publicar o Plano de Dados Abertos e a metodologia dos índices.</li></ul></div>
         <div><b>O que fica pronto</b><ul><li>Decreto publicado e rotina consolidada.</li><li>Primeiro relatório de transparência do comitê.</li></ul></div>
-      </div></div></li>
+      </div>
+      <p class="exit"><b>Critério para seguir:</b> Rotina cumprida por três ciclos mensais seguidos.</p></div></li>
     <li class="step"><div class="n">6</div><div>
       <h3>Escala e inteligência artificial</h3>
       <p>Passar de ver o que aconteceu para antecipar o que vai acontecer.</p>
       <div class="deliv">
         <div><b>O que fazer</b><ul><li>Previsão de demanda por região.</li><li>Consulta aos dados em linguagem natural para o Gabinete.</li><li>Experiências com o Centro de Inteligência Artificial mantido pela FAPDF.</li></ul></div>
         <div><b>O que fica pronto</b><ul><li>Previsões em uso nas reuniões de resultados.</li><li>Avaliação de impacto dos modelos de IA.</li></ul></div>
-      </div></div></li>
+      </div>
+      <p class="exit"><b>Critério para seguir:</b> Decisão do Comitê Executivo sobre a próxima área a integrar.</p></div></li>
   </ol>
 </section>
 
 <!-- ================= 13 PESSOAS ================= -->
 <section class="part" id="pessoas" aria-labelledby="h-pessoas">
-  <div class="part-head"><span class="part-num" aria-hidden="true">14</span><h2 id="h-pessoas">Pessoas e cultura</h2></div>
+  <div class="part-head"><span class="part-num" aria-hidden="true">15</span><h2 id="h-pessoas">Pessoas e cultura</h2></div>
   <p class="lede">A tecnologia resolve a parte mais fácil. A outra parte depende de gente: quem produz o dado, quem o interpreta e quem decide com ele.</p>
   <div class="cols">
     <div><h4>Núcleo de Inteligência de Dados</h4><p>Uma equipe enxuta na SUTEC: um líder de dados, cientistas e engenheiros de dados, um especialista em visualização, um especialista em privacidade trabalhando com o encarregado e analistas que conhecem cada área de governo.</p></div>
@@ -1017,7 +1363,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
 
 <!-- ================= 14 CONTRATAÇÃO ================= -->
 <section class="part" id="contratacao" aria-labelledby="h-contr">
-  <div class="part-head"><span class="part-num" aria-hidden="true">15</span><h2 id="h-contr">Contratação e custos</h2></div>
+  <div class="part-head"><span class="part-num" aria-hidden="true">16</span><h2 id="h-contr">Contratação e custos</h2></div>
   <p class="lede">O projeto usa software livre e conta com equipe própria. Os gastos externos ficam concentrados em serviços especializados e na escuta de redes sociais.</p>
   <div class="table-wrap">
   <table>
@@ -1031,12 +1377,19 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
     </tbody>
   </table>
   </div>
+  <p>Antes de contratar, o Estudo Técnico Preliminar responde, junto com a SGDI:</p>
+  <ul>
+    <li>se há atas de registro de preços ou contratos vigentes no GDF para armazenamento, processamento e visualização que possam ser aproveitados;</li>
+    <li>quais serviços precisam ser contratados, como engenharia de dados, sustentação e capacitação;</li>
+    <li>qual a pesquisa de preços e a fonte orçamentária, com a previsão no PDTIC da Casa Civil.</li>
+  </ul>
+  <p>Os contratos exigem formatos abertos e a devolução integral dos dados ao fim da vigência.</p>
   <p>Os valores serão estimados no Estudo Técnico Preliminar, a partir dos preços de serviço da SGDI e de pesquisa no PNCP. Preferimos não apresentar números antes de ter essa base.</p>
 </section>
 
 <!-- ================= 15 RISCOS ================= -->
 <section class="part" id="riscos" aria-labelledby="h-riscos">
-  <div class="part-head"><span class="part-num" aria-hidden="true">16</span><h2 id="h-riscos">Riscos e como evitá-los</h2></div>
+  <div class="part-head"><span class="part-num" aria-hidden="true">17</span><h2 id="h-riscos">Riscos e como evitá-los</h2></div>
   <div class="table-wrap">
   <table>
     <thead><tr><th scope="col">Risco</th><th scope="col">Chance</th><th scope="col">Impacto</th><th scope="col">Como evitar</th></tr></thead>
@@ -1045,6 +1398,8 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
       <tr><td>Uso eleitoral ou partidário dos dados</td><td><span class="chip ok">baixa</span></td><td><span class="chip risk">alto</span></td><td>Vedação expressa no decreto, perfis de acesso restritos, registro de todos os acessos e auditoria da CGDF</td></tr>
       <tr><td>Órgãos não enviarem dados</td><td><span class="chip risk">alta</span></td><td><span class="chip risk">alto</span></td><td>Patrocínio da Governadora, dever previsto no decreto, termos de compartilhamento e início pelos dados já públicos</td></tr>
       <tr><td>Confusão de papéis com a SGDI</td><td><span class="chip new">média</span></td><td><span class="chip new">médio</span></td><td>Portaria conjunta: padrões técnicos e integrações com a SGDI; uso e produtos com a Casa Civil</td></tr>
+      <tr><td>Números diferentes para a mesma coisa</td><td><span class="chip risk">alta</span></td><td><span class="chip new">médio</span></td><td>Catálogo com regra única de cálculo e validação do curador antes de publicar</td></tr>
+      <tr><td>Sobreposição com a Rede de Inteligência em Saúde</td><td><span class="chip new">média</span></td><td><span class="chip new">médio</span></td><td>Portaria conjunta: a Secretaria de Saúde continua dona dos dados e valida o que vai ao Gabinete</td></tr>
       <tr><td>Painel bonito, mas pouco usado</td><td><span class="chip new">média</span></td><td><span class="chip risk">alto</span></td><td>Rotina com hora marcada, medição de uso e desenho validado com o Gabinete</td></tr>
       <tr><td>A IA interpretar mal ironias, gírias e regionalismos</td><td><span class="chip new">média</span></td><td><span class="chip new">médio</span></td><td>Revisão humana dos alertas, treinamento com exemplos locais e taxa de acerto publicada</td></tr>
       <tr><td>Tratar crítica legítima como boato</td><td><span class="chip new">média</span></td><td><span class="chip risk">alto</span></td><td>Triagem só com checagem independente, revisão de servidor e regra de nunca pedir remoção</td></tr>
@@ -1058,7 +1413,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
 
 <!-- ================= 16 INDICADORES ================= -->
 <section class="part" id="indicadores" aria-labelledby="h-ind">
-  <div class="part-head"><span class="part-num" aria-hidden="true">17</span><h2 id="h-ind">Como saberemos que deu certo</h2></div>
+  <div class="part-head"><span class="part-num" aria-hidden="true">18</span><h2 id="h-ind">Como saberemos que deu certo</h2></div>
   <p class="lede">O sucesso não se mede pela quantidade de painéis, mas pelo uso que o Gabinete faz deles e pelo efeito nos serviços.</p>
   <div class="table-wrap">
   <table>
@@ -1066,6 +1421,9 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
     <tbody>
       <tr><td>Uso pelo Gabinete</td><td>Dias úteis em que a Governadora abriu o resumo da manhã</td><td>Pelo menos 80%</td></tr>
       <tr><td>Reuniões guiadas por dados</td><td>Reuniões do Gabinete que começam pelo painel</td><td>Pelo menos 70%</td></tr>
+      <tr><td>Resposta ao Gabinete</td><td>Perguntas do Gabinete respondidas direto pelo painel</td><td>Todas as que usam indicadores do catálogo</td></tr>
+      <tr><td>Catálogo</td><td>Indicadores com responsável, definição e origem registrados</td><td>100%</td></tr>
+      <tr><td>Proteção</td><td>Fluxos com dado pessoal e relatório de impacto aprovado</td><td>100%</td></tr>
       <tr><td>Agilidade</td><td>Tempo entre um alerta alto e a primeira resposta do órgão</td><td>Redução contínua</td></tr>
       <tr><td>Antecipação</td><td>Crises percebidas pela plataforma antes da imprensa</td><td>A maioria delas</td></tr>
       <tr><td>Cobertura</td><td>Fontes atualizadas com regularidade</td><td>Todos os órgãos prioritários</td></tr>
@@ -1081,7 +1439,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
 
 <!-- ================= 17 DECISÕES ================= -->
 <section class="part" id="decisoes" aria-labelledby="h-dec">
-  <div class="part-head"><span class="part-num" aria-hidden="true">18</span><h2 id="h-dec">Decisões sugeridas ao Gabinete</h2></div>
+  <div class="part-head"><span class="part-num" aria-hidden="true">19</span><h2 id="h-dec">Decisões sugeridas ao Gabinete</h2></div>
   <p class="lede">Algumas escolhas não são técnicas. Sugerimos que sejam avaliadas pela Governadora ou pelo titular da Casa Civil.</p>
   <ul class="check">
     <li>Patrocinar o projeto e adotar o resumo da manhã como rotina do Gabinete.</li>
@@ -1090,7 +1448,25 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
     <li>Definir o teto anual de gasto com a escuta de redes sociais.</li>
     <li>Escolher os órgãos prioritários que serão convidados primeiro.</li>
     <li>Autorizar o envio da minuta de decreto à AJL e à PGDF.</li>
+    <li>Começar pela saúde e firmar com a Secretaria de Saúde a portaria conjunta do fluxo de dados (Anexo E).</li>
+    <li>Indicar quem preside o Comitê Executivo da Casa de Dados.</li>
   </ul>
+
+  <h3>Pontos a confirmar</h3>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">O que confirmar</th><th scope="col">Quem pode responder</th></tr></thead>
+    <tbody>
+      <tr><td>Número e data do Regimento Interno vigente da Casa Civil, e se foi atualizado depois das reestruturações de 2026</td><td>Assessoria Jurídico-Legislativa</td></tr>
+      <tr><td>Texto publicado do Decreto nº 48.924/2026 (Rede de Inteligência em Saúde) e o papel de cada unidade</td><td>Assessoria Jurídico-Legislativa e Secretaria de Saúde</td></tr>
+      <tr><td>Bases da saúde já integradas pelo CIEGES-DF e em que nível de agregação</td><td>Secretaria de Saúde e CIEGES-DF</td></tr>
+      <tr><td>Instalação da Comissão de Curadores e nomes dos curadores dos órgãos prioritários</td><td>SUTEC com a SGDI</td></tr>
+      <tr><td>Quem exerce, hoje, a função de encarregado de dados responsável pela Casa de Dados</td><td>Casa Civil</td></tr>
+      <tr><td>Situação da revisão do Decreto nº 38.354/2017 (dados abertos)</td><td>SUTEC com a CGDF</td></tr>
+      <tr><td>Previsão da Casa de Dados no PDTIC vigente da Casa Civil</td><td>SUTEC</td></tr>
+    </tbody>
+  </table>
+  </div>
 </section>
 
 <!-- ================= ANEXO A ================= -->
@@ -1206,6 +1582,45 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
     <li>Decreto nº 39.736/2019: Política de Governança Pública e Compliance.</li>
     <li>Leis federais nº 13.709/2018 (LGPD), 12.527/2011 (LAI), 12.965/2014 (Marco Civil), 9.504/1997 (Eleições), 14.133/2021 (Licitações) e 14.129/2021 (Governo Digital).</li>
   </ul>
+</section>
+
+<!-- ================= ANEXO E ================= -->
+<section class="part" id="anexo-e" aria-labelledby="h-ae">
+  <div class="part-head"><span class="part-num" aria-hidden="true">E</span><h2 id="h-ae">Minuta de portaria conjunta da saúde</h2></div>
+  <p class="note">Ato conjunto da Casa Civil e da Secretaria de Saúde para a primeira frente da Casa de Dados. Conferir o Decreto nº 48.924/2026 antes da tramitação.</p>
+  <div class="minuta">
+    <p class="titulo">PORTARIA CONJUNTA Nº ____, DE ____ DE __________ DE ____</p>
+    <p class="ementa">Dispõe sobre o fluxo de dados da saúde para a Casa de Dados.</p>
+    <p>O(A) TITULAR DA CASA CIVIL DO DISTRITO FEDERAL e o(a) SECRETÁRIO(A) DE ESTADO DE SAÚDE DO DISTRITO FEDERAL, no uso de suas atribuições, tendo em vista o Decreto nº 48.902, de 2026, e o Decreto nº 48.924, de 2026, RESOLVEM:</p>
+    <p><strong>Art. 1º</strong> A Secretaria de Estado de Saúde, por meio da Rede de Inteligência em Saúde, disponibilizará à Casa de Dados os indicadores relacionados no Anexo desta Portaria Conjunta, com a periodicidade e o nível de agregação nele definidos.</p>
+    <p><strong>Art. 2º</strong> Os dados serão disponibilizados agregados por unidade de saúde, Região de Saúde e Região Administrativa, ressalvadas as hipóteses em que o cruzamento com dados de outros órgãos exija dados pseudonimizados, mediante relatório de impacto específico.</p>
+    <p><strong>Art. 3º</strong> Compete à Secretaria de Estado de Saúde validar os indicadores de saúde antes de sua apresentação ao Gabinete da Governadora.</p>
+    <p><strong>Art. 4º</strong> A Secretaria de Estado de Saúde mantém a titularidade e a curadoria de negócio dos dados, cabendo à Casa Civil a guarda segura e o uso restrito às finalidades desta Portaria Conjunta.</p>
+    <p><strong>Art. 5º</strong> Esta Portaria Conjunta entra em vigor na data de sua publicação.</p>
+    <p class="titulo">ANEXO: LISTA INICIAL DE INDICADORES</p>
+    <p class="inc">I – fila e tempo de espera por especialidade;</p>
+    <p class="inc">II – ocupação de leitos gerais e de UTI;</p>
+    <p class="inc">III – atendimentos e tempo de permanência nas emergências;</p>
+    <p class="inc">IV – casos notificados de arboviroses e de síndromes respiratórias;</p>
+    <p class="inc">V – cobertura da atenção primária; e</p>
+    <p class="inc">VI – faltas em consultas e cirurgias agendadas.</p>
+  </div>
+</section>
+
+<!-- ================= ANEXO F ================= -->
+<section class="part" id="anexo-f" aria-labelledby="h-af">
+  <div class="part-head"><span class="part-num" aria-hidden="true">F</span><h2 id="h-af">Cláusulas essenciais do termo de compartilhamento</h2></div>
+  <p>Para órgãos de fora do Executivo distrital, ou para bases com dado pessoal, o termo de compartilhamento deve conter, no mínimo:</p>
+  <ol>
+    <li>Objeto e finalidade específica do uso dos dados.</li>
+    <li>Base legal do tratamento e do compartilhamento, nos termos da LGPD.</li>
+    <li>Relação das bases e campos, nível de agregação e periodicidade de envio.</li>
+    <li>Medidas de segurança: criptografia, controle de acesso e registro de acessos.</li>
+    <li>Proibição de repasse a terceiros e de uso para outra finalidade.</li>
+    <li>Tempo de guarda e forma de eliminação ao fim desse tempo.</li>
+    <li>Responsáveis de cada parte e procedimento em caso de incidente.</li>
+    <li>Vigência, renovação e hipóteses de suspensão.</li>
+  </ol>
   <footer class="doc">
     <p>Casa de Dados · Projeto executivo · versão para validação interna. Elaborado pela Subsecretaria de Tecnologia da Informação da Casa Civil. Documento de trabalho: não substitui atos publicados no DODF.</p>
   </footer>
