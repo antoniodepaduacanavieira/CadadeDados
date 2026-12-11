@@ -1234,10 +1234,11 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
 <!-- ================= 7 INTELIGÊNCIA ================= -->
 <section class="part" id="inteligencia" aria-labelledby="h-intel">
   <div class="part-head"><span class="part-num" aria-hidden="true">9</span><h2 id="h-intel">Como o dado vira inteligência</h2></div>
-  <p class="lede">Dados soltos não ajudam quem decide. A Casa de Dados os transforma em poucos números fáceis de ler, com regras públicas, para que qualquer pessoa entenda por que um alerta foi disparado.</p>
+  <p class="lede">Milhares de registros por dia não ajudam quem decide; o que ajuda é saber quais poucos merecem atenção agora. A Casa de Dados faz essa filtragem em quatro movimentos: percebe o que foge do normal, resume a situação em dois índices, entende sobre o que a população está falando e separa o que é boato do que é fato. Tudo com regras públicas, para que qualquer pessoa entenda por que um alerta foi disparado.</p>
 
   <h3>9.1 Percebendo o que é fora do normal</h3>
-  <p>Todo serviço tem um ritmo. Uma UPA recebe mais reclamações às segundas-feiras; a falta de água aumenta na seca. O sistema aprende esse ritmo de cada tema em cada região e compara o dia de hoje com as semanas anteriores. Quando o volume foge muito do esperado, ele sinaliza. Usamos um método estatístico resistente a picos isolados (o chamado z-score robusto), para não confundir um dia atípico com um problema real.</p>
+  <p>Todo serviço tem um ritmo próprio. Uma UPA recebe mais reclamações às segundas-feiras; a procura por atendimento respiratório sobe no frio; a dengue cresce com as chuvas. O sistema aprende esse ritmo para cada tema em cada região e compara o dia de hoje com o que seria esperado. Quando o volume foge muito do normal, ele sinaliza. O método estatístico usado (o chamado z-score robusto) não se deixa enganar por um pico isolado, para que um dia atípico não seja confundido com um problema real.</p>
+  <p>O resultado é simples de ler: em vez de uma pilha de reclamações, o Gabinete vê apenas o que saiu do padrão, onde e desde quando.</p>
 
   <div class="fio"><p class="fio-selo"><span class="vi-selo">Caso Vale do Ipê</span></p><p><strong>As detecções da semana.</strong> Cada sinal foi percebido por uma regra diferente, e a inteligência nasceu do encontro entre eles.</p>
   <div class="table-wrap"><table class="det">
@@ -1252,6 +1253,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   </table></div></div>
 
   <h3>9.2 Os dois índices do painel</h3>
+  <p>Dois números resumem a situação de cada tema em cada região. O primeiro responde se o serviço está sob pressão; o segundo, se o problema está virando assunto público. Juntos, dizem ao Gabinete o que olhar primeiro.</p>
   <div class="index-card">
     <h4>Índice de Pressão de Serviço (IPS)</h4>
     <p class="q">Quanto um serviço está sendo cobrado pela população, neste lugar, agora?</p>
@@ -1284,10 +1286,11 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   <div class="fio"><p class="fio-selo"><span class="vi-selo">Caso Vale do Ipê</span></p><p><strong>Os índices na prática.</strong> Na quarta, saúde em Vale do Ipê: volume fora do normal 0,9, atraso nas respostas 0,7 e reincidência 0,6.</p><div class="formula">IPS = 0,5 × 0,9 + 0,3 × 0,7 + 0,2 × 0,6 = <b>0,78</b></div><p>Alerta médio, perto do alto. O IRR do tema ainda era 0,52: problema real, pouco debatido, a melhor hora de agir. Na quinta, com o boato, as menções foram a 0,9, o tom negativo a 0,8 e o alcance a 0,7; saúde tem gravidade 1.</p><div class="formula">IRR = 0,35 × 0,9 + 0,25 × 0,8 + 0,25 × 0,7 + 0,15 × 1 = <b>0,84</b></div><p>Alerta alto, comunicado ao Gabinete.</p></div>
 
   <h3>9.3 Temas e tom da conversa</h3>
-  <p>Modelos de linguagem treinados em português do Brasil leem os textos e os classificam por tema (por exemplo, "falta de água" ou "fila em UPA") e por tom (positivo, neutro ou negativo). Servidores revisam amostras com frequência para corrigir erros com ironia, gírias e expressões regionais. A meta de acerto é publicada, e nenhum modelo é usado sem a classificação de risco feita com a SGDI e a revisão do encarregado de dados.</p>
+  <p>Ninguém consegue ler, todos os dias, milhares de manifestações, comentários e matérias. Modelos de linguagem treinados em português do Brasil fazem essa primeira leitura: classificam cada texto por tema (por exemplo, "fila em UPA" ou "buraco na via") e por tom (positivo, neutro ou negativo). Assim, o painel mostra do que a população está falando e com que humor, por região.</p>
+  <p>A máquina não decide sozinha. Servidores revisam amostras com frequência para corrigir erros com ironia, gírias e expressões regionais, a meta de acerto é publicada, e nenhum modelo entra em uso sem a classificação de risco feita com a SGDI e a revisão do encarregado de dados.</p>
 
   <h3>9.4 Triagem de desinformação para a SECOM</h3>
-  <p>Quando um boato sobre um serviço do GDF começa a circular muito, por exemplo, "a vacina acabou nos postos" ou "a água está contaminada", o sistema sinaliza a narrativa para a SECOM, compara com o que as agências de checagem já verificaram e mostra o dado oficial sobre o assunto.</p>
+  <p>Um boato sobre um serviço público pode gerar pânico, corrida a postos e desgaste em poucas horas. Quando uma narrativa como "a vacina acabou nos postos" ou "a UPA fechou" começa a ganhar alcance, o sistema avisa a SECOM, mostra o que as agências de checagem já verificaram e reúne o dado oficial sobre o assunto. A resposta sai rápido, com informação correta e pelos canais do governo.</p>
   <div class="cols">
     <div><h4>O que a triagem faz</h4><ul><li>Identifica narrativas, não pessoas.</li><li>Mostra o volume e onde o boato circula, em números agregados.</li><li>Junta o dado oficial que esclarece o tema.</li><li>Apoia a resposta pública com informação correta, pelos canais oficiais.</li></ul></div>
     <div><h4>O que a triagem nunca faz</h4><ul><li>Pedir remoção de conteúdo.</li><li>Denunciar ou identificar quem publicou.</li><li>Tratar crítica legítima como desinformação.</li><li>Agir sem revisão de um servidor.</li></ul></div>
@@ -1322,7 +1325,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
 <!-- ================= 9 ARQUITETURA ================= -->
 <section class="part" id="arquitetura" aria-labelledby="h-arq">
   <div class="part-head"><span class="part-num" aria-hidden="true">11</span><h2 id="h-arq">A estrutura técnica</h2></div>
-  <p class="lede">Por trás dos painéis há um caminho simples: os dados entram, são limpos e protegidos, viram indicadores e chegam a quem decide. As partes centrais usam software livre.</p>
+  <p class="lede">Por trás dos painéis há um caminho simples de explicar: os dados entram, são protegidos e organizados, viram indicadores e chegam a quem decide. Cada etapa tem uma função clara, e a segurança acompanha o dado do começo ao fim.</p>
 
   <figure>
     <svg viewBox="0 0 1040 470" role="img" aria-labelledby="arq-t arq-d" style="width:100%;height:auto">
@@ -1387,14 +1390,13 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
 
   <h3>Escolhas que importam para o Gabinete</h3>
   <div class="cols">
-    <div><h4>Os dados ficam sob controle do governo</h4><p>Quem acessa, para que usa e por quanto tempo guarda é sempre decidido pelo governo. Os dados do cidadão não são cedidos nem usados por terceiros.</p></div>
-    <div><h4>Sem pagar por usuário</h4><p>As peças centrais usam software livre. Ampliar o acesso a mais secretários não aumenta o custo de licenças.</p></div>
-    <div><h4>Funciona no celular, como aplicativo</h4><p>O painel é um aplicativo web instalável no celular (PWA): abre como aplicativo, avisa sobre alertas e não depende das lojas. Se um dia for preciso, pode virar aplicativo nativo.</p></div>
-    <div><h4>Acessível a todos</h4><p>Segue o padrão eMAG e as diretrizes WCAG 2.1 AA, com testes em leitores de tela, alto contraste e Libras nos conteúdos principais.</p></div>
+    <div><h4>Os dados ficam sob controle do governo</h4><p>Quem acessa, para que usa e por quanto tempo guarda é sempre decisão do governo. Os dados do cidadão não são cedidos, vendidos nem usados por terceiros, e todo acesso fica registrado.</p></div>
+    <div><h4>Funciona no celular, como aplicativo</h4><p>O painel abre no celular como um aplicativo, avisa sobre alertas e não depende das lojas de aplicativos. Quem decide consulta a informação onde estiver, sem precisar de computador.</p></div>
+    <div><h4>Acessível a todos</h4><p>Segue o padrão de acessibilidade do governo (eMAG) e as diretrizes internacionais WCAG 2.1 AA, com testes em leitores de tela, alto contraste e Libras nos conteúdos principais.</p></div>
   </div>
 
   <h3>O que a solução precisa fazer</h3>
-  <p>A contratação descreve capacidades, sem citar marca, para que mais de um fornecedor possa atender.</p>
+  <p>A contratação descreve o que a solução precisa entregar, e não qual produto comprar. Assim, mais de um fornecedor pode atender e o governo não fica preso a uma única empresa.</p>
   <ul class="check">
     <li>Guardar dados em tabelas, arquivos de sistemas e mapas, crescendo conforme a necessidade.</li>
     <li>Carregar dados em lote e de forma contínua, com reprocessamento e aviso quando algo falhar.</li>
@@ -1810,7 +1812,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
       <tr><td>Proteção de dados pessoais</td><td>Microsoft Presidio adaptado ao português (CPF, CNPJ, telefone, e-mail, endereço) e regras próprias</td><td>Apagar dados pessoais na entrada</td></tr>
       <tr><td>Inteligência artificial</td><td>Modelos BERTimbau e XLM-R para tema e tom, BERTopic, modelo aberto para resumos, MLflow para controle de versões dos modelos</td><td>Controle do governo sobre os dados e os modelos</td></tr>
       <tr><td>Qualidade e catálogo</td><td>dbt, testes de qualidade, OpenMetadata</td><td>Saber de onde veio cada número</td></tr>
-      <tr><td>Visualização</td><td>Painel executivo próprio em PWA (React e MapLibre) e Superset ou Metabase para análises</td><td>Experiência feita para o Gabinete, sem licença por usuário</td></tr>
+      <tr><td>Visualização</td><td>Painel executivo próprio em PWA (React e MapLibre) e Superset ou Metabase para análises</td><td>Experiência feita para o Gabinete, no celular e no computador</td></tr>
       <tr><td>Identidade e segurança</td><td>Keycloak com login gov.br/GDF, perfis por órgão, autenticação em dois fatores, Vault para segredos, registro de acessos</td><td>Política de Segurança da Informação do DF</td></tr>
       <tr><td>Acessibilidade</td><td>eMAG e WCAG 2.1 AA, testes com leitores de tela, alto contraste, Libras</td><td>Obrigação legal e uso no celular</td></tr>
     </tbody>
