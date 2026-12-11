@@ -318,6 +318,53 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
 .caso-src{font-family:var(--sans);font-size:.76rem;color:var(--ink-2);margin:.4rem 0 0}
 @media print{#antecipar h3{break-after:avoid}#antecipar .chain-block{break-inside:avoid}.gains{grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem;break-inside:avoid}.caso{break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}.caso-lic{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 
+/* ---------- Caso Vale do Ipê ---------- */
+.vi-selo{display:inline-block;font-family:var(--sans);font-size:.76rem;font-weight:700;color:#fff;background:var(--cerrado);border-radius:999px;padding:.12rem .6rem;line-height:1.4;white-space:nowrap;vertical-align:.08em}
+.vi{max-width:var(--wide);background:var(--ceu);border-radius:10px;padding:1.2rem 1.3rem 1.3rem;margin:1.2rem 0 1.8rem}
+.vi-intro{max-width:var(--measure)}
+.vi-week{list-style:none;padding:0;margin:1rem 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.7rem}
+.vi-week li{margin:0;background:#fff;border:1px solid var(--line);border-radius:8px;padding:.8rem .85rem}
+.vi-week li:last-child{border-color:var(--ipe);background:var(--ipe-soft)}
+.vi-dia{font-family:var(--sans);font-size:.78rem;font-weight:700;color:var(--cerrado)}
+.vi-week h4{font-family:var(--sans);font-size:.98rem;line-height:1.25;margin:.15rem 0 .35rem;color:var(--planalto)}
+.vi-week p{font-size:.86rem;line-height:1.45;margin:0}
+.vi-chart{margin:1rem 0;background:#fff;border:1px solid var(--line);border-radius:8px;padding:.9rem 1rem .6rem}
+.vi-chart svg{display:block;max-width:52rem}
+.vi .vi-week,.vi .trail{max-width:none}
+.vi-chart figcaption{font-family:var(--sans);font-size:.82rem;color:var(--ink-2);margin-top:.4rem}
+.vi-cmp{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.vi-cmp>div{border-radius:8px;padding:.85rem 1rem;background:#fff}
+.vi-cmp>div:first-child{border-left:4px solid var(--alerta)}
+.vi-cmp>div:last-child{border-left:4px solid var(--cerrado)}
+.vi-cmp h4{font-family:var(--sans);font-size:1rem;margin:0 0 .3rem}
+.vi-cmp p{font-size:.92rem;margin:0}
+.fio{border-left:4px solid var(--cerrado);background:var(--cerrado-soft);padding:.85rem 1.15rem .9rem;border-radius:0 6px 6px 0;margin:1.4rem 0;max-width:var(--measure)}
+.fio-selo{margin:0 0 .45rem}
+.fio p:last-child{margin-bottom:0}
+.fio .formula{margin:.5rem 0 .7rem}
+@media (max-width:900px){.vi-week{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.vi-week,.vi-cmp{grid-template-columns:1fr}.vi{padding:1rem}}
+@media print{.vi,.vi-week li,.vi-selo,.fio,.vi-cmp>div{-webkit-print-color-adjust:exact;print-color-adjust:exact}.vi-week,.vi-chart,.vi-cmp,.fio{break-inside:avoid}.vi-week{grid-template-columns:repeat(5,minmax(0,1fr))}.vi-week p{font-size:.78rem}}
+
+.vi-sub{font-family:var(--sans);font-size:1.05rem;color:var(--planalto);margin:1.4rem 0 .3rem}
+.trail{list-style:none;padding:0;margin:.8rem 0 1.2rem;counter-reset:tr;position:relative}
+.trail li{counter-increment:tr;position:relative;margin:0 0 .55rem;padding:.7rem .95rem .75rem 3.2rem;background:#fff;border:1px solid var(--line);border-radius:8px}
+.trail li::before{content:counter(tr);position:absolute;left:.85rem;top:.72rem;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--planalto-2);color:#fff;font-family:var(--sans);font-weight:700;font-size:.85rem;display:flex;align-items:center;justify-content:center}
+.trail li:nth-child(n+5)::before{background:var(--planalto)}
+.trail li:last-child{border-color:var(--ipe);background:var(--ipe-soft)}
+.trail li:last-child::before{background:var(--ipe);color:#1D1600}
+.trail li:not(:last-child)::after{content:"";position:absolute;left:1.62rem;top:2.4rem;bottom:-.6rem;width:2px;background:#9FB7CF}
+.tr-h{display:flex;flex-wrap:wrap;gap:.2rem .7rem;align-items:baseline;font-family:var(--sans)}
+.tr-h b{font-size:1rem;color:var(--planalto)}
+.tr-h span{font-size:.8rem;color:var(--ink-2)}
+.trail p{font-size:.9rem;margin:.25rem 0 0}
+.tr-rec{font-family:var(--sans);font-size:.82rem!important;background:var(--ceu);border-radius:5px;padding:.4rem .6rem;color:var(--ink)}
+.det td:first-child{font-family:var(--sans);font-weight:700;white-space:nowrap}
+@media print{.trail li,.trail li::before{-webkit-print-color-adjust:exact;print-color-adjust:exact}.trail li{break-inside:avoid}.trail p{font-size:.8rem}.trail li{padding:.5rem .8rem .55rem 3rem;margin-bottom:.4rem}}
+.fio .table-wrap{margin:.6rem 0 0}
+@media print{.trail-block{break-inside:avoid}}
+.fio:has(.det){max-width:var(--wide)}
+
 /* ---------- Responsivo ---------- */
 @media (max-width:1000px){
   .layout{grid-template-columns:1fr}
@@ -600,13 +647,57 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
     </article>
   </div>
 
+  <h3>Um caso para acompanhar: Vale do Ipê</h3>
+  <p>Para mostrar como as peças se encaixam, usamos ao longo deste documento um caso fictício, montado com situações que o GDF conhece bem. Vale do Ipê é uma Região Administrativa inventada e os números são ilustrativos. Sempre que aparecer o selo <span class="vi-selo">Caso Vale do Ipê</span>, o texto mostra como aquela parte do projeto funciona nesta história.</p>
+  <div class="vi">
+    <p class="vi-intro"><strong>Dona Lúcia</strong>, 68 anos, mora em Vale do Ipê e trata a pressão e o diabetes na UBS do bairro. A UBS entrou em reforma, a obra parou, e o atendimento foi transferido para a UPA da região. Ao mesmo tempo, começa a estação de chuvas.</p>
+    <ol class="vi-week">
+      <li><span class="vi-dia">Segunda</span><h4>Sinais espalhados</h4><p>O INMET prevê calor e chuva. A Ouvidoria recebe o triplo do normal de reclamações de lixo e água parada na região. As notificações de dengue sobem 45%. A obra da UBS está sem execução financeira há dois meses.</p></li>
+      <li><span class="vi-dia">Terça</span><h4>Os sinais se encontram</h4><p>A Casa de Dados cruza as quatro fontes e marca Vale do Ipê como área de risco de dengue. O alerta médio vai para a Saúde e para o SLU.</p></li>
+      <li><span class="vi-dia">Quarta</span><h4>A fila aparece</h4><p>A espera na UPA passa de cinco horas e Dona Lúcia reclama no 162. O IPS de saúde na região chega a 0,78: problema real, ainda fora do noticiário.</p></li>
+      <li><span class="vi-dia">Quinta</span><h4>Surge um boato</h4><p>Circula em canais públicos que "a UPA fechou por falta de soro". O IRR salta para 0,84. A triagem confere com o dado oficial: a UPA está aberta e o estoque de soro é normal.</p></li>
+      <li><span class="vi-dia">Sexta</span><h4>Decisão às 8h30</h4><p>O resumo da manhã traz o alerta alto. A Casa Civil reúne Saúde, SLU, Obras e SECOM: tenda de hidratação, mutirão contra o mosquito, cobrança da obra da UBS e resposta pública ao boato, com o dado oficial.</p></li>
+    </ol>
+  <figure class="vi-chart">
+    <svg viewBox="0 0 640 228" width="100%" role="img" aria-labelledby="vi-ch-t vi-ch-d">
+      <title id="vi-ch-t">IPS e IRR de saúde em Vale do Ipê ao longo da semana</title>
+      <desc id="vi-ch-d">IPS: segunda 0,31; terça 0,55; quarta 0,78; quinta 0,83; sexta 0,86; semana seguinte 0,42. IRR: segunda 0,18; terça 0,24; quarta 0,52; quinta 0,84; sexta 0,80; semana seguinte 0,25.</desc>
+      <g font-family="Archivo, sans-serif" font-size="11" fill="#4A5568">
+        <line x1="60" y1="190" x2="540" y2="190" stroke="#CBD6E2"/>
+        <line x1="60" y1="105.0" x2="540" y2="105.0" stroke="#9AA8B8" stroke-dasharray="4 4"/>
+        <line x1="60" y1="54.0" x2="540" y2="54.0" stroke="#A63A26" stroke-dasharray="4 4" opacity=".6"/>
+        <text x="4" y="109.0">0,5 médio</text><text x="4" y="58.0">0,8 alto</text><text x="4" y="194">0</text>
+        <rect x="430" y="14" width="28" height="176" fill="#FFF4D1"/>
+        <text x="444" y="12" text-anchor="middle" fill="#172133" font-weight="700">decisão</text>
+        <text x="252" y="45.4" text-anchor="middle" fill="#172133">melhor hora de agir</text>
+        <text x="60" y="212" text-anchor="middle">Seg</text><text x="156" y="212" text-anchor="middle">Ter</text><text x="252" y="212" text-anchor="middle">Qua</text><text x="348" y="212" text-anchor="middle">Qui</text><text x="444" y="212" text-anchor="middle">Sex</text><text x="540" y="212" text-anchor="middle">Semana seguinte</text>
+      </g>
+      <polyline points="60,137.3 156,96.5 252,57.4 348,48.9 444,43.8 540,118.6" fill="none" stroke="#1E5A8C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="60" cy="137.3" r="5" fill="#1E5A8C" stroke="#fff" stroke-width="2"><title>IPS, Seg: 0,31</title></circle><circle cx="156" cy="96.5" r="5" fill="#1E5A8C" stroke="#fff" stroke-width="2"><title>IPS, Ter: 0,55</title></circle><circle cx="252" cy="57.4" r="5" fill="#1E5A8C" stroke="#fff" stroke-width="2"><title>IPS, Qua: 0,78</title></circle><circle cx="348" cy="48.9" r="5" fill="#1E5A8C" stroke="#fff" stroke-width="2"><title>IPS, Qui: 0,83</title></circle><circle cx="444" cy="43.8" r="5" fill="#1E5A8C" stroke="#fff" stroke-width="2"><title>IPS, Sex: 0,86</title></circle><circle cx="540" cy="118.6" r="5" fill="#1E5A8C" stroke="#fff" stroke-width="2"><title>IPS, Semana seguinte: 0,42</title></circle>
+      <polyline points="60,159.4 156,149.2 252,101.6 348,47.2 444,54.0 540,147.5" fill="none" stroke="#C2611F" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="60" cy="159.4" r="5" fill="#C2611F" stroke="#fff" stroke-width="2"><title>IRR, Seg: 0,18</title></circle><circle cx="156" cy="149.2" r="5" fill="#C2611F" stroke="#fff" stroke-width="2"><title>IRR, Ter: 0,24</title></circle><circle cx="252" cy="101.6" r="5" fill="#C2611F" stroke="#fff" stroke-width="2"><title>IRR, Qua: 0,52</title></circle><circle cx="348" cy="47.2" r="5" fill="#C2611F" stroke="#fff" stroke-width="2"><title>IRR, Qui: 0,84</title></circle><circle cx="444" cy="54.0" r="5" fill="#C2611F" stroke="#fff" stroke-width="2"><title>IRR, Sex: 0,80</title></circle><circle cx="540" cy="147.5" r="5" fill="#C2611F" stroke="#fff" stroke-width="2"><title>IRR, Semana seguinte: 0,25</title></circle>
+      <g font-family="Archivo, sans-serif" font-size="12" font-weight="700" fill="#172133">
+        <text x="552" y="122.6">IPS 0,42</text><text x="552" y="151.5">IRR 0,25</text>
+      </g>
+    </svg>
+    <figcaption>O IPS (azul) mostra a pressão sobre o serviço; o IRR (laranja), a repercussão pública. Na quarta, o problema já era real e ainda pouco debatido. Depois da decisão de sexta, os dois caem.</figcaption>
+  </figure>
+    <div class="trail-block">
+    <h4 class="vi-sub">A jornada de um dado: a reclamação de Dona Lúcia</h4>
+    <p class="vi-intro">Uma única ligação ao 162 mostra como o dado é consumido e muda de natureza a cada etapa, até virar inteligência na mesa de quem decide.</p>
+    <ol class="trail"><li><div class="tr-h"><b>Chegada</b><span>Entrada protegida</span></div><p>Dona Lúcia liga para o 162 na quarta, às 9h14.</p><p class="tr-rec">“Esperei mais de cinco horas na UPA de Vale do Ipê e fui embora sem atendimento.” Junto vêm nome, CPF, telefone e endereço.</p></li><li><div class="tr-h"><b>Dado original</b><span>Camada bruta</span></div><p>Antes de ser guardado, o registro perde o que identifica a pessoa.</p><p class="tr-rec">Manifestação A7F3 · canal 162 · quarta, 9h14 · Vale do Ipê · texto sem nome, CPF ou telefone</p></li><li><div class="tr-h"><b>Dado tratado</b><span>Camada tratada</span></div><p>O texto é lido, classificado e localizado. Registros repetidos são unidos.</p><p class="tr-rec">tema: fila em UPA · serviço: UPA Vale do Ipê · tom: negativo · Região de Saúde: Oeste</p></li><li><div class="tr-h"><b>Indicador</b><span>Camada pronta</span></div><p>A manifestação deixa de ser uma: vira parte de um número com dono e regra.</p><p class="tr-rec">312 manifestações de saúde em Vale do Ipê na semana · o normal seria 104 · 41% já vencidas</p></li><li><div class="tr-h"><b>Detecção</b><span>Sinal fora do normal</span></div><p>O sistema compara a semana com o ritmo esperado e dispara o índice.</p><p class="tr-rec">volume 3 vezes acima do esperado · IPS 0,78 · alerta médio para a Saúde</p></li><li><div class="tr-h"><b>Inteligência</b><span>Leitura cruzada</span></div><p>O indicador encontra os outros sinais e ganha explicação e tendência.</p><p class="tr-rec">dengue +45% · chuva prevista · UBS fechada com obra parada · boato do soro → “a pressão vem da UBS fechada e do início de um surto, e tende a piorar com a chuva”</p></li><li><div class="tr-h"><b>Decisão</b><span>Ação com responsável</span></div><p>A inteligência chega a quem decide, no formato de uma providência.</p><p class="tr-rec">sexta, 8h30 · Saúde, SLU, Obras e SECOM acionados · cada providência registrada no painel · IPS volta a 0,42</p></li></ol>
+    </div>
+    <div class="vi-cmp">
+      <div><h4>Sem a Casa de Dados</h4><p>Cada órgão vê só a sua parte. O problema aparece no domingo, numa reportagem sobre a UPA lotada, com o boato já espalhado e um requerimento a caminho na Câmara Legislativa. O governo passa a semana seguinte explicando.</p></div>
+      <div><h4>Com a Casa de Dados</h4><p>O governo age antes que exista manchete. Na semana seguinte, o IPS cai para 0,42, a fila volta ao normal e Dona Lúcia é atendida. O nome dela nunca aparece em painel algum.</p></div>
+    </div>
+  </div>
+
   <div class="chain-block">
   <h3>Do dado à decisão</h3>
-  <p>Um número isolado não diz nada. O valor está em juntar sinais de fontes diferentes, dar sentido a eles e entregá-los a quem pode agir. Aplicado à dengue, é este o caminho que a Casa de Dados percorre todos os dias.</p>
+  <p>Um número isolado não diz nada. O valor está em juntar sinais de fontes diferentes, dar sentido a eles e entregá-los a quem pode agir. No caso Vale do Ipê, é este o caminho que a Casa de Dados percorre todos os dias.</p>
   <ol class="chain" aria-label="Etapas que transformam dado em decisão">
     <li><b>Dado</b>Uma notificação de dengue numa UBS, a previsão de chuva do INMET, uma reclamação de água parada na Ouvidoria.</li>
-    <li><b>Informação</b>Os sinais organizados: casos prováveis subindo duas semanas seguidas na mesma Região Administrativa.</li>
-    <li><b>Conhecimento</b>O contexto: começo da estação chuvosa, padrão parecido com o de anos de epidemia e reclamações de lixo no mesmo lugar.</li>
+    <li><b>Informação</b>Os sinais organizados: notificações de dengue 45% acima da média em Vale do Ipê, com reclamações de água parada no mesmo lugar.</li>
+    <li><b>Conhecimento</b>O contexto: começo das chuvas, UBS fechada para obra e padrão parecido com o de anos de epidemia.</li>
     <li><b>Inteligência</b>A leitura para decidir: surto provável nas próximas semanas, com área definida e órgãos responsáveis.</li>
     <li><b>Decisão</b>Saúde e limpeza urbana em mutirão no lugar certo, hidratação preparada, população avisada e acompanhamento pela Casa Civil.</li>
   </ol>
@@ -983,6 +1074,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
     <li><div><h4>Avaliações públicas de serviços</h4><p>Reclame Aqui, Google Maps, lojas de aplicativos e vídeos públicos. Lidos de forma agregada, por serviço e por local.</p></div></li>
     <li><div><h4>Redes sociais abertas</h4><p>Somente por meio de APIs oficiais ou de fornecedor contratado, depois do relatório de impacto aprovado, sem contas falsas e sem coleta que desrespeite as regras das plataformas.</p></div></li>
   </ol>
+  <div class="fio"><p class="fio-selo"><span class="vi-selo">Caso Vale do Ipê</span></p><p>Os sinais vieram dos quatro degraus, nesta ordem: a Ouvidoria e o 162, com reclamações de lixo, água parada e fila; o INMET, as buscas por "sintomas de dengue" e a imprensa local; as avaliações públicas da UPA no Google Maps; e, por último, o boato em canais públicos, lido apenas como volume agregado. Os dois primeiros degraus bastaram para dar o alerta na terça.</p></div>
   <div class="legend"><span><span class="chip ok">conectar</span> acesso público ou já disponível</span><span><span class="chip new">termo</span> depende de termo de compartilhamento ou contrato</span><span><span class="chip risk">sensível</span> exige relatório de impacto e cuidado adicional</span></div>
 
   <h3>8.2 Dados do próprio governo</h3>
@@ -1078,6 +1170,18 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   <h3>9.1 Percebendo o que é fora do normal</h3>
   <p>Todo serviço tem um ritmo. Uma UPA recebe mais reclamações às segundas-feiras; a falta de água aumenta na seca. O sistema aprende esse ritmo de cada tema em cada região e compara o dia de hoje com as semanas anteriores. Quando o volume foge muito do esperado, ele sinaliza. Usamos um método estatístico resistente a picos isolados (o chamado z-score robusto), para não confundir um dia atípico com um problema real.</p>
 
+  <div class="fio"><p class="fio-selo"><span class="vi-selo">Caso Vale do Ipê</span></p><p><strong>As detecções da semana.</strong> Cada sinal foi percebido por uma regra diferente, e a inteligência nasceu do encontro entre eles.</p>
+  <div class="table-wrap"><table class="det">
+    <thead><tr><th scope="col">Dia</th><th scope="col">O que o sistema detectou</th><th scope="col">Como detectou</th><th scope="col">O que fez</th></tr></thead>
+    <tbody>
+      <tr><td>Segunda</td><td>Reclamações de lixo e água parada 3 vezes acima do normal; notificações de dengue 45% acima da média</td><td>Comparação com o ritmo esperado do tema e da região</td><td>Registro em observação</td></tr>
+      <tr><td>Terça</td><td>Os dois sinais na mesma área, com chuva prevista e UBS fechada</td><td>Cruzamento de fontes por região e semana</td><td>Alerta médio de risco de dengue para Saúde e SLU</td></tr>
+      <tr><td>Quarta</td><td>Fila na UPA e reclamações de saúde 3 vezes acima do normal</td><td>IPS de 0,78</td><td>Alerta médio de pressão de serviço para a Saúde</td></tr>
+      <tr><td>Quinta</td><td>Nova narrativa: “a UPA fechou por falta de soro”</td><td>Temas e tom da conversa pública; IRR de 0,84</td><td>Triagem de desinformação para a SECOM</td></tr>
+      <tr><td>Sexta</td><td>Pressão alta e repercussão alta no mesmo tema e lugar</td><td>IPS e IRR acima de 0,8 juntos</td><td>Alerta alto no resumo da manhã e reunião da Casa Civil</td></tr>
+    </tbody>
+  </table></div></div>
+
   <h3>9.2 Os dois índices do painel</h3>
   <div class="index-card">
     <h4>Índice de Pressão de Serviço (IPS)</h4>
@@ -1108,6 +1212,8 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
 
   <div class="callout"><p><strong>Os dois índices andam juntos.</strong> Um IPS alto com IRR baixo indica um problema real que ainda não chegou ao debate público: é a melhor hora de resolver. Um IRR alto com IPS baixo pode indicar um boato, e por isso aciona a triagem de desinformação descrita a seguir.</p></div>
 
+  <div class="fio"><p class="fio-selo"><span class="vi-selo">Caso Vale do Ipê</span></p><p><strong>Os índices na prática.</strong> Na quarta, saúde em Vale do Ipê: volume fora do normal 0,9, atraso nas respostas 0,7 e reincidência 0,6.</p><div class="formula">IPS = 0,5 × 0,9 + 0,3 × 0,7 + 0,2 × 0,6 = <b>0,78</b></div><p>Alerta médio, perto do alto. O IRR do tema ainda era 0,52: problema real, pouco debatido, a melhor hora de agir. Na quinta, com o boato, as menções foram a 0,9, o tom negativo a 0,8 e o alcance a 0,7; saúde tem gravidade 1.</p><div class="formula">IRR = 0,35 × 0,9 + 0,25 × 0,8 + 0,25 × 0,7 + 0,15 × 1 = <b>0,84</b></div><p>Alerta alto, comunicado ao Gabinete.</p></div>
+
   <h3>9.3 Temas e tom da conversa</h3>
   <p>Modelos de linguagem treinados em português do Brasil leem os textos e os classificam por tema (por exemplo, "falta de água" ou "fila em UPA") e por tom (positivo, neutro ou negativo). Servidores revisam amostras com frequência para corrigir erros com ironia, gírias e expressões regionais. A meta de acerto é publicada, e nenhum modelo é usado sem passar pelo comitê de ética e IA.</p>
 
@@ -1117,6 +1223,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
     <div><h4>O que a triagem faz</h4><ul><li>Identifica narrativas, não pessoas.</li><li>Mostra o volume e onde o boato circula, em números agregados.</li><li>Junta o dado oficial que esclarece o tema.</li><li>Apoia a resposta pública com informação correta, pelos canais oficiais.</li></ul></div>
     <div><h4>O que a triagem nunca faz</h4><ul><li>Pedir remoção de conteúdo.</li><li>Denunciar ou identificar quem publicou.</li><li>Tratar crítica legítima como desinformação.</li><li>Agir sem revisão de um servidor.</li></ul></div>
   </div>
+  <div class="fio"><p class="fio-selo"><span class="vi-selo">Caso Vale do Ipê</span></p><p>Na quinta, a triagem identificou a narrativa "a UPA fechou por falta de soro", mostrou à SECOM onde e quanto ela circulava, em números, e juntou o dado oficial: UPA aberta e estoque de soro normal. Um servidor revisou, e a resposta saiu pelos canais oficiais na mesma manhã. Ninguém foi identificado, denunciado ou teve conteúdo removido.</p></div>
 </section>
 
 <!-- ================= 8 CUIDADOS ================= -->
@@ -1140,6 +1247,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
     <div><h4>Incidente tem roteiro</h4><p>Plano de resposta combinado com a SGDI e o encarregado, com comunicação à ANPD e às pessoas afetadas quando couber.</p></div>
     <div><h4>Contratar com salvaguardas</h4><p>O serviço de escuta de redes é contratado separadamente, com fornecedor substituível, teto de gasto anual e cláusulas de proteção de dados.</p></div>
   </div>
+  <div class="fio"><p class="fio-selo"><span class="vi-selo">Caso Vale do Ipê</span></p><p>A reclamação de Dona Lúcia no 162 tinha nome, CPF, telefone e endereço. Na entrada, esses dados são apagados ou trocados por códigos. O que chega ao painel é "fila em UPA, Vale do Ipê, tom negativo", somado a outras 311 manifestações. A Ouvidoria continua respondendo a ela pelo canal de sempre; a Casa de Dados só enxerga o conjunto.</p></div>
 </section>
 
 <!-- ================= 9 ARQUITETURA ================= -->
@@ -1206,6 +1314,8 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
     <figcaption>O desenho segue a arquitetura técnica do projeto (MongoDB para documentos, PostgreSQL com PostGIS para análises e mapas) e respeita os padrões que a SGDI definir para o Ecossistema de Dados. A ficha técnica completa está no Anexo C.</figcaption>
   </figure>
 
+  <div class="fio"><p class="fio-selo"><span class="vi-selo">Caso Vale do Ipê</span></p><p>A reclamação de Dona Lúcia percorre o desenho acima da esquerda para a direita. Entra pelo 162 e perde nome, CPF e telefone na entrada protegida. Fica guardada como dado original, vira dado tratado com tema, tom e região, e soma-se aos indicadores prontos de Vale do Ipê. A camada de inteligência detecta que o volume está fora do normal e calcula o IPS. O alerta chega ao Painel da Governadora e à Sala de Situação. Cada acesso a esse caminho fica registrado.</p></div>
+
   <h3>Escolhas que importam para o Gabinete</h3>
   <div class="cols">
     <div><h4>Os dados ficam sob controle do governo</h4><p>Quem acessa, para que usa e por quanto tempo guarda é sempre decidido pelo governo. Os dados do cidadão não são cedidos nem usados por terceiros.</p></div>
@@ -1240,12 +1350,12 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
         <div class="kpi hot"><span>Alertas ativos</span><b>3</b></div>
         <div class="kpi"><span>Manifestações nas últimas 24h</span><b>1.284</b></div>
         <div class="kpi"><span>Respondidas a tempo</span><b>87%</b></div>
-        <div class="kpi"><span>Maior IRR do dia</span><b>0,62</b></div>
+        <div class="kpi"><span>Maior IRR do dia</span><b>0,80</b></div>
       </div>
       <div class="panes">
         <div class="pane">
           <h5>Alertas do dia (IPS)</h5>
-          <div class="alert-row"><span class="dot h"></span><span>Dengue em alta · Sol Nascente</span><span>0,86</span></div>
+          <div class="alert-row"><span class="dot h"></span><span>Saúde e dengue · Vale do Ipê</span><span>0,86</span></div>
           <div class="alert-row"><span class="dot m"></span><span>Fila de UPA · Ceilândia</span><span>0,71</span></div>
           <div class="alert-row"><span class="dot m"></span><span>Linha de ônibus atrasada · Gama</span><span>0,58</span></div>
           <div class="alert-row"><span class="dot l"></span><span>Iluminação · Samambaia</span><span>0,41</span></div>
@@ -1254,7 +1364,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
           <h5>Pressão de serviço por região</h5>
           <svg viewBox="0 0 200 110" width="100%" aria-hidden="true">
             <g font-size="8.5" fill="#CFE0F0">
-              <text x="0" y="12">Sol Nascente</text><rect x="70" y="4" width="120" height="10" rx="2" fill="#F26B4F"/>
+              <text x="0" y="12">Vale do Ipê</text><rect x="70" y="4" width="120" height="10" rx="2" fill="#F26B4F"/>
               <text x="0" y="32">Ceilândia</text><rect x="70" y="24" width="96" height="10" rx="2" fill="#E9A800"/>
               <text x="0" y="52">Gama</text><rect x="70" y="44" width="78" height="10" rx="2" fill="#E9A800"/>
               <text x="0" y="72">Samambaia</text><rect x="70" y="64" width="60" height="10" rx="2" fill="#7FB069"/>
@@ -1266,13 +1376,15 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
     </div>
     <div class="phone" role="img" aria-label="Exemplo ilustrativo do resumo diário no celular">
       <h5>Bom dia, Governadora</h5>
-      <div class="card"><b>1 alerta alto</b><br>Casos de dengue em alta no Sol Nascente pela segunda semana. Saúde e SLU já foram acionadas.</div>
-      <div class="card"><b>Boato em circulação</b><br>Mensagem falsa sobre falta de vacinas. SECOM já tem o dado oficial para responder.</div>
+      <div class="card"><b>1 alerta alto</b><br>Vale do Ipê: dengue em alta e espera de cinco horas na UPA. Saúde e SLU já foram acionadas.</div>
+      <div class="card"><b>Boato em circulação</b><br>Mensagem falsa diz que a UPA de Vale do Ipê fechou por falta de soro. SECOM já tem o dado oficial.</div>
       <div class="card"><b>Na imprensa</b><br>Três matérias sobre filas em UPAs, com tom negativo em alta.</div>
       <div class="card"><b>Obras</b><br>Duas obras em dia, uma com risco de atraso.</div>
     </div>
   </div>
   <p class="note">Telas ilustrativas, com números fictícios. O desenho final será validado com o Gabinete.</p>
+  <div class="fio"><p class="fio-selo"><span class="vi-selo">Caso Vale do Ipê</span></p><p>As telas acima mostram a manhã de sexta-feira do caso: o alerta alto de saúde em Vale do Ipê no topo da lista, o boato do soro no resumo do celular e o IRR do dia em 0,80, já caindo depois da resposta da SECOM.</p></div>
+
 
   <div class="table-wrap">
   <table>
@@ -1333,6 +1445,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   </table>
   </div>
   <p class="note">A urgência de cada nível será definida em portaria da Casa Civil, depois de conversa com os órgãos prioritários.</p>
+  <div class="fio"><p class="fio-selo"><span class="vi-selo">Caso Vale do Ipê</span></p><p>Na sexta, o alerta alto chegou no resumo das 7h30. Às 8h30, a Casa Civil decidiu quem fazia o quê e registrou no painel: Saúde, com tenda de hidratação e reforço de equipe na UPA; SLU e Vigilância Ambiental, com mutirão contra o mosquito; Obras, com a retomada da UBS; SECOM, com a resposta ao boato. Na reunião semanal seguinte, a primeira tela foi o IPS de Vale do Ipê em queda.</p></div>
 </section>
 
 <!-- ================= 12 PASSOS ================= -->
@@ -1489,6 +1602,8 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   </table>
   </div>
   <p class="note">Metas iniciais, a ajustar depois da primeira medição.</p>
+  <div class="fio"><p class="fio-selo"><span class="vi-selo">Caso Vale do Ipê</span></p><p>No caso, três indicadores contam a história: a crise foi percebida antes da imprensa (antecipação), a primeira resposta da Saúde veio no mesmo dia do alerta alto (agilidade) e as manifestações sobre a UPA voltaram a ser respondidas a tempo (efeito no serviço).</p></div>
+
 </section>
 
 <!-- ================= 17 DECISÕES ================= -->
