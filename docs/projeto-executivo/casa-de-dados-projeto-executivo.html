@@ -423,6 +423,41 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   a{color:inherit;text-decoration:none}
   .mock{grid-template-columns:1.6fr .8fr}
 }
+/* ---------- Seção 12: painéis ---------- */
+.mk{display:inline-grid;place-items:center;width:1.25rem;height:1.25rem;border-radius:50%;background:var(--ipe);color:#1D1600;font-family:var(--sans);font-weight:800;font-size:.72rem;line-height:1;margin-right:.35rem;vertical-align:.08em;flex:none}
+.mk-legend{list-style:none;padding:0;margin:.4rem 0 1.4rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:.7rem 1.6rem;max-width:var(--wide)}
+.mk-legend li{display:grid;grid-template-columns:1.6rem 1fr;gap:.2rem;margin:0;font-family:var(--sans);font-size:.88rem;line-height:1.42}
+.mk-legend b{display:block;color:var(--planalto)}
+.drill{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.2rem;margin:1.2rem 0 .6rem;max-width:var(--wide)}
+.drill .phone{margin:0;max-width:none;position:relative;display:flex;flex-direction:column}
+.drill .phone + .phone::before{content:"";position:absolute;left:-1.95rem;top:46%;width:1.25rem;height:1.25rem;background:var(--ipe);clip-path:polygon(0 25%,55% 25%,55% 0,100% 50%,55% 100%,55% 75%,0 75%)}
+.drill .step-t{font-size:.7rem;color:#9FB6CE;margin:0 0 .15rem}
+.drill .big{font-size:1.5rem;font-weight:800;color:var(--ipe);font-variant-numeric:tabular-nums;line-height:1.1}
+.drill .hot{border:2px solid #F26B4F}
+.drill .tap{margin-top:auto;background:var(--ipe);color:#1D1600;border-radius:999px;text-align:center;font-size:.74rem;font-weight:700;padding:.35rem .5rem}
+.drill .muted{opacity:.6}
+.drill .src{display:grid;grid-template-columns:.55rem 1fr;gap:.45rem;align-items:center;font-size:.72rem;padding:.28rem 0;border-bottom:1px solid #24496F}
+.drill .src:last-of-type{border-bottom:0}
+.drill .bars{display:grid;grid-template-columns:4.4rem 1fr;gap:.25rem .4rem;align-items:center;font-size:.66rem;margin-top:.3rem}
+.drill .bars i{display:block;height:.55rem;border-radius:2px}
+.prods{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:.9rem;margin:1rem 0 1.6rem;max-width:var(--wide)}
+.prod{border:1px solid var(--line);border-radius:6px;padding:.9rem 1rem;display:grid;grid-template-columns:2.4rem 1fr;gap:.2rem .8rem;align-items:start;background:#fff}
+.prod svg{width:2.2rem;height:2.2rem;grid-row:span 3;color:var(--planalto-2)}
+.prod h4{margin:.1rem 0 .15rem;color:var(--planalto);font-size:.98rem}
+.prod .q{font-style:italic;margin:0 0 .35rem;font-size:.95rem;line-height:1.45}
+.prod .who{font-family:var(--sans);font-size:.78rem;color:var(--ink-2);margin:0}
+.prod.lead{border-color:var(--ipe);background:var(--ipe-soft)}
+@media (max-width:760px){.drill{grid-template-columns:1fr;gap:2rem}.drill .phone{max-width:16rem;margin:0 auto}.drill .phone + .phone::before{left:calc(50% - .6rem);top:-1.6rem;transform:rotate(90deg)}}
+@media print{
+  .mk,.drill .phone,.drill .tap,.drill .bars i,.drill .phone::before,.prod.lead{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .drill{grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6rem}
+  .drill .phone + .phone::before{left:-1.45rem;top:46%;transform:none}
+  .drill-block,.mk-legend,.prod{break-inside:avoid}
+  .prods{grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}
+  .prod{padding:.6rem .8rem}
+  .prod .q{font-size:.88rem}
+  #paineis h3{break-after:avoid}
+}
 </style>
 </head>
 <body>
@@ -1408,11 +1443,13 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
 <!-- ================= 10 PAINÉIS ================= -->
 <section class="part" id="paineis" aria-labelledby="h-pain">
   <div class="part-head"><span class="part-num" aria-hidden="true">12</span><h2 id="h-pain">O que o Gabinete vai ver</h2></div>
-  <p class="lede">Oito produtos, cada um respondendo a uma pergunta que o Gabinete faz hoje e que ainda depende de pedir relatório.</p>
+  <p class="lede">Tudo o que descrevemos até aqui chega ao Gabinete como resposta, não como planilha. Cada tela nasce de uma pergunta que hoje depende de pedir relatório e esperar, e passa a ser respondida na hora, com a fonte à vista.</p>
+  <p>Pela manhã, a Governadora abre o celular e vê, em uma tela, o que pede a sua atenção. No computador, a Casa Civil acompanha quais órgãos estão travando e por quê. Em uma crise, a Sala de Situação reúne tudo em um telão para quem foi convocado. É o mesmo dado, organizado para quem decide em cada momento.</p>
 
   <div class="mock">
     <div class="screen" role="img" aria-label="Exemplo ilustrativo do Painel da Governadora no computador, com indicadores, alertas e regiões com maior pressão de serviço">
       <div class="bar"><b>Painel da Governadora</b><span>atualizado às 07h12 · dados fictícios</span></div>
+      <p style="margin:0 0 .35rem;font-size:.72rem;color:#9FB6CE"><span class="mk" aria-hidden="true">1</span>Números do dia</p>
       <div class="kpis">
         <div class="kpi hot"><span>Alertas ativos</span><b>3</b></div>
         <div class="kpi"><span>Manifestações nas últimas 24h</span><b>1.284</b></div>
@@ -1421,14 +1458,14 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
       </div>
       <div class="panes">
         <div class="pane">
-          <h5>Alertas do dia (IPS)</h5>
+          <h5><span class="mk" aria-hidden="true">2</span>Alertas do dia (IPS)</h5>
           <div class="alert-row"><span class="dot h"></span><span>Saúde e dengue · Vale do Ipê</span><span>0,86</span></div>
           <div class="alert-row"><span class="dot m"></span><span>Fila de UPA · Ceilândia</span><span>0,71</span></div>
           <div class="alert-row"><span class="dot m"></span><span>Linha de ônibus atrasada · Gama</span><span>0,58</span></div>
           <div class="alert-row"><span class="dot l"></span><span>Iluminação · Samambaia</span><span>0,41</span></div>
         </div>
         <div class="pane">
-          <h5>Pressão de serviço por região</h5>
+          <h5><span class="mk" aria-hidden="true">3</span>Pressão de serviço por região</h5>
           <svg viewBox="0 0 200 110" width="100%" aria-hidden="true">
             <g font-size="8.5" fill="#CFE0F0">
               <text x="0" y="12">Vale do Ipê</text><rect x="70" y="4" width="120" height="10" rx="2" fill="#F26B4F"/>
@@ -1442,34 +1479,84 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
       </div>
     </div>
     <div class="phone" role="img" aria-label="Exemplo ilustrativo do resumo diário no celular">
-      <h5>Bom dia, Governadora</h5>
+      <h5><span class="mk" aria-hidden="true">4</span>Bom dia, Governadora</h5>
       <div class="card"><b>1 alerta alto</b><br>Vale do Ipê: dengue em alta e espera de cinco horas na UPA. Saúde e SLU já foram acionadas.</div>
       <div class="card"><b>Boato em circulação</b><br>Mensagem falsa diz que a UPA de Vale do Ipê fechou por falta de soro. SECOM já tem o dado oficial.</div>
       <div class="card"><b>Na imprensa</b><br>Três matérias sobre filas em UPAs, com tom negativo em alta.</div>
       <div class="card"><b>Obras</b><br>Duas obras em dia, uma com risco de atraso.</div>
     </div>
   </div>
+  <ol class="mk-legend" aria-label="Como ler o painel">
+    <li><span class="mk" aria-hidden="true">1</span><span><b>Os números do dia</b>Quantos alertas estão abertos, quanto o cidadão se manifestou e se o governo está respondendo a tempo.</span></li>
+    <li><span class="mk" aria-hidden="true">2</span><span><b>Os alertas, por prioridade</b>Cada um com seu Índice de Pressão de Serviço. Vermelho pede ação; amarelo pede atenção.</span></li>
+    <li><span class="mk" aria-hidden="true">3</span><span><b>Onde a pressão está</b>As regiões lado a lado, para ver de relance onde o serviço está mais cobrado.</span></li>
+    <li><span class="mk" aria-hidden="true">4</span><span><b>O resumo no celular</b>Em poucas linhas: o que aconteceu, o que circula e quem já foi acionado.</span></li>
+  </ol>
   <p class="note">Telas ilustrativas, com números fictícios. O desenho final será validado com o Gabinete.</p>
-  <div class="fio"><p class="fio-selo"><span class="vi-selo">Caso Vale do Ipê</span></p><p>As telas acima mostram a manhã de sexta-feira do caso: o alerta alto de saúde em Vale do Ipê no topo da lista, o boato do soro no resumo do celular e o IRR do dia em 0,80, já caindo depois da resposta da SECOM.</p></div>
 
+  <div class="drill-block">
+  <h3>Do alerta à evidência, em dois toques</h3>
+  <p>Nenhum número aparece sozinho. Ao tocar em um alerta, a Governadora vê por que ele subiu. Com mais um toque, vê de onde veio a informação e quem já está cuidando. É isso que dá confiança ao painel: tudo o que ele mostra pode ser conferido.</p>
+  <div class="drill" role="img" aria-label="Três telas de celular em sequência: o alerta alto de saúde em Vale do Ipê com IPS 0,86; o motivo da alta, com o índice subindo de 0,31 na segunda para 0,86 na sexta, 312 manifestações contra 104 numa semana normal e dengue 45% acima; e as fontes da informação, com a Secretaria de Saúde e o SLU já acionados">
+    <div class="phone">
+      <p class="step-t">Tela 1 · o alerta</p>
+      <h5>Alertas de hoje</h5>
+      <div class="card hot"><b>Alerta alto</b><br>Saúde e dengue<br>Vale do Ipê<div class="big">IPS 0,86</div></div>
+      <div class="card muted">Fila de UPA · Ceilândia · 0,71</div>
+      <div class="card muted">Ônibus · Gama · 0,58</div>
+      <div class="tap">Por que subiu?</div>
+    </div>
+    <div class="phone">
+      <p class="step-t">Tela 2 · o motivo</p>
+      <h5>Por que subiu</h5>
+      <div class="card">IPS na semana
+          <svg viewBox="0 0 180 84" width="100%" aria-hidden="true">
+            <line x1="14" y1="22" x2="178" y2="22" stroke="#F26B4F" stroke-dasharray="3 3" stroke-width="1"/>
+            <line x1="14" y1="40" x2="178" y2="40" stroke="#E9A800" stroke-dasharray="3 3" stroke-width="1"/>
+            <g font-size="7.5" fill="#9FB6CE"><text x="0" y="25">0,8</text><text x="0" y="43">0,5</text>
+            <text x="20" y="82">Seg</text><text x="56" y="82">Ter</text><text x="92" y="82">Qua</text><text x="128" y="82">Qui</text><text x="160" y="82">Sex</text></g>
+            <polyline points="26,51.4 62,37.0 98,23.2 134,20.2 168,18.4" fill="none" stroke="#E9A800" stroke-width="2.4" stroke-linejoin="round"/>
+            <g fill="#E9A800"><circle cx="26" cy="51.4" r="2.6"/><circle cx="62" cy="37.0" r="2.6"/><circle cx="98" cy="23.2" r="2.6"/><circle cx="134" cy="20.2" r="2.6"/></g>
+            <circle cx="168" cy="18.4" r="3.4" fill="#F26B4F"/>
+          </svg>
+      </div>
+      <div class="card">Manifestações na semana
+        <div class="bars"><span>Semana normal</span><i style="width:33%;background:#7FA3C6"></i><span>Esta semana</span><i style="width:100%;background:#F26B4F"></i></div>
+        <b>312</b> contra 104 · dengue <b>+45%</b>
+      </div>
+      <div class="tap">De onde vem?</div>
+    </div>
+    <div class="phone">
+      <p class="step-t">Tela 3 · a fonte</p>
+      <h5>De onde vem</h5>
+      <div class="card">
+        <div class="src"><span class="dot h"></span><span>Ouvidoria (Participa DF)</span></div>
+        <div class="src"><span class="dot h"></span><span>Central 156</span></div>
+        <div class="src"><span class="dot m"></span><span>Secretaria de Saúde: casos de dengue</span></div>
+        <div class="src"><span class="dot m"></span><span>Imprensa e redes abertas</span></div>
+      </div>
+      <div class="card"><b>Quem está cuidando</b><br>Secretaria de Saúde e SLU, acionadas na quinta-feira. Resposta pública da SECOM no ar.</div>
+      <div class="tap" style="background:#7FB069">Acompanhar</div>
+    </div>
+  </div>
+  </div>
+  <div class="fio"><p class="fio-selo"><span class="vi-selo">Caso Vale do Ipê</span></p><p>As telas mostram a manhã de sexta-feira do caso. No topo do painel está o alerta alto de saúde em Vale do Ipê. No celular aparece o boato do soro, e o IRR do dia está em 0,80, já caindo depois da resposta da SECOM. Com dois toques, a Governadora chega às 312 manifestações da semana e vê que a Secretaria de Saúde já está agindo. Ela não precisa pedir relatório nem telefonar para ninguém.</p></div>
 
-  <div class="table-wrap">
-  <table>
-    <thead><tr><th scope="col">Produto</th><th scope="col">Pergunta que responde</th><th scope="col">Quem usa</th><th scope="col">Formato</th></tr></thead>
-    <tbody>
-      <tr><td><strong>Painel da Governadora</strong></td><td>O que exige minha atenção hoje?</td><td>Governadora</td><td>Aplicativo no celular, uma tela</td></tr>
-      <tr><td><strong>Painel da Casa Civil</strong></td><td>Quais órgãos estão travando e por quê?</td><td>Titular e assessores da Casa Civil</td><td>Web</td></tr>
-      <tr><td><strong>Sala de Situação</strong></td><td>Como está a crise agora e quem está agindo?</td><td>Gabinete e secretários convocados</td><td>Telão e web</td></tr>
-      <tr><td><strong>Radar do Cidadão</strong></td><td>O que a população está pedindo, onde e com que urgência?</td><td>Casa Civil, órgãos, CGDF</td><td>Web</td></tr>
-      <tr><td><strong>Radar de Pauta, Reputação e Boatos</strong></td><td>Que tema pode virar crise, e há algum boato a esclarecer?</td><td>Gabinete, SECOM</td><td>Web e alertas</td></tr>
-      <tr><td><strong>Monitor de Entregas e Obras</strong></td><td>As prioridades do governo estão andando como previsto?</td><td>Governadora, Casa Civil</td><td>Web</td></tr>
-      <tr><td><strong>Mapa das Regiões Administrativas</strong></td><td>Como está cada região em serviços e demandas?</td><td>Gabinete, administradores regionais</td><td>Mapa interativo</td></tr>
-      <tr><td><strong>Monitor Legislativo e de Controle</strong></td><td>O que Câmara Legislativa, Tribunal de Contas e Ministério Público estão cobrando?</td><td>Casa Civil, assessoria parlamentar</td><td>Web e alertas</td></tr>
-    </tbody>
-  </table>
+  <h3>Oito produtos, uma pergunta cada</h3>
+  <p>Cada produto existe para responder a uma pergunta de quem decide. O Painel da Governadora, em destaque, é a porta de entrada. Os demais aprofundam o assunto para a Casa Civil, a SECOM, os órgãos e as regiões.</p>
+  <div class="prods">
+    <div class="prod lead"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M10.5 18.5h3"/><path d="M9.5 7h5M9.5 10h5M9.5 13h3"/></svg><h4>Painel da Governadora</h4><p class="q">O que exige minha atenção hoje?</p><p class="who">Governadora · no celular, em uma tela</p></div>
+    <div class="prod"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10M19 21V10M9 21v-7M15 21v-7M3 10l9-6 9 6z"/></svg><h4>Painel da Casa Civil</h4><p class="q">Quais órgãos estão travando e por quê?</p><p class="who">Secretário-Chefe e assessores · no computador</p></div>
+    <div class="prod"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4" width="19" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/><path d="M6 12l3-3 3 2 4-4 2 2"/></svg><h4>Sala de Situação</h4><p class="q">Como está a crise agora e quem está agindo?</p><p class="who">Gabinete e secretários convocados · telão e computador</p></div>
+    <div class="prod"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v10H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg><h4>Radar do Cidadão</h4><p class="q">O que a população está pedindo, onde e com que urgência?</p><p class="who">Casa Civil, órgãos e CGDF · no computador</p></div>
+    <div class="prod"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h3l2-6 3 12 3-9 2 3h5"/></svg><h4>Radar de Pauta, Reputação e Boatos</h4><p class="q">Que tema pode virar crise, e há boato a esclarecer?</p><p class="who">Gabinete e SECOM · computador e alertas</p></div>
+    <div class="prod"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M8 9l2 2 4-4M8 15h8"/></svg><h4>Monitor de Entregas e Obras</h4><p class="q">As prioridades do governo estão andando como previsto?</p><p class="who">Governadora e Casa Civil · no computador</p></div>
+    <div class="prod"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6-5.5-6-10a6 6 0 0 1 12 0c0 4.5-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg><h4>Mapa das Regiões Administrativas</h4><p class="q">Como está cada região em serviços e demandas?</p><p class="who">Gabinete e administradores regionais · mapa interativo</p></div>
+    <div class="prod"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M7 20h10M5 7h14M5 7l-2.5 6a2.5 2.5 0 0 0 5 0zM19 7l-2.5 6a2.5 2.5 0 0 0 5 0z"/></svg><h4>Monitor Legislativo e de Controle</h4><p class="q">O que Câmara Legislativa, Tribunal de Contas e Ministério Público estão cobrando?</p><p class="who">Casa Civil e assessoria parlamentar · computador e alertas</p></div>
   </div>
 
   <h3>Painéis da primeira leva, começando pela saúde</h3>
+  <p>Começamos pela saúde porque é onde a espera mais pesa na vida do cidadão e onde a Secretaria já tem dados organizados. Os seis painéis abaixo formam a primeira leva. Os demais entram à medida que novas fontes forem conectadas.</p>
   <div class="table-wrap">
   <table>
     <thead><tr><th scope="col">Painel</th><th scope="col">Pergunta que responde</th><th scope="col">Fontes principais</th></tr></thead>
