@@ -387,7 +387,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
 .decide h4{font-family:var(--sans);margin:0 0 .3rem;color:var(--planalto)}
 .decide p{font-size:.93rem;margin:0}
 @media (max-width:760px){.decide{grid-template-columns:1fr}}
-@media print{.fig24{break-inside:avoid}.pg-next{break-before:page}.decide{break-inside:avoid}.decide>div{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+@media print{#cuidados .cols{grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem 1.1rem;margin:.6rem 0}#cuidados .cols h4{font-size:.95rem;margin:0 0 .2rem}#cuidados .cols p{font-size:.84rem;line-height:1.4;margin:0}#cuidados .callout{margin:.7rem 0}#cuidados .lede{margin-bottom:.6rem}.fig24{break-inside:avoid}.pg-next{break-before:page}.decide{break-inside:avoid}.decide>div{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 
 /* ---------- Responsivo ---------- */
 @media (max-width:1000px){
@@ -1129,20 +1129,21 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
 <!-- ================= 6 FONTES ================= -->
 <section class="part tight" id="fontes" aria-labelledby="h-fontes">
   <div class="part-head"><span class="part-num" aria-hidden="true">8</span><h2 id="h-fontes">De onde vêm os dados</h2></div>
-  <p class="lede">Três famílias de fontes: os dados do próprio governo, as bases públicas de governo aberto e as fontes abertas da internet. Para usá-las com segurança, seguimos uma regra de prioridade.</p>
+  <p class="lede">Boa parte do que o Gabinete precisa saber já existe. Está nos sistemas das secretarias, nas bases públicas do Distrito Federal e do país e no que a população fala em público todos os dias. O trabalho da Casa de Dados é reunir essas três famílias de fontes num só lugar, com regras claras sobre o que pode ser usado e em que ordem.</p>
 
   <h3>8.1 A regra de ouro: em que ordem buscar a informação</h3>
-  <p>Sempre que a mesma pergunta puder ser respondida por mais de uma fonte, usamos a mais segura primeiro. Só descemos um degrau quando o anterior não basta.</p>
+  <p>Nem toda fonte tem o mesmo peso jurídico nem o mesmo risco. Por isso, sempre que a mesma pergunta puder ser respondida por mais de uma fonte, usamos a mais segura primeiro e só descemos um degrau quando o anterior não basta. A regra protege o cidadão, dá segurança a quem decide e evita coletar mais do que o necessário.</p>
   <ol class="ladder">
-    <li><div><h4>Canais próprios do governo</h4><p>Ouvidoria, 162, comentários e mensagens recebidas nos perfis oficiais, aplicativos do GDF. É a fonte mais segura do ponto de vista jurídico, porque o cidadão escolheu falar com o governo.</p></div></li>
-    <li><div><h4>Dados públicos e sem informação pessoal</h4><p>Imprensa, buscas no Google, Waze, clima, satélite e bases de governo aberto. Não envolvem dados de pessoas e mostram problemas com rapidez.</p></div></li>
-    <li><div><h4>Avaliações públicas de serviços</h4><p>Reclame Aqui, Google Maps, lojas de aplicativos e vídeos públicos. Lidos de forma agregada, por serviço e por local.</p></div></li>
-    <li><div><h4>Redes sociais abertas</h4><p>Somente por meio de APIs oficiais ou de fornecedor contratado, depois do relatório de impacto aprovado, sem contas falsas e sem coleta que desrespeite as regras das plataformas.</p></div></li>
+    <li><div><h4>Canais próprios do governo</h4><p>Ouvidoria, 162, comentários e mensagens recebidas nos perfis oficiais e aplicativos do GDF. É a fonte mais segura do ponto de vista jurídico, porque foi o próprio cidadão quem escolheu falar com o governo.</p></div></li>
+    <li><div><h4>Dados públicos e sem informação pessoal</h4><p>Imprensa, buscas no Google, Waze, clima, satélite e bases de governo aberto. Não envolvem dados de pessoas e costumam mostrar o problema mais cedo.</p></div></li>
+    <li><div><h4>Avaliações públicas de serviços</h4><p>Reclame Aqui, Google Maps, lojas de aplicativos e vídeos públicos. São lidos de forma agregada, por serviço e por local, nunca por pessoa.</p></div></li>
+    <li><div><h4>Redes sociais abertas</h4><p>Somente por meio das interfaces oficiais das plataformas ou de fornecedor contratado, depois do relatório de impacto aprovado, sem contas falsas e sem coleta que desrespeite as regras de uso.</p></div></li>
   </ol>
   <div class="fio"><p class="fio-selo"><span class="vi-selo">Caso Vale do Ipê</span></p><p>Os sinais vieram dos quatro degraus, nesta ordem: a Ouvidoria e o 162, com reclamações de lixo, água parada e fila; o INMET, as buscas por "sintomas de dengue" e a imprensa local; as avaliações públicas da UPA no Google Maps; e, por último, o boato em canais públicos, lido apenas como volume agregado. Os dois primeiros degraus bastaram para dar o alerta na terça.</p></div>
   <div class="legend"><span><span class="chip ok">conectar</span> acesso público ou já disponível</span><span><span class="chip new">termo</span> depende de termo de compartilhamento ou contrato</span><span><span class="chip risk">sensível</span> exige relatório de impacto e cuidado adicional</span></div>
 
   <h3>8.2 Dados do próprio governo</h3>
+  <p>São as fontes mais ricas e as que mais dependem de parceria. Cada secretaria continua dona dos seus dados e responsável pela qualidade deles; a Casa Civil recebe o que for necessário para coordenar, nos termos de um termo de compartilhamento, e devolve o dado cruzado em forma de painel.</p>
   <div class="table-wrap">
   <table>
     <thead><tr><th scope="col">Fonte</th><th scope="col">Responsável</th><th scope="col">O que revela</th><th scope="col">Acesso</th></tr></thead>
@@ -1167,6 +1168,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   </div>
 
   <h3 class="pg-next">8.3 Governo aberto do Distrito Federal</h3>
+  <p>Bases que o próprio GDF já publica. Não dependem de acordo e permitem montar os primeiros painéis antes de qualquer termo assinado.</p>
   <div class="table-wrap">
   <table>
     <thead><tr><th scope="col">Fonte</th><th scope="col">Conteúdo</th><th scope="col">Acesso</th></tr></thead>
@@ -1183,6 +1185,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   </div>
 
   <h3>8.4 Governo aberto federal e bases nacionais</h3>
+  <p>Dados oficiais do país que dão contexto e permitem comparar o Distrito Federal com outras unidades da federação, por região e ao longo do tempo.</p>
   <div class="table-wrap">
   <table>
     <thead><tr><th scope="col">Fonte</th><th scope="col">Uso para o DF</th><th scope="col">Acesso</th></tr></thead>
@@ -1206,6 +1209,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   </div>
 
   <h3>8.5 Fontes abertas da internet</h3>
+  <p>É aqui que está a escuta 24 horas descrita no capítulo 7. Cada fonte tem uma condição de uso própria, e todas seguem a mesma regra: conteúdo público, leitura agregada e nenhum perfil pessoal.</p>
   <div class="table-wrap">
   <table>
     <thead><tr><th scope="col">Fonte</th><th scope="col">O que se observa</th><th scope="col">Condição de uso</th></tr></thead>
@@ -1292,7 +1296,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
 </section>
 
 <!-- ================= 8 CUIDADOS ================= -->
-<section class="part" id="cuidados" aria-labelledby="h-cuidados">
+<section class="part tight" id="cuidados" aria-labelledby="h-cuidados">
   <div class="part-head"><span class="part-num" aria-hidden="true">10</span><h2 id="h-cuidados">Cuidados com dados pessoais</h2></div>
   <p class="lede">Escutar o cidadão exige cuidado redobrado. O que as pessoas dizem sobre o governo pode revelar sua opinião política, e a lei trata isso com o máximo rigor.</p>
 
