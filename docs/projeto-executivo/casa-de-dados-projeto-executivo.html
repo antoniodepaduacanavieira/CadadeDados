@@ -307,6 +307,17 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   .benef .callout{margin:.8rem 0 0}
 }
 
+/* ---------- Casos reais ---------- */
+.casos{display:grid;grid-template-columns:repeat(auto-fit,minmax(19rem,1fr));gap:1.2rem;margin:1.2rem 0 1.8rem;max-width:var(--wide)}
+.caso{border:1px solid var(--line);border-top:5px solid var(--alerta);border-radius:8px;padding:1.1rem 1.25rem 1rem;background:#fff}
+.caso+.caso{border-top-color:var(--planalto-2)}
+.caso-tag{font-family:var(--sans);font-size:.8rem;font-weight:700;color:var(--ink-2);margin:0 0 .25rem}
+.caso h4{font-family:var(--sans);font-size:1.15rem;line-height:1.25;margin:0 0 .6rem;color:var(--planalto)}
+.caso p{font-size:.95rem}
+.caso-lic{background:var(--ceu);border-radius:6px;padding:.7rem .85rem}
+.caso-src{font-family:var(--sans);font-size:.76rem;color:var(--ink-2);margin:.4rem 0 0}
+@media print{#antecipar h3{break-after:avoid}#antecipar .chain-block{break-inside:avoid}.gains{grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem;break-inside:avoid}.caso{break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}.caso-lic{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
 /* ---------- Responsivo ---------- */
 @media (max-width:1000px){
   .layout{grid-template-columns:1fr}
@@ -568,27 +579,47 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
 <!-- ================= 1 ANTECIPAR ================= -->
 <section class="part" id="antecipar" aria-labelledby="h-antecipar">
   <div class="part-head"><span class="part-num" aria-hidden="true">1</span><h2 id="h-antecipar">Saber antes para decidir melhor</h2></div>
-  <p class="lede">Em governo, quem sabe primeiro escolhe o caminho. Quem sabe depois só reage. A Casa de Dados existe para que a Governadora e a Casa Civil tenham, em primeira mão, a informação que mostra o que está acontecendo e o que está prestes a acontecer, a tempo de agir antes que o problema chegue às manchetes.</p>
+  <p class="lede">Em governo, quem sabe primeiro escolhe o caminho; quem sabe depois só reage. Quase sempre, os sinais de uma crise já estão nos sistemas do próprio governo dias ou semanas antes de ela estourar, só que espalhados por secretarias diferentes, sem ninguém que os leia juntos. A Casa de Dados existe para fazer essa leitura no centro de governo e entregar à Casa Civil, em primeira mão, o que está acontecendo e o que está prestes a acontecer.</p>
 
+  <h3>Dois casos reais</h3>
+  <p>Os dois casos abaixo não são hipóteses. Mostram o custo de enxergar tarde e o ganho de reunir os dados num só lugar.</p>
+  <div class="casos">
+    <article class="caso">
+      <p class="caso-tag">Distrito Federal, 2024</p>
+      <h4>A dengue que chegou antes da resposta</h4>
+      <p>Em 25 de janeiro de 2024, o Distrito Federal decretou situação de emergência por dengue e, no dia seguinte, criou um Grupo Executivo para coordenar as ações contra o mosquito. Nas quatro primeiras semanas do ano já eram <strong>29.492 casos prováveis</strong> e seis mortes. Até setembro, <strong>440 óbitos</strong> de moradores do DF estavam confirmados, no ano em que o Brasil viveu a maior epidemia de dengue da sua história.</p>
+      <p class="caso-lic"><strong>O que o caso ensina:</strong> os sinais vinham de antes. Notificações nas unidades de saúde, chuva acima da média, reclamações de lixo e água parada na Ouvidoria e buscas por "sintomas de dengue" estavam em lugares diferentes. Lidos juntos, por região e semana a semana, apontam onde a curva vai subir a tempo de agir antes do decreto.</p>
+      <p class="caso-src">Fontes: Agência Brasil (05/02/2024); Decreto distrital nº 45.450, de 26/01/2024; SES-DF, Boletim Epidemiológico da semana 37/2024.</p>
+    </article>
+    <article class="caso">
+      <p class="caso-tag">Rio de Janeiro, 2010</p>
+      <h4>Um centro de operações nascido de uma tragédia</h4>
+      <p>As chuvas de abril de 2010 pararam o Rio e deixaram mortos em deslizamentos por toda a região metropolitana. A lição foi direta: cada órgão via um pedaço do problema e ninguém via o todo. Em dezembro daquele ano, a Prefeitura inaugurou o <strong>Centro de Operações Rio</strong>, que reúne numa mesma sala os órgãos da cidade e acompanha em tempo real clima, trânsito e serviços.</p>
+      <p class="caso-lic"><strong>O que o caso ensina:</strong> o centro de governo é o lugar natural para juntar os dados de todos os órgãos e acionar quem precisa agir. Mais de uma década depois, o centro segue em funcionamento e virou referência. A Casa de Dados propõe o mesmo princípio para o Distrito Federal, a partir da Casa Civil e sem esperar pela próxima crise.</p>
+      <p class="caso-src">Fonte: Prefeitura do Rio de Janeiro, Centro de Operações Rio (cor.rio).</p>
+    </article>
+  </div>
+
+  <div class="chain-block">
   <h3>Do dado à decisão</h3>
-  <p>Um número isolado não diz nada. O valor está em juntar sinais de fontes diferentes, dar sentido a eles e entregá-los a quem pode agir. É esse caminho que a Casa de Dados percorre todos os dias.</p>
+  <p>Um número isolado não diz nada. O valor está em juntar sinais de fontes diferentes, dar sentido a eles e entregá-los a quem pode agir. Aplicado à dengue, é este o caminho que a Casa de Dados percorre todos os dias.</p>
   <ol class="chain" aria-label="Etapas que transformam dado em decisão">
-    <li><b>Dado</b>Uma reclamação no 162, uma queda de pressão na rede de água, uma busca no Google.</li>
-    <li><b>Informação</b>Os sinais organizados: 240 reclamações de falta de água no Sol Nascente desde ontem.</li>
-    <li><b>Conhecimento</b>O contexto: é o triplo do normal, a pressão caiu e o tema começa a circular nas redes.</li>
-    <li><b>Inteligência</b>A leitura para decidir: o problema é real, tende a crescer e já tem órgão responsável.</li>
-    <li><b>Decisão</b>CAESB acionada, comunicação preventiva à população e acompanhamento pela Casa Civil.</li>
+    <li><b>Dado</b>Uma notificação de dengue numa UBS, a previsão de chuva do INMET, uma reclamação de água parada na Ouvidoria.</li>
+    <li><b>Informação</b>Os sinais organizados: casos prováveis subindo duas semanas seguidas na mesma Região Administrativa.</li>
+    <li><b>Conhecimento</b>O contexto: começo da estação chuvosa, padrão parecido com o de anos de epidemia e reclamações de lixo no mesmo lugar.</li>
+    <li><b>Inteligência</b>A leitura para decidir: surto provável nas próximas semanas, com área definida e órgãos responsáveis.</li>
+    <li><b>Decisão</b>Saúde e limpeza urbana em mutirão no lugar certo, hidratação preparada, população avisada e acompanhamento pela Casa Civil.</li>
   </ol>
+  </div>
 
-  <h3>Exemplos de antecipação</h3>
-  <p>Situações em que cruzar fontes permite agir antes que o fato se imponha.</p>
+  <h3>Outros exemplos de antecipação</h3>
+  <p>O mesmo raciocínio vale para outros temas: cruzar fontes permite agir antes que o fato se imponha.</p>
   <div class="table-wrap">
   <table>
     <thead><tr><th scope="col">Os sinais que aparecem juntos</th><th scope="col">O que a inteligência indica</th><th scope="col">Como o governo se antecipa</th></tr></thead>
     <tbody>
       <tr><td>Previsão de chuva forte, histórico de alagamento numa via e bueiros com reclamações recentes</td><td>Alto risco de alagamento naquele ponto</td><td>Defesa Civil e NOVACAP agem antes da chuva; a população é avisada</td></tr>
-      <tr><td>Seca prolongada, queda de pressão na rede e aumento de buscas por "falta de água"</td><td>Desabastecimento a caminho em determinadas regiões</td><td>CAESB reforça o abastecimento e o governo comunica antes da reclamação</td></tr>
-      <tr><td>Casos de dengue subindo numa região e reclamações de lixo e água parada</td><td>Surto provável naquela área</td><td>Mutirão conjunto de saúde e limpeza urbana no lugar certo</td></tr>
+      <tr><td>Frio intenso previsto, procura crescente nas UPAs e leitos pediátricos quase cheios</td><td>Pico de doenças respiratórias a caminho</td><td>A Saúde reforça escalas e abre leitos antes do pico</td></tr>
       <tr><td>Requerimento na Câmara Legislativa, pedidos de acesso à informação e matérias sobre o mesmo tema</td><td>O assunto vai virar cobrança pública</td><td>A Casa Civil prepara dados e resposta antes da convocação</td></tr>
       <tr><td>Uma mensagem falsa ganha alcance e as agências de checagem começam a verificá-la</td><td>Boato com potencial de gerar pânico ou corrida a serviços</td><td>A SECOM responde rápido, com o dado oficial</td></tr>
       <tr><td>Obra com execução financeira parada e moradores reclamando do canteiro</td><td>Risco de atraso e de desgaste local</td><td>Cobrança à secretaria responsável antes que o atraso vire notícia</td></tr>
@@ -1214,7 +1245,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
       <div class="panes">
         <div class="pane">
           <h5>Alertas do dia (IPS)</h5>
-          <div class="alert-row"><span class="dot h"></span><span>Falta de água · Sol Nascente</span><span>0,86</span></div>
+          <div class="alert-row"><span class="dot h"></span><span>Dengue em alta · Sol Nascente</span><span>0,86</span></div>
           <div class="alert-row"><span class="dot m"></span><span>Fila de UPA · Ceilândia</span><span>0,71</span></div>
           <div class="alert-row"><span class="dot m"></span><span>Linha de ônibus atrasada · Gama</span><span>0,58</span></div>
           <div class="alert-row"><span class="dot l"></span><span>Iluminação · Samambaia</span><span>0,41</span></div>
@@ -1235,7 +1266,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
     </div>
     <div class="phone" role="img" aria-label="Exemplo ilustrativo do resumo diário no celular">
       <h5>Bom dia, Governadora</h5>
-      <div class="card"><b>1 alerta alto</b><br>Falta de água no Sol Nascente desde ontem à noite. A CAESB já foi acionada.</div>
+      <div class="card"><b>1 alerta alto</b><br>Casos de dengue em alta no Sol Nascente pela segunda semana. Saúde e SLU já foram acionadas.</div>
       <div class="card"><b>Boato em circulação</b><br>Mensagem falsa sobre falta de vacinas. SECOM já tem o dado oficial para responder.</div>
       <div class="card"><b>Na imprensa</b><br>Três matérias sobre filas em UPAs, com tom negativo em alta.</div>
       <div class="card"><b>Obras</b><br>Duas obras em dia, uma com risco de atraso.</div>
