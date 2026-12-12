@@ -540,6 +540,17 @@ table,.terms div,.redlines li,.sensor p,.sensor ul,.rito p,.gain p,.ba,.tbar,.xa
   .ladder p,.chain li,.step .deliv div,.mk-legend li,.exit,#cuidados .cols p,.cols p{font-size:var(--t-box)}
   .caso h4,.vi-week h4,.vi-cmp h4,.gain h4,.bn-h h4,.lente h4,.prod h4,.gente h4,.index-card h4,.decide h4,.xa h4,#cuidados .cols h4,.cols h4{font-size:var(--t-h4)}
 }
+
+.idx-def{max-width:var(--wide);margin:1rem 0 1.2rem;border:1px solid var(--line);border-radius:8px;padding:.8rem 1rem;background:#FBFCFE}
+.idx-def-lead{margin:0 0 .6rem;font-size:var(--t-box)}
+.idx-def dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem 1.2rem;margin:0}
+.idx-def dl>div{border-left:4px solid #1E5A8C;padding:.1rem 0 .1rem .7rem}
+.idx-def dl>.idx-irr{border-left-color:#C2611F}
+.idx-def dt{font-family:var(--sans);font-weight:700;font-size:var(--t-box);color:#1E5A8C;margin:0 0 .15rem}
+.idx-def .idx-irr dt{color:#C2611F}
+.idx-def dd{margin:0;font-size:var(--t-box);line-height:1.45}
+@media (max-width:640px){.idx-def dl{grid-template-columns:1fr}}
+@media print{.idx-def{break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 </style>
 </head>
 <body>
@@ -766,6 +777,14 @@ table,.terms div,.redlines li,.sensor p,.sensor ul,.rito p,.gain p,.ba,.tbar,.xa
   <div class="part-head"><span class="part-num" aria-hidden="true">1</span><h2 id="h-antecipar">Saber antes para decidir melhor</h2></div>
   <p class="lede">Em governo, quem sabe primeiro escolhe o caminho; quem sabe depois só reage. Quase sempre, os sinais de uma crise aparecem dias ou semanas antes de ela estourar: dentro do governo, nos sistemas das secretarias, e fora dele, no que a população diz e procura em público. Só que estão espalhados, sem ninguém que os leia juntos. A Casa de Dados existe para fazer essa leitura no centro de governo e entregar à Casa Civil, em primeira mão, o que está acontecendo e o que está prestes a acontecer.</p>
 
+  <div class="idx-def">
+    <p class="idx-def-lead"><strong>Dois números aparecem ao longo do documento</strong> e resumem cada tema em cada região. Ambos vão de 0 a 1: abaixo de 0,5, acompanhamento; de 0,5 a 0,8, alerta médio; a partir de 0,8, alerta alto. O cálculo está na seção 9.2.</p>
+    <dl>
+      <div class="idx-ips"><dt>IPS · Índice de Pressão de Serviço</dt><dd>Quanto o serviço está sendo cobrado: reclamações acima do normal, respostas atrasadas e problemas repetidos.</dd></div>
+      <div class="idx-irr"><dt>IRR · Índice de Risco Reputacional</dt><dd>Quanto o problema está virando assunto público: menções na imprensa, nas buscas e nas redes.</dd></div>
+    </dl>
+  </div>
+
   <h3>Dois casos reais</h3>
   <p>Os dois casos abaixo aconteceram no Distrito Federal. Mostram o que se perde ao enxergar tarde e o ganho de reunir os dados num só lugar.</p>
   <div class="casos">
@@ -816,7 +835,7 @@ table,.terms div,.redlines li,.sensor p,.sensor ul,.rito p,.gain p,.ba,.tbar,.xa
         <text x="552" y="122.6">IPS 0,42</text><text x="552" y="151.5">IRR 0,25</text>
       </g>
     </svg>
-    <figcaption>O IPS (azul) mostra a pressão sobre o serviço; o IRR (laranja), a repercussão pública. Na quarta, o problema já era real e ainda pouco debatido. Depois da decisão de sexta, os dois caem.</figcaption>
+    <figcaption>O Índice de Pressão de Serviço (IPS, azul) mostra a cobrança sobre o serviço; o Índice de Risco Reputacional (IRR, laranja), a repercussão pública. Na quarta, o problema já era real e ainda pouco debatido. Depois da decisão de sexta, os dois caem.</figcaption>
   </figure>
     <div class="trail-block">
     <h4 class="vi-sub">A jornada de um dado: a reclamação de Dona Lúcia</h4>
