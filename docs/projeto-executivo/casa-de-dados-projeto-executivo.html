@@ -300,7 +300,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
 @media print{
   @page capa{size:A4;margin:0}
   .cover{page:capa}
-  .cover{height:344mm!important;min-height:0}
+  .cover{height:335mm!important;min-height:0}
   .benef{break-before:page}
   .bn,.bn .ic{-webkit-print-color-adjust:exact;print-color-adjust:exact;break-inside:avoid}
   .bn-grid{grid-template-columns:1fr;gap:.6rem;margin:.8rem 0}
@@ -374,7 +374,8 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   figure,.index-card,.formula,.scale,.terms,table caption,.xa,.ba,.tbar,.trail li,.vi-week,.gain,.caso,.bn,.cols>div,.rito>div,.deliv,.vi-intro{break-inside:avoid}
   thead{display:table-header-group}
   .keep{break-inside:avoid}
-  section.part.tight{font-size:9.6pt;line-height:1.45}
+  section.part.tight{line-height:1.45}
+  .minuta{line-height:1.45}.minuta p{margin:.45rem 0}
   section.part.tight h3{margin-top:1rem}
   section.part.tight td,section.part.tight th{padding-top:.3rem;padding-bottom:.3rem}
   section.part.tight .callout,section.part.tight .fio{margin:.8rem 0}
@@ -517,6 +518,27 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   .gente li,.gente li::before,.gente .vi-ex{-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .gente,.sinais-box{break-inside:avoid}
   #pessoas h3{break-after:avoid}
+}
+
+/* ---------- Tamanhos de texto uniformes em todas as seções ----------
+   Três níveis: texto corrido (1rem), texto de quadros, tabelas e listas (--t-box)
+   e notas, fontes e rótulos (--t-note). Títulos de quadro (h4) num só tamanho. */
+:root{--t-body:1.0625rem;--t-box:1rem;--t-note:.85rem;--t-h4:1.08rem}
+@media print{:root{--t-body:10.5pt;--t-box:10.5pt;--t-note:8.5pt;--t-h4:11.5pt}body{font-size:var(--t-body)}}
+.exec p,.exec ul,.minuta,.minuta p,.minuta li,.minuta .ementa{font-size:var(--t-box)}
+.lede{font-size:calc(var(--t-body)*1.15)}
+table,.terms div,.redlines li,.sensor p,.sensor ul,.rito p,.gain p,.ba,.tbar,.xa p,.bn-lead,.bn ul,.caso p,
+.vi-week p,.vi-cmp p,.trail p,.decide p,.dv-caso p,.prod .q,.lente .sub,.lente ul,.lente .mostra,.gente .quem,.gente .faz,
+.ladder p,.chain li,.step .deliv div,.mk-legend li,.exit,#cuidados .cols p,.cols p{font-size:var(--t-box)}
+.note,figcaption,.vi-chart figcaption,.caso-src,.legend,.rito .who,.prod .who,.gente .vi-ex,.tr-rec{font-size:var(--t-note)!important}
+.caso h4,.vi-week h4,.vi-cmp h4,.gain h4,.bn-h h4,.lente h4,.prod h4,.gente h4,.index-card h4,.decide h4,.xa h4,#cuidados .cols h4,.cols h4{font-size:var(--t-h4)}
+@media print{
+  td,th{padding-top:.36rem;padding-bottom:.36rem}
+  table{line-height:1.36}
+  table,.terms div,.redlines li,.sensor p,.sensor ul,.rito p,.gain p,.ba,.tbar,.xa p,.bn-lead,.bn ul,.caso p,
+  .vi-week p,.vi-cmp p,.trail p,.decide p,.dv-caso p,.prod .q,.lente .sub,.lente ul,.lente .mostra,.gente .quem,.gente .faz,
+  .ladder p,.chain li,.step .deliv div,.mk-legend li,.exit,#cuidados .cols p,.cols p{font-size:var(--t-box)}
+  .caso h4,.vi-week h4,.vi-cmp h4,.gain h4,.bn-h h4,.lente h4,.prod h4,.gente h4,.index-card h4,.decide h4,.xa h4,#cuidados .cols h4,.cols h4{font-size:var(--t-h4)}
 }
 </style>
 </head>
@@ -808,7 +830,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   </div>
 
   <div class="chain-block">
-  <h3>Do dado à decisão</h3>
+  <h3 class="pg-next">Do dado à decisão</h3>
   <p>Um número isolado não diz nada. O valor está em juntar sinais de dentro e de fora do governo, dar sentido a eles e entregá-los a quem pode agir. No caso Vale do Ipê, é este o caminho que a Casa de Dados percorre todos os dias.</p>
   <ol class="chain" aria-label="Etapas que transformam dado em decisão">
     <li><b>Dado</b>De dentro, uma notificação de dengue numa UBS e uma reclamação de água parada na Ouvidoria. De fora, a previsão de chuva do INMET.</li>
@@ -977,6 +999,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
   <p>A SGDI cuida dos padrões e da política de dados do governo. A Casa Civil cuida da pergunta que o governo precisa responder e de transformar a resposta em decisão. Os dois papéis se completam.</p>
   <div class="table-wrap">
   <table>
+    <colgroup><col style="width:32%"><col style="width:26%"><col style="width:42%"></colgroup>
     <thead><tr><th scope="col">Razão</th><th scope="col">Base</th><th scope="col">O que significa na prática</th></tr></thead>
     <tbody>
       <tr><td>A Casa Civil existe para informar quem decide</td><td>Regimento Interno da Casa Civil: prover informações estratégicas para o processo decisório</td><td>Usar dados no Gabinete é competência própria, e não atividade emprestada de outra pasta.</td></tr>
@@ -1382,7 +1405,7 @@ footer.doc{padding:2rem 0 0;font-family:var(--sans);font-size:.82rem;color:var(-
 </section>
 
 <!-- ================= 7 INTELIGÊNCIA ================= -->
-<section class="part" id="inteligencia" aria-labelledby="h-intel">
+<section class="part tight" id="inteligencia" aria-labelledby="h-intel">
   <div class="part-head"><span class="part-num" aria-hidden="true">9</span><h2 id="h-intel">Como o dado vira inteligência</h2></div>
   <p class="lede">Milhares de registros por dia não ajudam quem decide; o que ajuda é saber quais poucos merecem atenção agora. A inteligência nasce do encontro entre o que os sistemas do governo registram e o que as fontes abertas mostram. A Casa de Dados faz essa filtragem em quatro movimentos: percebe o que foge do normal, resume a situação em dois índices, entende sobre o que a população está falando e separa o que é boato do que é fato. Tudo com regras públicas, para que qualquer pessoa entenda por que um alerta foi disparado.</p>
 
